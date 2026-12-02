@@ -1,0 +1,19 @@
+# 新项目输出登记。
+records:
+  - output_id: knowledge-graph
+    output_type: display
+    used_units: []
+    used_claims: []
+    used_relations: []
+    sources: []
+    uncertain_points: []
+    candidate_refs: []
+    file_back_status: not_reviewed
+    artifact_patterns:
+      - "05-outputs/knowledge-graph*"
+      - "05-outputs/vendor/**"
+      - "05-outputs/assets/**"
+      - "05-outputs/exports/**"
+      - "05-outputs/index/index.md"
+      - "05-outputs/index/.gitkeep"
+      - "05-outputs/drafts/**"

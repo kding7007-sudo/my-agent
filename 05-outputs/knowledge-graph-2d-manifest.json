@@ -1,0 +1,12 @@
+{
+  "manifest_kind": "knowledge_graph_2d_archive",
+  "entry": "knowledge-graph-2d.html",
+  "hash_mode": "sha256-lf-normalized-v1",
+  "sha256": {
+    "knowledge-graph-2d.html": "sha256:2415F5712308D0934E8EFED42B64BBB40E44A6922DBFA047F06137B95CD58990",
+    "knowledge-graph-2d-data.json": "sha256:13FDFDD32AC1C057A6488EB696AF604F3746C45398EB601DF49EC1610697E120",
+    "knowledge-graph-2d-data.js": "sha256:4FB5ABDB58229B6E981433FDAD897C19AAF036395F8C2301BB4FAA043EF439F2",
+    "knowledge-graph-v2.css": "sha256:3A463C27AF088D71BB9E090951D7C717FC60A9CD819DB2319C72532BA1CCB4B7",
+    "vendor/d3.v7.9.0.min.js": "sha256:F2094BBF6141B359722C4FE454EB6C4B0F0E42CC10CC7AF921FC158FCEB86539"
+  }
+}
