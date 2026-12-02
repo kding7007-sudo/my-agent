@@ -20,6 +20,7 @@
 - `hierarchy_stress_test.py`：默认只读输出五级层级缺口；显式 `--queue-output` 才生成语义待审队列。
 - `plan_relation_candidates.py`：默认只读召回关系候选；显式 `--write` 才刷新候选投影。
 - `analyze_other_pool.py`：只读分析 `04-knowledge/structure/taxonomy/other-pool.jsonl`，按 `proposed_kind` 分组并报告达到阈值的簇；不做类型裁决，不计入 15 类统计。
+- `derive_evidence_status.py`：全库派生 evidence_status——逐 KU 聚合其 evidence 取最低，无证据的 KU 写 `unverified`；只写 evidence_status，不写 confidence/consensus/verification_level/last_verified。
 
 ## 权限边界
 
@@ -27,6 +28,7 @@
 |---|---:|---|
 | `audit_*.py` / `validate_*.py` | 只读 | 不修改知识或来源 |
 | `analyze_other_pool.py` | 只读 | 只分组和计数，不修改池或知识 |
+| `derive_evidence_status.py` | 需确认 | 派生 evidence_status（无证据→unverified）；`--apply` 才写回 |
 | `build_*.py` / `generate_*.py` / `write_*.py` | 按脚本授权 | 只写明确定义的派生投影 |
 | `collect_*.py` / `verify_collect_*.py` | 需确认 | 只收集证据，不自动 apply |
 | `verify_apply_evidence.py` | 需确认 | 仅消费通过策略校验的 evidence JSONL；正式写回必须显式 `--apply` |

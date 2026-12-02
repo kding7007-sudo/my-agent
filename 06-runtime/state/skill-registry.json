@@ -113,6 +113,7 @@
       "scripts": [
         "scripts/_evidence_policy.py",
         "scripts/audit_repo.py",
+        "scripts/derive_evidence_status.py",
         "scripts/validate_processing_package.py",
         "scripts/verify_apply_evidence.py"
       ]

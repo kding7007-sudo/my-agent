@@ -34,6 +34,7 @@
     "confirm": [
       "Bash(python scripts/verify_collect_*.py *)",
       "Bash(python scripts/verify_apply_evidence.py *)",
+      "Bash(python scripts/derive_evidence_status.py *)",
       "Bash(python scripts/plan_relation_candidates.py *)",
       "Bash(python scripts/evidence_batch_runner.py *)",
       "Bash(python scripts/hierarchy_stress_test.py *)",

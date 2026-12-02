@@ -1,0 +1,54 @@
+---
+title: 腓尼基字母（Phoenician alphabet）
+name_en: Phoenician alphabet
+type: term
+sub_type: concept_name
+sources:
+  - citation: "未载书名（设计史）· 第2章 早期文明"
+    location: "腓尼基 · 字母段"
+    evidence_ref:
+      doc_id: design-history-early-civilizations
+      source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
+created: 2026-12-02
+updated: 2026-12-02
+confidence: medium
+consensus: tentative
+source_count: 1
+version: 2
+evidence_status: source_backed
+last_verified: 2026-12-02
+---
+
+## 描述
+
+**中文：** 腓尼基人在叙利亚北闪米特字母基础上发明的、被认为是首个字母文字系统的音标字母系统；现存最早雕刻于比布鲁斯国王阿希雷姆的石棺上，可追溯到公元前11世纪。
+
+**English:** The phonetic alphabet invented by the Phoenicians, considered the first alphabetic writing system; the earliest survives on the sarcophagus of King Ahiram of Byblos, datable to the eleventh century BCE.
+
+## 知识主体
+
+- **term_original**: Phoenician alphabet
+- **definition**: 首个字母文字系统的音标字母系统，由腓尼基人在北闪米特字母基础上发明
+- **scope_note**: 现存最早刻于比布鲁斯国王阿希雷姆石棺（公元前11世纪）；直接促进希腊、罗马字母，衍生阿拉伯、希伯来字母
+
+## 来源语境
+
+本条内容仅来自 S2（设计史第2章「腓尼基」节），未引入外部来源。
+
+## 评价与争议
+
+文献载：对是否衍生印度婆罗米字母存在相当大的争议。
+
+## 关系
+
+无。
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**: 
+- **验证平台**: S2 设计史第2章
+- **匹配质量**: strong
+- **验证日期**: 2026-12-02
+- **证据范围**: basic_fact
+

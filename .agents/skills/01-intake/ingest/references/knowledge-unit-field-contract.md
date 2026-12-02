@@ -172,8 +172,10 @@ sources:
 `evidence_status` 是**派生字段、不手填**：
 
 - 人只写证据（`sources` 与 evidence JSONL），不手填状态；`evidence_status` 由脚本回写。
-- 脚本路径：`scripts/verify_apply_evidence.py`（回写入口）与 `scripts/_evidence_policy.py`（派生边界与校验）。
-- 回写命令：先 `python scripts/verify_apply_evidence.py --dry-run <evidence.jsonl>` 预检，再 `python scripts/verify_apply_evidence.py --apply <evidence.jsonl>` 原子写回。
+- 回写入口：
+  - `scripts/verify_apply_evidence.py`：从 evidence JSONL 的 `recommended_changes` 写回（evidence_status / confidence / consensus / verification_level / last_verified / updated / version）。
+  - `scripts/derive_evidence_status.py`：全库派生 evidence_status——逐 KU 聚合其 evidence 取最低，无 evidence 的 KU 写 `unverified`。命令 `python scripts/derive_evidence_status.py --dry-run` → `--apply`。
+- 派生边界与校验：`scripts/_evidence_policy.py`。
 
 **等级顺序**（从低到高，取最低时用）：
 
@@ -189,16 +191,20 @@ unverified < source_backed < partially_verified < externally_verified
 2. 逐字段：一个字段由多条陈述支持时，取最低等级。
 3. 整卡：所有字段的 evidence_status 取最低，作为整卡的 evidence_status。
 
-聚合实现：`scripts/_evidence_policy.py` 的 `aggregate_evidence_status(entries)`；在回写前调用，输入同一 KU 的多条 evidence，输出整卡 evidence_status。等级顺序见 `EVIDENCE_STATUS_ORDER`（`model_supported` 单列，排序介于 `unverified` 与 `source_backed` 之间）。
+聚合实现：`scripts/_evidence_policy.py` 的 `aggregate_evidence_status(entries)`；回写入口 `scripts/derive_evidence_status.py` 扫描全库 KU 与 evidence JSONL，逐 KU 聚合写回。
 
 **无证据 → unverified / 有证据 → source_backed**：
 
-- 没有证据的字段或陈述派生为 `unverified`，不需要人手填默认值。
-- 有证据（至少一个来源支持）的字段或陈述至少派生为 `source_backed`。
+- 没有证据的 KU 派生为 `unverified`，由 `derive_evidence_status.py` 回写，不需要人手填默认值。
+- 有证据（至少一个来源支持）的 KU 至少派生为 `source_backed`。
 
 单一来源、QID 或脚本分数不得自动晋级到 `externally_verified`；派生边界见 `_evidence_policy.py` 与 `verify_apply_evidence.py`。证据不足时保留 `needs_evidence`、`external_not_found`、`unresolved` 或 `deferred`。
 
-> 取最低的聚合实现属于第三步（验证流）；本文件只定义规则，`verify_apply_evidence.py` 当前从 evidence JSONL 的 `recommended_changes` 写回单条 evidence_status，尚未实现跨陈述/字段的自动取最低。
+**last_verified 写入条件**：
+
+- `last_verified` 只在真实验证写回发生时由 `verify_apply_evidence.py --apply` 写入，值取本次写回日期。
+- 它代表"本次验证写回动作"发生，不代表"完整验证了 KU 的全部字段"；验证范围由 `verification_level` 与正文「证据范围」（claim_scope）表达。
+- 未发生验证写回时不写；`review_due` 保持不写，不制造复查日期。
 
 本文件是字段与存储的唯一权威；`taxonomy.md` 只承载命名、类型边界与正文展示提示，字段名、必填性、枚举与派生规则以本文件为准。
 
