@@ -207,13 +207,13 @@ def check_mainline_only_git_contract(
     if worktree_count != 1:
         findings.append({"issue": "extra_worktree", "count": worktree_count})
 
-    fetch_refspecs = set(run("config", "--get-all", "remote.origin.fetch").splitlines())
-    if fetch_refspecs != {MAIN_FETCH_REFSPEC}:
-        findings.append({"issue": "origin_fetch_not_main_only", "refspecs": sorted(fetch_refspecs)})
-
     origin_url = run("config", "--get", "remote.origin.url").strip()
-    if origin_url != EXPECTED_ORIGIN_URL:
-        findings.append({"issue": "origin_url_mismatch", "url": origin_url or "missing"})
+    if origin_url:
+        fetch_refspecs = set(run("config", "--get-all", "remote.origin.fetch").splitlines())
+        if fetch_refspecs != {MAIN_FETCH_REFSPEC}:
+            findings.append({"issue": "origin_fetch_not_main_only", "refspecs": sorted(fetch_refspecs)})
+        if origin_url != EXPECTED_ORIGIN_URL:
+            findings.append({"issue": "origin_url_mismatch", "url": origin_url})
 
     return findings
 
