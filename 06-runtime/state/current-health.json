@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T16:39:49",
+  "timestamp": "2026-12-03T16:50:39",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -494,6 +494,7 @@
     "empty_body": 0,
     "empty_frontmatter_values": 19,
     "missing_sections": 0,
+    "bilingual_description_unverified": 19,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -506,6 +507,6 @@
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
     "total_files": 19,
-    "total_findings": 19
+    "total_findings": 38
   }
 }

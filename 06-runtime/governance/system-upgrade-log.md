@@ -8,7 +8,8 @@
 - P1-1/2：补建 `daniel-wilson`（person）与 `mousterian-culture`（culture）两个 KU，绑定 S1；新增 prehistoric→daniel-wilson、mousterian→levallois 两条显式 relation（均带 evidence）；新增 claim-2026-011/012 与 ev-2026-011/012。
 - P2-1：`oldowan-culture` 确认归 `culture`。
 - frontmatter 评分缺陷：翻译字段缺口（59 个，全部为可选翻译字段）被计入结构分，导致 20→0；已从结构分移出（留在 P1 研究债务），新增 3 个回归测试，结构健康 106→126。
-- 同步更新 `tests/test_audit_rule_drift.py` 的 fixture URL 为新仓库，单元测试恢复 274+16。
+- 新增 P2-BILINGUAL-SOURCE 研究债务：19 个 KU 的描述均有非空英文，但英文为 Agent 翻译、缺少翻译核对元数据；已接入 `audit_content_quality` 与 `generate_governance_backlog`，按 P2 登记，新增 3 个测试。
+- 同步更新 `tests/test_audit_rule_drift.py` 的 fixture URL 为新仓库，单元测试恢复 277+16。
 - 复测：19 KU、12 claim、7 explicit relation；traceability 15/15；六步门禁 6/6。
 - P1-8（dataflow）保留为研究债务，不在本次修复范围。
 

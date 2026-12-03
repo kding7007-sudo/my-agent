@@ -147,6 +147,34 @@ def check_missing_sections(files: list[Path]) -> list[dict]:
     return findings
 
 
+def check_bilingual_description_unverified(files: list[Path], base: Path = BASE) -> list[dict]:
+    """英文描述存在但缺少翻译核对元数据（translation_status/name_original）。
+
+    这是研究债务信号，不是结构错误：英文由 Agent 翻译，未与英文原始来源核对。
+    只在描述含英文时标记；描述缺英文是另一类问题，不在此检查。
+    """
+    findings: list[dict] = []
+    for path in files:
+        text = read_text(path)
+        body = extract_body(text)
+        fm = extract_fm(text)
+        match = re.search(r"##\s*描述\s*\n(.*?)(?=\n##\s|\Z)", body, re.DOTALL)
+        if not match:
+            continue
+        description = match.group(1)
+        has_english = "**English" in description or "English:" in description
+        if not has_english:
+            continue
+        translation_status = scalar_fm(fm, "translation_status")
+        name_original = scalar_fm(fm, "name_original")
+        if not translation_status and not name_original:
+            findings.append({
+                "file": path.relative_to(base).as_posix() if path.is_relative_to(base) else path.as_posix(),
+                "issue": "英文描述为 Agent 翻译，缺少 translation_status/name_original 核对",
+            })
+    return findings
+
+
 def check_text_corruption(files: list[Path]) -> list[dict]:
     findings: list[dict] = []
     for path in files:
@@ -427,6 +455,7 @@ def run_all_checks(files: list[Path]) -> dict[str, list[dict]]:
     results["empty_body"] = check_empty_body(files)
     results["empty_frontmatter_values"] = check_empty_frontmatter_values(files)
     results["missing_sections"] = check_missing_sections(files)
+    results["bilingual_description_unverified"] = check_bilingual_description_unverified(files)
     results["text_corruption"] = check_text_corruption(files)
     results["title_format"] = check_title_format(files)
     results["duplicate_titles"] = check_duplicate_titles(files)
@@ -452,6 +481,7 @@ def get_content_quality_summary() -> dict:
         "empty_body": len(results.get("empty_body", [])),
         "empty_frontmatter_values": len(results.get("empty_frontmatter_values", [])),
         "missing_sections": len(results.get("missing_sections", [])),
+        "bilingual_description_unverified": len(results.get("bilingual_description_unverified", [])),
         "text_corruption": len(results.get("text_corruption", [])),
         "title_format_issues": len(results.get("title_format", [])),
         "duplicate_titles": len(results.get("duplicate_titles", [])),

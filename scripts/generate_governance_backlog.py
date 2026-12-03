@@ -149,6 +149,7 @@ def gen_p2_content(health: dict) -> list[dict]:
         "duplicate_titles": ("P2-CONTENT-DUP", "duplicate title"),
         "cross_type_same_name": ("P2-CONTENT-CROSS", "cross-type same-name object needs disambiguation"),
         "text_corruption": ("P2-CONTENT-CORRUPT", "suspected text corruption"),
+        "bilingual_description_unverified": ("P2-BILINGUAL-SOURCE", "English descriptions are Agent translations, not source-verified"),
     }
     return [item(identifier, issue, f"{content.get(field, 0)} findings") for field, (identifier, issue) in mapping.items() if content.get(field, 0)]
 

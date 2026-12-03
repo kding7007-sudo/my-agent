@@ -196,4 +196,5 @@ traceability 六项（当前 15/15）：evidence_ref 17/17×4=4；可解析 17/1
 - **P2-1 已确认**：oldowan-culture 归 culture。
 - **P2-2~7 保留**：后续研究债务/待确认。
 - **frontmatter 评分缺陷（新增修复，2026-12-03）**：20→0 不是格式损坏（`frontmatter_malformed` / `frontmatter_missing` / `required_field_missing` / `body_only_field_issues` 均为空），而是 `translation_coverage_gap_count` 被计入 frontmatter 结构分。59 个可选翻译字段缺口（persons 4×4、civilizations 3×4、cultures 3×4、terms 5×3、notions 1×4）把 20 分一次打满。已把翻译覆盖从结构分移出，翻译缺口仍留 P1 研究债务；新增 3 个回归测试；结构健康 106→126。
+- **P2-BILINGUAL-SOURCE（新增研究债务，2026-12-03）**：19 个 KU 的描述均有非空英文（93–225 字符），不存在"描述缺英文"；实际债务是英文描述为 Agent 翻译、缺少 `translation_status`/`name_original` 核对。已接入 `audit_content_quality` 与 `generate_governance_backlog`，按 P2 登记，不随评分口径变化消失。
 - **复测**：19 KU、12 claim、7 explicit relation；traceability 15/15；结构健康 126/130；六步门禁 6/6。
