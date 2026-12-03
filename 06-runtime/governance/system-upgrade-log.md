@@ -95,3 +95,11 @@
 - 未执行新领域语义适配，未初始化 Git，未启用或验证客户端 Hook。
 - 复制与回归验证结果见交付文件夹的 validation-report.json。
 - 新项目正式运行后在本文件追加其自身升级记录。
+
+## 2026-12-03 — 仓库迁移与 Codex Hook 适配
+
+- 仓库由 `D:/知识蒸馏/My-Agent` 迁移至 `D:/D agent\My-Agent`（保留 My-Agent 目录名）；Git 历史、远程 `origin` 与工作区状态保持不变。
+- `.claude/skills/` 的 18 个技能入口重建为 Windows 目录联接（junction），目标统一指向 `.agents/skills/`，18/18 可解析；`.agents/skills/` 仍为唯一语义权威，`.claude/skills/` 只作发现入口。
+- `.codex/hooks.json` 的解释器由 `/usr/bin/python3` 改为 `python`，与 `.claude/settings.json` 对齐。修正前该 Hook 在 Windows 上无法启动，Codex 侧硬门禁会静默失效。
+- `REUSE.md` 的 Hook 小节补充当前适配状态，以及客户端以 cmd.exe 启动 Hook 时的备选命令。
+- 验证：`git fsck` 无异常；工作区 0 变更且与 `origin/main` 一致；全部脚本与测试 `py_compile` 通过。Hook 是否被客户端识别、加载与信任，须在 Codex 内用只读事件与模拟拒绝事件实测，规则测试通过不等于硬门禁已启用。

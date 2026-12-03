@@ -90,7 +90,7 @@ python -m venv .venv
 
 ### Hook
 
-- `.codex/hooks.json` 原命令使用 `/usr/bin/python3` 和 `$(git rev-parse --show-toplevel)`，依赖 POSIX shell 与独立 Git 根。原样配置不适合直接在 Windows PowerShell 中执行。
+- `.codex/hooks.json` 原命令使用 `/usr/bin/python3` 和 `$(git rev-parse --show-toplevel)`，依赖 POSIX shell 与独立 Git 根。原样配置不适合直接在 Windows PowerShell 中执行。**当前配置已适配为 `python`（2026-12-03），与 `.claude/settings.json` 对齐；`$(...)` 在 bash 与 PowerShell 中均可展开，若目标客户端以 cmd.exe 启动 Hook 需另行改为相对路径 `python scripts/agent_guard.py`。**
 - `.claude/settings.json` 使用 `python3` 和 `${CLAUDE_PROJECT_DIR}`，同样需要核对客户端实际启动命令的 shell。
 - 迁移时只调整解释器、路径与 shell 适配，保持调用目标为 `scripts/agent_guard.py`，并保留标准输入中的事件 JSON。
 - 在目标客户端核验 Hook 是否被识别、加载和信任，再用只读允许事件及模拟拒绝事件检查。规则测试通过不等于客户端硬门禁已启用。
