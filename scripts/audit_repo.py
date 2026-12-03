@@ -1091,8 +1091,7 @@ def build_structural_health_score(results: dict) -> dict:
         len(results.get("frontmatter_missing", [])) +
         len(results.get("frontmatter_malformed", [])) +
         sum(len(v) for v in results.get("required_field_missing", {}).values()) +
-        len(results.get("body_only_field_issues", [])) +
-        translation_coverage_gap_count(results.get("translation_health", {}))
+        len(results.get("body_only_field_issues", []))
     )
     fm_score = max(0, 20 - min(frontmatter_issues_count * 1, 20))
     total += fm_score

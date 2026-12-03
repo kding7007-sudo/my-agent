@@ -128,6 +128,10 @@ def check_missing_sections(files: list[Path]) -> list[dict]:
     for path in files:
         text = read_text(path)
         body = extract_body(text)
+        fm = extract_fm(text)
+        evidence_status = scalar_fm(fm, "evidence_status")
+        last_verified = scalar_fm(fm, "last_verified")
+        verified = bool(last_verified) or evidence_status not in {"", "unverified"}
         has_description = "## 描述" in body or "## Description" in body
         has_verify = any(block in body for block in CHECKLIST_BLOCKS)
         if not has_description and len(body.strip()) > 50:
@@ -135,7 +139,7 @@ def check_missing_sections(files: list[Path]) -> list[dict]:
                 "file": path.relative_to(BASE).as_posix(),
                 "issue": "缺少 '## 描述' 区块",
             })
-        if not has_verify and len(body.strip()) > 80:
+        if verified and not has_verify and len(body.strip()) > 80:
             findings.append({
                 "file": path.relative_to(BASE).as_posix(),
                 "issue": "缺少 '## 验证状态' 区块",

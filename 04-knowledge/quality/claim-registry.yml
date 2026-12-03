@@ -1,5 +1,5 @@
 # 断言表（claim-registry）
-# total: 10
+# total: 12
 - claim_id: claim-2026-001
   claim_type: factual
   statement_zh: 奥杜韦样品是现存最早可辨识的工具
@@ -137,6 +137,34 @@
     source_span: 其他早期文化 · 绳文段
   supports: []
   supported_by: [ev-2026-010]
+  status: source_backed
+  confidence: medium
+  consensus: tentative
+- claim_id: claim-2026-011
+  claim_type: factual
+  statement_zh: 丹尼尔·威尔逊于1851年向英语大众介绍"史前"一词
+  statement_en: Daniel Wilson introduced the term "prehistoric" to the English-speaking public in 1851
+  subject_ku: 04-knowledge/units/persons/daniel-wilson.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-prehistory
+    source_span: 最早的工具 · 三时代体系段
+  supports: []
+  supported_by: [ev-2026-011]
+  status: source_backed
+  confidence: medium
+  consensus: tentative
+- claim_id: claim-2026-012
+  claim_type: factual
+  statement_zh: 莫斯特（Mode 3）由阿舍利石器演变而来，以勒瓦卢瓦技术制作
+  statement_en: The Mousterian (Mode 3) derived from the Acheulean and was made with the Levallois technique
+  subject_ku: 04-knowledge/units/cultures/mousterian-culture.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-prehistory
+    source_span: 最早的工具 · Mode 3 段
+  supports: []
+  supported_by: [ev-2026-012]
   status: source_backed
   confidence: medium
   consensus: tentative

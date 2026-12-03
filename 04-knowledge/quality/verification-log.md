@@ -13,3 +13,5 @@
 | 2026-12-02T12:11:08+00:00 | ev-2026-008 | 04-knowledge/units/terms/hieroglyphs.md | basic_fact |  | applied | agent-approved-evidence | 06-runtime/automation/early-civilizations-batch/evidence.jsonl |
 | 2026-12-02T12:11:08+00:00 | ev-2026-009 | 04-knowledge/units/events/battle-of-kadesh.md | basic_fact |  | applied | agent-approved-evidence | 06-runtime/automation/early-civilizations-batch/evidence.jsonl |
 | 2026-12-02T12:11:08+00:00 | ev-2026-010 | 04-knowledge/units/cultures/jomon-culture.md | basic_fact |  | applied | agent-approved-evidence | 06-runtime/automation/early-civilizations-batch/evidence.jsonl |
+| 2026-12-03T08:27:31+00:00 | ev-2026-011 | 04-knowledge/units/persons/daniel-wilson.md | basic_fact |  | applied | agent-approved-evidence | 06-runtime/automation/step4-fix-batch/evidence.jsonl |
+| 2026-12-03T08:27:31+00:00 | ev-2026-012 | 04-knowledge/units/cultures/mousterian-culture.md | basic_fact |  | applied | agent-approved-evidence | 06-runtime/automation/step4-fix-batch/evidence.jsonl |

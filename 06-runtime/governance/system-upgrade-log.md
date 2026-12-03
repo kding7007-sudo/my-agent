@@ -1,5 +1,26 @@
 # 系统升级记录
 
+## 2026-12-03 — 第四步修复（五项）
+
+- P1-9：`EXPECTED_ORIGIN_URL` 适配为 `https://github.com/kding7007-sudo/my-agent.git`；`remote.origin.fetch` 设为 `+refs/heads/main:refs/remotes/origin/main`；六步门禁恢复 6/6。
+- P1-3~6：移除 `out-of-africa.proponents` 与 stringer/thomsen/leakey 的 `contribution_scope` 关系语义；关系保留在 relation 层。
+- P1-7：`audit_content_quality.check_missing_sections` 改为条件节——只有 `last_verified` 或 `evidence_status != unverified` 的 KU 才要求「验证状态」节。
+- P1-1/2：补建 `daniel-wilson`（person）与 `mousterian-culture`（culture）两个 KU，绑定 S1；新增 prehistoric→daniel-wilson、mousterian→levallois 两条显式 relation（均带 evidence）；新增 claim-2026-011/012 与 ev-2026-011/012。
+- P2-1：`oldowan-culture` 确认归 `culture`。
+- frontmatter 评分缺陷：翻译字段缺口（59 个，全部为可选翻译字段）被计入结构分，导致 20→0；已从结构分移出（留在 P1 研究债务），新增 3 个回归测试，结构健康 106→126。
+- 同步更新 `tests/test_audit_rule_drift.py` 的 fixture URL 为新仓库，单元测试恢复 274+16。
+- 复测：19 KU、12 claim、7 explicit relation；traceability 15/15；六步门禁 6/6。
+- P1-8（dataflow）保留为研究债务，不在本次修复范围。
+
+## 2026-12-03 — 第四步边界审查与发现
+
+- 审查 17 KU / 10 claim / 5 relation：P0 0，P1 9，P2 7。
+- 发现候选：4 Topic、1 Theme（单源不可判）；Dimension/Domain 不建；均未写入正式结构节点。
+- 8 类未覆盖（family/institution/polity/place/building/work/publication/archive）登记研究债务。
+- 新增规则：一条信息只在一层、正文关系镜像与悬空链接禁止、最高级 claim 单源不可判、source_count 与独立性语义。
+- P1-9：git remote 与单主线契约不一致（origin 为用户仓库、fetch 通配）；建议适配 EXPECTED_ORIGIN_URL 并设 main-only fetch，未擅自修改。
+- 完整报告：`06-runtime/governance/step4-boundary-review.md`。
+
 ## 2026-12-02 — 第二步收尾：三项补齐 + 第三步验收条件
 
 - `idea` 废弃映射去「或」：`idea → notion`（成体系思想/学说归 notion；零散单一想法作为 claim，不是 KU 类型）。

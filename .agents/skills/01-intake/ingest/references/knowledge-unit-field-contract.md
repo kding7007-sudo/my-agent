@@ -214,3 +214,12 @@ unverified < source_backed < partially_verified < externally_verified
 - `source_count` 与真实绑定来源一致。
 - `required_field_missing` 不新增；推荐字段和类型专有内容缺口进入研究债务。
 - 层级映射、relation mirror 和验证正文不与各自权威索引冲突。
+
+## 九、一条信息只在一层（第四步审查确立，2026-12-03）
+
+- 关系类信息（亲缘、师承、创作者、成员、提出者、发现者等）只写在 `## 关系` 与 frontmatter `relations`，不得写进 `## 知识主体` 或其他内容字段。
+- 内容层字段只写对象自身属性；`contribution_scope` 等字段不得承载"提出/发现/系统总结"等关系语义。
+- `associated_*` 字段只用于真实 KU 链接；只持有数量或描述时不得使用关联字段名。
+- `## 验证状态` 是 verify 写回后的展示节；未发生验证写回的 KU 不出现该节。audit 已按 `last_verified` 或 `evidence_status != unverified` 判定条件（2026-12-03 确认）。
+
+> 对应实例问题见 `06-runtime/governance/step4-boundary-review.md`。

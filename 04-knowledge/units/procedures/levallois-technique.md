@@ -39,4 +39,4 @@ evidence_status: unverified
 
 ## 关系
 
-- [莫斯特（Mousterian）](../terms/mousterian.md)：Mode 3 类型，由阿舍利石器演变而来。
+- [莫斯特文化（Mousterian）](../cultures/mousterian-culture.md)：Mode 3 类型，由阿舍利石器演变而来。

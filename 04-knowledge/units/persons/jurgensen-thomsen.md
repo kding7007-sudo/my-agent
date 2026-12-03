@@ -27,7 +27,6 @@ evidence_status: unverified
 
 - **occupation**: 丹麦考古学家
 - **birth_death**: 1788—1865 年
-- **contribution_scope**: 19 世纪初系统总结三时代体系
 - **nationality**: 丹麦
 
 ## 来源语境

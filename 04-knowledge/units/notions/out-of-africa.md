@@ -37,7 +37,6 @@ last_verified: 2026-12-02
 
 - **notion_name**: 走出非洲理论
 - **thesis**: 现代人类起源于 100,000 多年前的非洲，后在 100,000 至 50,000 年期间迁移至大陆内外
-- **proponents**: [克里斯托弗·斯特林格（Christopher Stringer）](../persons/christopher-stringer.md)
 
 ## 来源语境
 

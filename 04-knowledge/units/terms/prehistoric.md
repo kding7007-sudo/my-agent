@@ -15,6 +15,14 @@ confidence: medium
 consensus: tentative
 source_count: 1
 version: 1
+relations:
+  - target: ../persons/daniel-wilson.md
+    relation_type: introduced_by
+    evidence: "S1 最早的工具 三时代体系段"
+    evidence_ref:
+      doc_id: design-history-prehistory
+      source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
+    review_status: evidence_backed_relation
 evidence_status: unverified
 ---
 ## 描述

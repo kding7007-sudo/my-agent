@@ -26,7 +26,6 @@ evidence_status: unverified
 ## 知识主体
 
 - **occupation**: 未载
-- **contribution_scope**: 提出「走出非洲」理论，得到最广泛支持
 - **birth_death**: 未载
 - **nationality**: 未载
 

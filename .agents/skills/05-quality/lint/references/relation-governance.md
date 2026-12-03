@@ -79,3 +79,9 @@ relation candidate
 - target 存在，类型兼容，证据引用可解析。
 - 显式关系可由 inverse/backlink 找回；派生边不覆盖权威输入。
 - `relation-index.yml` 重建幂等，provenance manifest 与输出哈希一致。
+
+## 第四步审查规则（2026-12-03）
+
+- 正文 `## 关系` 中的每条关系必须镜像到 frontmatter `relations` 或由受控 inverse 生成；否则只能作为展示性文字，不得使用链接。
+- 禁止指向不存在 KU 的链接；悬空链接按 P1 记录。
+- `associated_person` 无受控 inverse：若需要目标侧反查，应改用有方向的 predicate（需扩词表）或在目标 KU 补显式关系。

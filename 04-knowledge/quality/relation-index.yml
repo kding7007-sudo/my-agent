@@ -1,8 +1,24 @@
 # Relation Index v2.1
-# generated: 2026-12-02
-# total: 9
-# sources: {'explicit': 5, 'inferred_by_rule': 4}
+# generated: 2026-12-03
+# total: 13
+# sources: {'explicit': 7, 'inferred_by_rule': 6}
 
+- source: cultures/mousterian-culture.md
+  source_type: culture
+  target: procedures/levallois-technique.md
+  target_type: procedure
+  relation_type: uses_procedure
+  inverse_relation_type: null
+  note: ''
+  evidence: S1 最早的工具 Mode 3 段
+  evidence_ref: &id001
+    doc_id: design-history-prehistory
+    source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: cultures/oldowan-culture.md
   source_type: culture
   target: persons/louis-leakey.md
@@ -27,7 +43,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S2 美索不达米亚 楔形文字段
-  evidence_ref: &id001
+  evidence_ref: &id002
     doc_id: design-history-early-civilizations
     source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
   claim_id: null
@@ -43,9 +59,25 @@
   inverse_relation_type: null
   note: ''
   evidence: S2 埃及 象形文字段
-  evidence_ref: &id002
+  evidence_ref: &id003
     doc_id: design-history-early-civilizations
     source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: terms/prehistoric.md
+  source_type: term
+  target: persons/daniel-wilson.md
+  target_type: person
+  relation_type: introduced_by
+  inverse_relation_type: null
+  note: ''
+  evidence: S1 最早的工具 三时代体系段
+  evidence_ref: &id004
+    doc_id: design-history-prehistory
+    source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
   confidence: medium
   relation_source: explicit
@@ -59,7 +91,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: &id003
+  evidence_ref: &id005
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -75,7 +107,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 石器时代的迁徙 第1段
-  evidence_ref: &id004
+  evidence_ref: &id006
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -83,6 +115,20 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
+- source: procedures/levallois-technique.md
+  source_type: procedure
+  target: cultures/mousterian-culture.md
+  target_type: culture
+  relation_type: procedure_used_by
+  inverse_relation_type: uses_procedure
+  note: auto-inverse of uses_procedure
+  evidence: S1 最早的工具 Mode 3 段
+  evidence_ref: *id001
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: civilizations/sumerian-civilization.md
   source_type: civilization
   target: terms/cuneiform.md
@@ -91,7 +137,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S2 美索不达米亚 楔形文字段
-  evidence_ref: *id001
+  evidence_ref: *id002
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -105,7 +151,21 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S2 埃及 象形文字段
-  evidence_ref: *id002
+  evidence_ref: *id003
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/daniel-wilson.md
+  source_type: person
+  target: terms/prehistoric.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: introduced_by
+  note: auto-inverse of introduced_by
+  evidence: S1 最早的工具 三时代体系段
+  evidence_ref: *id004
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -119,7 +179,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: *id003
+  evidence_ref: *id005
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -133,7 +193,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 石器时代的迁徙 第1段
-  evidence_ref: *id004
+  evidence_ref: *id006
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule

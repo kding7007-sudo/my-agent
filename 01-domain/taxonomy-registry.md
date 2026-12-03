@@ -176,3 +176,10 @@
 - 池不是结构节点、不是 claim、不是候选类型队列；它是"类型不可判定"的暂存账本。
 - 不得为了清空池而强行归类；无法裁决时继续留池并写明理由。
 - 同一对象不得同时建 KU 卡和池记录；裁决为现有类型后，池记录标 `resolved_merged` 并指向正式 KU。
+
+## 七、边界审查结论（第四步，2026-12-03）
+
+- **类型覆盖债务**：15 类中 8 类（family / institution / polity / place / building / work / publication / archive）尚无实例，属研究债务，不是契约缺陷；不参与发现层涌现，不编造实例。
+- **notion / term / claim 边界复核通过**：`out-of-africa`（理论）为 notion；`three-age-system`（分类）为 term；`claim-2026-004` 是单条断言，不是 KU。
+- **类型归属（已确认）**：`oldowan-culture` 归 `culture`（有遗址与物质遗存组合的考古学文化，与 `jomon-culture` 同类）；`term` 留给真正的术语。
+- 完整审查见 `06-runtime/governance/step4-boundary-review.md`。

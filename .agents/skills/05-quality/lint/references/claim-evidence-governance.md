@@ -92,3 +92,8 @@ collect -> evidence JSONL -> risk route -> dry-run -> atomic apply
 - `supports` 只绑定 evidence/claim；`supported_by` 只绑定 existing-KU 路径，不得混写。
 
 confidence、consensus 与 claim scope 的执行裁决统一路由 `verify`，本文件不复制第二套阈值。
+
+## 第四步审查规则（2026-12-03）
+
+- 最高级 claim（最早/首个/第一）必须有多独立来源支撑才可脱离 tentative；单源时保持 `source_backed` / `tentative`，绝对性标「不可判」。
+- `source_count` 计绑定来源记录数，不等于独立来源数；独立性由 `source_independence_group` 判断。同一著作的不同章节不构成独立来源。

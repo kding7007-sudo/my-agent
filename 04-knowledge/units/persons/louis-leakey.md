@@ -28,7 +28,6 @@ last_verified: 2026-12-02
 ## 知识主体
 
 - **occupation**: 考古学家
-- **contribution_scope**: 于 20 世纪 30 年代在奥杜韦峡谷发现第一批奥杜韦工具
 - **birth_death**: 未载
 - **nationality**: 未载
 
