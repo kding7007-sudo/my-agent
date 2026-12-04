@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T16:50:39",
+  "timestamp": "2026-12-04T22:37:48",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -156,8 +156,27 @@
     "dimension_candidate_rows": 0
   },
   "dataflow_issues": [
-    "design-history-early-civilizations: missing processing directory",
-    "design-history-prehistory: missing processing directory"
+    "2015-margolin-v1-ch04-medieval-europe-and-islam: missing processing directory",
+    "2015-margolin-v1-ch05-asia-africa-and-americas: missing processing directory",
+    "2015-margolin-v1-ch06-renaissance-and-ottoman: missing processing directory",
+    "2015-margolin-v1-ch07-cultural-encounters: missing processing directory",
+    "2015-margolin-v1-ch08-industrial-revolution: missing processing directory",
+    "2015-margolin-v1-ch09-exhibitions-britain: missing processing directory",
+    "2015-margolin-v1-ch10-craft-ideal-and-art-movement: missing processing directory",
+    "2015-margolin-v1-ch11-exhibitions-europe: missing processing directory",
+    "2015-margolin-v1-ch12-art-nouveau: missing processing directory",
+    "2015-margolin-v1-ch13-united-states: missing processing directory",
+    "2015-margolin-v1-ch14-canada-australia-new-zealand: missing processing directory",
+    "2015-margolin-v1-ch15-early-industrialization-elsewhere: missing processing directory",
+    "2015-margolin-v1-ch16-preindustrial-asia-africa: missing processing directory",
+    "2015-margolin-v1-ch17-modern-design-europe-and-america: missing processing directory",
+    "2015-margolin-v1-ch18-avant-garde: missing processing directory",
+    "2015-margolin-v1-ch19-first-world-war: missing processing directory",
+    "2015-margolin-v1-contents: missing processing directory",
+    "2015-margolin-v1-general-introduction: missing processing directory",
+    "2015-margolin-v1-personal-note: missing processing directory",
+    "2015-margolin-v1-prefaces: missing processing directory",
+    "2015-margolin-v1-translators-afterword: missing processing directory"
   ],
   "snapshot_disclaimer_missing": [],
   "current_health_exists": true,
@@ -207,7 +226,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 0,
+    "total_chapters": 4,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -217,7 +236,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 0,
+    "total_chapters": 4,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -226,14 +245,47 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 0,
+    "total_packages": 4,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 0,
+    "accepted_with_findings": 4,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
-    "packages": []
+    "packages": [
+      {
+        "package": "03-processing/2015-margolin-classical-early-byzantium",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:14bef8615dd9fd1de88bc95b4160d33047336ad52d6fb07732138d975f59f846",
+        "omission_count": 0,
+        "acceptance_boundary": "Markdown 全文、图注、章内书目及候选召回；同章 PDF 有定点对照。Markdown 内没有独立双语平行文本。外部史实验证及正式知识库写回尚未完成。"
+      },
+      {
+        "package": "03-processing/2015-margolin-world-history-design-v1-batch",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:dfd48ddf6db5574eb9e545b478e9a5fe198c7d65fc4541d42665d6758c2ba982",
+        "omission_count": 0,
+        "acceptance_boundary": "本批次 processing_scope.assets 所列 21 份 Markdown（卷首卷末材料 5 份、第 4、5、19 章及第 6–18 章正文），共 8,119 行，已逐段复读并由 source-map 跨度逐行无缺口覆盖（403 个块，unread_blocks 为 0）；各章随文图片引用及登记哈希已核对，另册彩图仅保留定位、未取得原图。跨栏、图注错位、字样转录及日期疑点已随跨度记录，历史事实未作独立验证。本批次不含第 1、2、3 章：第 3 章由独立批次 2015-margolin-classical-early-byzantium 完成验收，第 1、2 章按登记清单跳过，其补做属独立补审包；范围外原文待审。本批次仅完成摄入，正式知识写回为 0。"
+      },
+      {
+        "package": "03-processing/design-history-early-civilizations",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:d151ca2e039f7d7012cc89af4736e9a4f5ee91141a4e628a1e8808f2b9d466d0",
+        "omission_count": 0,
+        "acceptance_boundary": "本包 processing_scope 所列 1 份 Markdown（《世界设计史》第一卷 第2章，共 215 行）已逐段复读，并由 source-map 跨度逐行无缺口覆盖（34 个块）；该章 Markdown 无随文图片引用，未做图版核对。本文献与 2015-margolin-world-history-design-v1-batch 为同一著作的另一次转录，source_independence_group 同为 design-history，不构成独立来源。历史事实未作独立验证；正式知识写回为 0。"
+      },
+      {
+        "package": "03-processing/design-history-prehistory",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:8289a79ce74a43231fc2e5658bd8cf9d445785f77e9bc04a371bc15646302986",
+        "omission_count": 0,
+        "acceptance_boundary": "本包 processing_scope 所列 1 份 Markdown（《世界设计史》第一卷 第1章，共 92 行）已逐段复读，并由 source-map 跨度逐行无缺口覆盖（17 个块）；该章 Markdown 无随文图片引用，未做图版核对。本文献与 2015-margolin-world-history-design-v1-batch 为同一著作的另一次转录，source_independence_group 同为 design-history，不构成独立来源。历史事实未作独立验证；正式知识写回为 0。"
+      }
+    ]
   },
   "rule_drift": {
     "findings": 0,
@@ -409,12 +461,12 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 126,
+    "total": 120,
     "rule_authority": 20,
     "frontmatter": 20,
     "verification_semantics": 20,
     "traceability": 15,
-    "dataflow": 6,
+    "dataflow": 0,
     "report_freshness": 10,
     "engineering_safety": 5,
     "recall_quality": 15,
@@ -468,23 +520,43 @@
       ]
     },
     "candidate_debt": {
-      "total": 0,
-      "by_origin_type": {},
-      "by_candidate_type": {},
-      "by_state": {}
+      "total": 1108,
+      "by_origin_type": {
+        "source": 1108
+      },
+      "by_candidate_type": {
+        "claim": 82,
+        "evidence": 1,
+        "unit": 1025
+      },
+      "by_state": {
+        "needs_evidence": 74,
+        "ready_for_review": 1034
+      }
     },
     "candidate_inventory": {
-      "total": 0,
-      "by_origin_type": {},
-      "by_candidate_type": {},
-      "by_state": {},
-      "by_lifecycle_class": {}
+      "total": 1108,
+      "by_origin_type": {
+        "source": 1108
+      },
+      "by_candidate_type": {
+        "claim": 82,
+        "evidence": 1,
+        "unit": 1025
+      },
+      "by_state": {
+        "needs_evidence": 74,
+        "ready_for_review": 1034
+      },
+      "by_lifecycle_class": {
+        "active": 1108
+      }
     },
     "research_debt": {
       "single_source_units": 18,
       "tentative_units": 19,
       "low_confidence_units": 0,
-      "candidates_needing_evidence": 0,
+      "candidates_needing_evidence": 74,
       "units_missing_hierarchy_assignment": 19
     }
   },

@@ -2,31 +2,59 @@
   "schema_version": "1.1",
   "generator": "scripts/build_discovery_index.py",
   "parameters": [],
-  "baseline_input_fingerprint": "sha256:5fa6a62a552d8330a5bfad306b0a4a28d67538ed176e639177af0ff2bca78154",
+  "baseline_input_fingerprint": "sha256:a7fc303dd9a2f05664d550f2cf961810ffefd4fb98e9615c68d24ed297c2afa1",
   "input_state": {
+    "03-processing/2015-margolin-classical-early-byzantium/candidate-ledger.jsonl": "sha256:97627cb10a9b13c800bdba8026e13ed30377020856467479b68f0fec0ca509f9",
+    "03-processing/2015-margolin-world-history-design-v1-batch/candidate-ledger.jsonl": "sha256:14dd2dfde3cb671c9f52e5915e3ad0284f8cd8c4f7b2c67d9ff7e51ada55c627",
+    "03-processing/design-history-early-civilizations/candidate-ledger.jsonl": "sha256:03e7c593fad8da094b08578e4d6bbfc4f8409b74fced1d804bfa92351a22e99e",
+    "03-processing/design-history-prehistory/candidate-ledger.jsonl": "sha256:e0b1d2840fda782aa25b4ecdf148f1fc2f8b8d2fec1a48ad6d73ec9f41afdeee",
     "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88"
   },
   "source_counts": {
+    "03-processing/2015-margolin-classical-early-byzantium/candidate-ledger.jsonl": 84,
+    "03-processing/2015-margolin-world-history-design-v1-batch/candidate-ledger.jsonl": 986,
+    "03-processing/design-history-early-civilizations/candidate-ledger.jsonl": 25,
+    "03-processing/design-history-prehistory/candidate-ledger.jsonl": 13,
     "04-knowledge/quality/relation-candidates.yml": 0
   },
   "candidate_transition_source_counts": {},
   "applied_candidate_transition_counts": {},
   "candidate_counts": {
-    "total": 0,
-    "by_origin_type": {},
-    "by_candidate_type": {},
-    "by_state": {},
-    "by_lifecycle_class": {}
+    "total": 1108,
+    "by_origin_type": {
+      "source": 1108
+    },
+    "by_candidate_type": {
+      "claim": 82,
+      "evidence": 1,
+      "unit": 1025
+    },
+    "by_state": {
+      "needs_evidence": 74,
+      "ready_for_review": 1034
+    },
+    "by_lifecycle_class": {
+      "active": 1108
+    }
   },
   "actionable_candidate_counts": {
-    "total": 0,
-    "by_origin_type": {},
-    "by_candidate_type": {},
-    "by_state": {}
+    "total": 1108,
+    "by_origin_type": {
+      "source": 1108
+    },
+    "by_candidate_type": {
+      "claim": 82,
+      "evidence": 1,
+      "unit": 1025
+    },
+    "by_state": {
+      "needs_evidence": 74,
+      "ready_for_review": 1034
+    }
   },
   "legacy_projection_normalizations": {},
   "issues": [],
   "output_hashes": {
-    "06-runtime/state/candidate-index.jsonl": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    "06-runtime/state/candidate-index.jsonl": "sha256:773e32de0fc9bf23e9613b3bc5abc8aaef0abd50772f98682bfbca07f756b826"
   }
 }

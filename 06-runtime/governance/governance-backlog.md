@@ -1,8 +1,8 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-03 16:50
-> Structural health: 126/130
+> Snapshot: 2026-12-04 22:37
+> Structural health: 120/130
 > Knowledge units: 19
 > Maturity metrics: unscored_semantic_maturity
 
@@ -34,7 +34,7 @@ No active items.
 | P1-TRANSLATION-NOTIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: notions.language_original | 1 missing | open |
 | P1-TRANSLATION-NOTIONS-TRANSLATION_STATUS | translation field coverage incomplete: notions.translation_status | 1 missing | open |
 | P1-TRANSLATION-INDEX-DRIFT | translation index differs from eligible knowledge units | expected=16, indexed=0 | open |
-| P1-DATAFLOW | source-to-processing dataflow is incomplete | 2 findings | open |
+| P1-DATAFLOW | source-to-processing dataflow is incomplete | 21 findings | open |
 
 ## System defects - P2
 
@@ -48,6 +48,7 @@ No active items.
 |---|---|---|---|
 | RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 18 | research_debt |
 | RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 19 | research_debt |
+| RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 74 | research_debt |
 | RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 19 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
@@ -55,11 +56,12 @@ No active items.
 | ID | Issue | Scope | Status |
 |---|---|---|---|
 | OPP-ISOLATED | isolated units may warrant relation review | 5 | candidate_opportunity |
+| OPP-CANDIDATES | active discovery candidates | 1108 | candidate_opportunity |
 
 ## Completed mechanical signals
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| C-FM | required frontmatter coverage complete | 2026-12-03 | completed |
-| C-VERIFY | verification state conflicts absent | 2026-12-03 | completed |
-| C-SCHEMA | deprecated type drift absent | 2026-12-03 | completed |
+| C-FM | required frontmatter coverage complete | 2026-12-04 | completed |
+| C-VERIFY | verification state conflicts absent | 2026-12-04 | completed |
+| C-SCHEMA | deprecated type drift absent | 2026-12-04 | completed |
