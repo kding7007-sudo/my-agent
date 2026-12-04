@@ -161,3 +161,45 @@ def test_blocked_batch_writes_no_knowledge_and_marks_blocked(monkeypatch):
         assert state["status"] == "blocked"
         assert ku.read_text(encoding="utf-8") == original
         assert not verifier.VERIFICATION_LOG.exists()
+
+
+def independence_entry(group: str, evidence_id: str) -> dict:
+    return {
+        "evidence_id": evidence_id,
+        "ku_path": "04-knowledge/units/terms/example.md",
+        "claim_target": "identity",
+        "match_quality": "strong",
+        "source_independence_group": group,
+    }
+
+
+def test_normalize_independence_group_maps_legacy_aliases():
+    assert verifier.normalize_independence_group("s1-design-history") == "design-history"
+    assert verifier.normalize_independence_group(" s1-design-history ") == "design-history"
+    assert verifier.normalize_independence_group("design-history") == "design-history"
+    assert verifier.normalize_independence_group(None) == ""
+
+
+def test_alias_groups_are_not_counted_as_second_source():
+    entries = [
+        independence_entry("design-history", "ev-a"),
+        independence_entry("s1-design-history", "ev-b"),
+    ]
+
+    changed = verifier._apply_independence_flags(entries)
+
+    assert changed == 0
+    assert not any(entry.get("second_source_confirmed") for entry in entries)
+
+
+def test_distinct_normalized_groups_still_confirm_second_source():
+    entries = [
+        independence_entry("design-history", "ev-a"),
+        independence_entry("s1-design-history", "ev-b"),
+        independence_entry("wikimedia", "ev-c"),
+    ]
+
+    changed = verifier._apply_independence_flags(entries)
+
+    assert changed == 3
+    assert all(entry.get("second_source_confirmed") for entry in entries)

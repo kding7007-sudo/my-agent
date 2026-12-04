@@ -28,6 +28,11 @@ BASE = Path(__file__).resolve().parents[1]
 VERIFICATION_LOG = BASE / "04-knowledge" / "quality" / "verification-log.md"
 EVIDENCE_FIELDS = ("evidence_status", "verification_level", "confidence", "consensus")
 SAFE_CONFIDENCE = {"medium", "low"}
+# 同一著作的不同转录可能登记成不同 group 字符串。比较独立性前先归并，
+# 否则同书两章会被误判成两个独立来源（治理契约：同一著作的不同章节不构成独立来源）。
+INDEPENDENCE_GROUP_ALIASES = {
+    "s1-design-history": "design-history",
+}
 FRONTMATTER_RE = re.compile(r"^\ufeff?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
 VERIFY_SECTION_RE = re.compile(r"(## 验证状态\n)(.*?)(?=\n## |\n---|\Z)", re.DOTALL)
 
@@ -188,6 +193,12 @@ def _input_fingerprint(path: Path) -> str:
     return f"sha256:{digest}"
 
 
+def normalize_independence_group(value: object) -> str:
+    """把同一来源的多种 group 写法归并为规范值，再用于独立性比较。"""
+    key = str(value or "").strip()
+    return INDEPENDENCE_GROUP_ALIASES.get(key, key)
+
+
 def _apply_independence_flags(entries: list[dict]) -> int:
     """仅显式 independence group 可支持第二独立来源判定。"""
     groups: dict[str, list[dict]] = {}
@@ -204,7 +215,9 @@ def _apply_independence_flags(entries: list[dict]) -> int:
             and not entry.get("conflicting_fields")
             and entry.get("source_independence_group")
         ]
-        independence_groups = {entry["source_independence_group"] for entry in eligible}
+        independence_groups = {
+            normalize_independence_group(entry["source_independence_group"]) for entry in eligible
+        }
         if len(independence_groups) < 2:
             continue
         for entry in eligible:
