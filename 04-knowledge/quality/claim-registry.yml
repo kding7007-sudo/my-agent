@@ -1,5 +1,5 @@
 # 断言表（claim-registry）
-# total: 13
+# total: 19
 - claim_id: claim-2026-001
   claim_type: factual
   statement_zh: 奥杜韦样品是现存最早可辨识的工具
@@ -179,6 +179,90 @@
     source_span: 最早的工具 · 奥瑞纳段（第49–50行）
   supports: []
   supported_by: [ev-2026-013]
+  status: source_backed
+  confidence: medium
+  consensus: tentative
+- claim_id: claim-2026-014
+  claim_type: contested
+  statement_zh: 阿舍利手斧的用途尚无定论，科恩与米森以部分手斧的对称性、超越使用需求的技巧及异常尺寸提出象征性或择偶展示的解释
+  statement_en: The function of Acheulean handaxes remains unsettled; Kohn and Mithen propose a symbolic or courtship-display explanation based on the symmetry, skill beyond practical need, and unusual size of some handaxes
+  subject_ku: 04-knowledge/units/terms/acheulean-handaxe.md
+  claim_scope: contested_claim
+  source:
+    doc_id: design-history-prehistory
+    source_span: 最早的工具 · 阿舍利段（第45行）
+  supports: []
+  supported_by: [ev-2026-014]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-015
+  claim_type: factual
+  statement_zh: 镰刀可追溯至距今18,000至8,000年，最早的镰刀为火石锯齿刀片嵌入弯曲木柄或骨柄的复合工具
+  statement_en: Sickles date back 18,000 to 8,000 years; the earliest sickles were composite tools of serrated flint blades set into a curved wooden or bone handle
+  subject_ku: 04-knowledge/units/terms/sickle.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-prehistory
+    source_span: 最早的工具 · 定居、扁斧和镰刀段（第61行）
+  supports: []
+  supported_by: [ev-2026-015]
+  status: source_backed
+  confidence: medium
+  consensus: tentative
+- claim_id: claim-2026-016
+  claim_type: historiographic
+  statement_zh: 原书载解释岩画意义的早期设想（狩猎魔力、洞穴作为朝拜场所的宗教意义）近年遭到否定，研究者更倾向将其诠释为对狩猎者实际观察的描述
+  statement_en: The source reports that earlier explanations of rock art (hunting magic, religious meaning from caves used as places of worship) have recently been rejected, with researchers favouring a reading as depictions of hunters' actual observation
+  subject_ku: 04-knowledge/units/terms/rock-art.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: design-history-prehistory
+    source_span: 洞穴和岩石绘画 · 第71行
+  supports: []
+  supported_by: [ev-2026-016]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-017
+  claim_type: historiographic
+  statement_zh: 岩画与早期文字系统同源于群体经验的可视化表现，但两者之间不存在已确定的直接演化链条
+  statement_en: Rock art and early writing systems both derive from visual expression of collective experience, but no established direct evolutionary chain links the two
+  subject_ku: 04-knowledge/units/terms/rock-art.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: design-history-prehistory
+    source_span: 文献综述 · 第81行
+  supports: []
+  supported_by: [ev-2026-016]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-018
+  claim_type: factual
+  statement_zh: 腓尼基人定居于地中海东岸（今黎巴嫩及叙利亚、以色列部分地区），以船员、贸易商和殖民者著称，文化高峰出现在公元前1200—前800年
+  statement_en: The Phoenicians settled the eastern Mediterranean coast (modern Lebanon and parts of Syria and Israel), were known as sailors, traders and colonizers, and their cultural peak fell between 1200 and 800 BCE
+  subject_ku: 04-knowledge/units/cultures/phoenician-culture.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 腓尼基（第53–68行）
+  supports: []
+  supported_by: [ev-2026-018]
+  status: source_backed
+  confidence: medium
+  consensus: tentative
+- claim_id: claim-2026-019
+  claim_type: factual
+  statement_zh: 商朝以制造各式青铜器为核心活动，青铜主要用于武器、战车挽具与礼器，其城市中有宫殿和皇家陵墓
+  statement_en: Bronze manufacture was the core activity of Shang culture; bronze served mainly for weapons, chariot fittings and ritual vessels, and its cities contained palaces and royal tombs
+  subject_ku: 04-knowledge/units/polities/shang-dynasty.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 中国 · 商朝（第143行）
+  supports: []
+  supported_by: [ev-2026-019]
   status: source_backed
   confidence: medium
   consensus: tentative

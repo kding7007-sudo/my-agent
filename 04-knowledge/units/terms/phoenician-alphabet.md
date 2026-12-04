@@ -15,6 +15,14 @@ confidence: medium
 consensus: tentative
 source_count: 1
 version: 2
+relations:
+  - target: ../cultures/phoenician-culture.md
+    relation_type: introduced_by
+    evidence: "S2 腓尼基 · 字母段：腓尼基人在北闪米特字母基础上发明该字母系统"
+    evidence_ref:
+      doc_id: design-history-early-civilizations
+      source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
+    review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-02
 ---
@@ -41,7 +49,7 @@ last_verified: 2026-12-02
 
 ## 关系
 
-无。
+- [腓尼基文化（Phoenician culture）](../cultures/phoenician-culture.md)：腓尼基人在叙利亚北闪米特字母基础上发明了该系统。
 
 ## 验证状态
 

@@ -15,6 +15,14 @@ confidence: medium
 consensus: tentative
 source_count: 1
 version: 1
+relations:
+  - target: ../polities/shang-dynasty.md
+    relation_type: introduced_by
+    evidence: "S2 中国 · 商朝段：范铸法由商朝最先应用"
+    evidence_ref:
+      doc_id: design-history-early-civilizations
+      source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
+    review_status: evidence_backed_relation
 evidence_status: unverified
 ---
 ## 描述
@@ -39,4 +47,4 @@ evidence_status: unverified
 
 ## 关系
 
-无。
+- [商朝（Shang dynasty）](../polities/shang-dynasty.md)：原书称范铸法由商朝最先应用，二里头遗址「极有可能」以此法铸造青铜器。
