@@ -178,6 +178,55 @@ def _materialized_theme_target(theme_code):
             return f"themes/{path.name}"
     return ""
 
+
+ALLOWED_HIERARCHY_ROLES = {
+    "term_anchor", "representative_work", "key_person", "key_institution",
+    "geographical_context", "source_publication", "procedure", "evidence_event",
+    "historical_context", "counterexample", "boundary_case", "supporting_source",
+    "contested_claim",
+}
+
+
+def _hierarchy_relations(source_rel, source_type, fm_data):
+    """按已材质化的 structure 节点生成五级层级 member_of 关系。
+
+    未落盘的 theme/topic 一律跳过，不做文件名推测。
+    """
+    relations = []
+    role = str(fm_data.get("role_in_theme") or "").strip()
+    theme_target = _materialized_theme_target(fm_data.get("primary_theme"))
+    if theme_target and role in ALLOWED_HIERARCHY_ROLES:
+        relations.append({
+            "source": source_rel, "source_type": source_type,
+            "target": f"structure/{theme_target}", "target_type": "theme",
+            "relation_type": "member_of",
+            "note": f"hierarchy Theme role: {role}",
+            "evidence": f"hierarchy.role_in_theme: {role}",
+            "confidence": "high",
+            "relation_source": "inferred_by_rule",
+            "bidirectional_required": False,
+            "review_status": "auto_validated",
+        })
+
+    for membership in fm_data.get("topic_memberships", []) or []:
+        if not isinstance(membership, dict):
+            continue
+        topic_target = _materialized_structure_target(str(membership.get("topic") or ""))
+        topic_role = str(membership.get("role") or "").strip()
+        if topic_target and topic_target.startswith("topics/") and topic_role in ALLOWED_HIERARCHY_ROLES:
+            relations.append({
+                "source": source_rel, "source_type": source_type,
+                "target": f"structure/{topic_target}", "target_type": "topic",
+                "relation_type": "member_of",
+                "note": f"hierarchy Topic role: {topic_role}",
+                "evidence": f"hierarchy.topic_memberships.role: {topic_role}",
+                "confidence": "high",
+                "relation_source": "inferred_by_rule",
+                "bidirectional_required": False,
+                "review_status": "auto_validated",
+            })
+    return relations
+
 def _finalize(source, stype, rel, src):
     target = _normalize_target_path(rel.get("target", ""), source)
     has_evidence = bool(rel.get("evidence") or rel.get("evidence_ref") or rel.get("claim_id"))
@@ -258,44 +307,7 @@ for f, dname in iter_all_units():
             relations.append(_finalize(source_rel, source_type, rel_item, "explicit"))
 
     # ── Source 2: five-level hierarchy memberships ──
-    allowed_hierarchy_roles = {
-        "term_anchor", "representative_work", "key_person", "key_institution",
-        "geographical_context", "source_publication", "procedure", "evidence_event",
-        "historical_context", "counterexample", "boundary_case", "supporting_source",
-        "contested_claim",
-    }
-    role = str(fm_data.get("role_in_theme") or "").strip()
-    theme_target = _materialized_theme_target(fm_data.get("primary_theme"))
-    if theme_target and role in allowed_hierarchy_roles:
-        relations.append({
-            "source": source_rel, "source_type": source_type,
-            "target": f"structure/{theme_target}", "target_type": "theme",
-            "relation_type": "member_of",
-            "note": f"hierarchy Theme role: {role}",
-            "evidence": f"hierarchy.role_in_theme: {role}",
-            "confidence": "high",
-            "relation_source": "inferred_by_rule",
-            "bidirectional_required": False,
-            "review_status": "auto_validated",
-        })
-
-    for membership in fm_data.get("topic_memberships", []) or []:
-        if not isinstance(membership, dict):
-            continue
-        topic_target = _materialized_structure_target(str(membership.get("topic") or ""))
-        topic_role = str(membership.get("role") or "").strip()
-        if topic_target and topic_target.startswith("topics/") and topic_role in allowed_hierarchy_roles:
-            relations.append({
-                "source": source_rel, "source_type": source_type,
-                "target": f"structure/{topic_target}", "target_type": "topic",
-                "relation_type": "member_of",
-                "note": f"hierarchy Topic role: {topic_role}",
-                "evidence": f"hierarchy.topic_memberships.role: {topic_role}",
-                "confidence": "high",
-                "relation_source": "inferred_by_rule",
-                "bidirectional_required": False,
-                "review_status": "auto_validated",
-            })
+    relations.extend(_hierarchy_relations(source_rel, source_type, fm_data))
 
     # ── Source 3: legacy related ──
     in_rel = False

@@ -8,6 +8,27 @@ import unittest
 from pathlib import Path
 
 
+def structure_root(files):
+    """返回 (临时目录上下文, 已材质化 structure 的临时根)。"""
+    tmp = tempfile.TemporaryDirectory()
+    root = Path(tmp.name)
+    for relative, text in files.items():
+        path = root / "04-knowledge" / "structure" / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+    return tmp, root
+
+
+@contextlib.contextmanager
+def patched_base(module, root):
+    original = module.BASE
+    module.BASE = root
+    try:
+        yield root
+    finally:
+        module.BASE = original
+
+
 def load_module():
     original_argv = sys.argv[:]
     try:
@@ -125,16 +146,27 @@ class PlanRelationCandidatesTests(unittest.TestCase):
         self.assertEqual(self.module._materialized_structure_target("C.6"), "")
 
     def test_theme_code_resolves_through_frontmatter(self):
-        self.assertEqual(
-            self.module._materialized_theme_target("C.6"),
-            "themes/c6-twentieth-century-visualization.md",
-        )
+        tmp, root = structure_root({"themes/c6-twentieth-century-visualization.md": "---\ntheme_code: C.6\n---\n"})
+        with tmp:
+            with patched_base(self.module, root):
+                self.assertEqual(
+                    self.module._materialized_theme_target("C.6"),
+                    "themes/c6-twentieth-century-visualization.md",
+                )
+                self.assertEqual(self.module._materialized_theme_target("C.9"), "")
 
     def test_existing_topic_path_is_resolved(self):
-        self.assertEqual(
-            self.module._materialized_structure_target("topics/visualization-and-governance.md"),
-            "topics/visualization-and-governance.md",
-        )
+        tmp, root = structure_root({"topics/visualization-and-governance.md": "---\nlevel: topic\n---\n"})
+        with tmp:
+            with patched_base(self.module, root):
+                self.assertEqual(
+                    self.module._materialized_structure_target("topics/visualization-and-governance.md"),
+                    "topics/visualization-and-governance.md",
+                )
+                self.assertEqual(
+                    self.module._materialized_structure_target("topics/never-materialized.md"),
+                    "",
+                )
 
     def test_weak_association_pair_is_not_recalled_as_candidate(self):
         source = "terms/source.md"

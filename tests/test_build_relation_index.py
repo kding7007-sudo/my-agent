@@ -19,6 +19,28 @@ def load_module():
         sys.argv = original_argv
 
 
+@contextlib.contextmanager
+def structure_fixture(files):
+    """在临时目录里材质化 structure 节点，避免测试依赖仓库当前内容。"""
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        for relative, text in files.items():
+            path = root / relative
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8")
+        yield root
+
+
+@contextlib.contextmanager
+def patched_structure(module, root):
+    original = module.STRUCTURE
+    module.STRUCTURE = root
+    try:
+        yield root
+    finally:
+        module.STRUCTURE = original
+
+
 class BuildRelationIndexTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -125,25 +147,53 @@ class BuildRelationIndexTests(unittest.TestCase):
         self.assertEqual(self.module._materialized_structure_target("B.2"), "")
 
     def test_theme_code_resolves_through_materialized_theme_frontmatter(self):
-        self.assertEqual(
-            self.module._materialized_theme_target("B.2"),
-            "themes/b2-geometric-quantitative-encoding.md",
-        )
+        with structure_fixture({"themes/b2-geometric-quantitative-encoding.md": "---\ntheme_code: B.2\n---\n"}) as root:
+            with patched_structure(self.module, root):
+                self.assertEqual(
+                    self.module._materialized_theme_target("B.2"),
+                    "themes/b2-geometric-quantitative-encoding.md",
+                )
+                self.assertEqual(self.module._materialized_theme_target("B.9"), "")
 
     def test_existing_structure_path_is_accepted(self):
-        self.assertEqual(
-            self.module._materialized_structure_target("topics/visualization-as-reform-tool.md"),
-            "topics/visualization-as-reform-tool.md",
-        )
+        files = {"topics/visualization-as-reform-tool.md": "---\nlevel: topic\n---\n"}
+        with structure_fixture(files) as root:
+            with patched_structure(self.module, root):
+                self.assertEqual(
+                    self.module._materialized_structure_target("topics/visualization-as-reform-tool.md"),
+                    "topics/visualization-as-reform-tool.md",
+                )
+                self.assertEqual(
+                    self.module._materialized_structure_target("topics/never-materialized.md"),
+                    "",
+                )
 
     def test_hierarchy_relations_use_structure_root_targets(self):
-        hierarchy_relations = [
-            relation
-            for relation in self.module.relations
-            if str(relation.get("evidence") or "").startswith("hierarchy.")
-        ]
-        self.assertTrue(hierarchy_relations)
+        files = {
+            "themes/b2-geometric-quantitative-encoding.md": "---\ntheme_code: B.2\n---\n",
+            "topics/visualization-as-reform-tool.md": "---\nlevel: topic\n---\n",
+        }
+        frontmatter = {
+            "primary_theme": "B.2",
+            "role_in_theme": "term_anchor",
+            "topic_memberships": [
+                {"topic": "topics/visualization-as-reform-tool.md", "role": "key_person"},
+                {"topic": "topics/never-materialized.md", "role": "key_person"},
+            ],
+        }
+        with structure_fixture(files) as root:
+            with patched_structure(self.module, root):
+                hierarchy_relations = self.module._hierarchy_relations(
+                    "terms/example.md", "term", frontmatter
+                )
+
+        self.assertEqual(len(hierarchy_relations), 2)
         self.assertTrue(all(relation["target"].startswith("structure/") for relation in hierarchy_relations))
+        self.assertTrue(all(str(relation["evidence"]).startswith("hierarchy.") for relation in hierarchy_relations))
+        self.assertEqual(
+            {relation["target_type"] for relation in hierarchy_relations},
+            {"theme", "topic"},
+        )
 
     def test_stable_generated_date_preserves_date_for_unchanged_content(self):
         with tempfile.TemporaryDirectory() as tmp:
