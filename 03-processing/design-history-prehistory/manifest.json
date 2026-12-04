@@ -1,0 +1,79 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "design-history-prehistory",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/design-history-prehistory/ch1-prehistory.md",
+      "sha256": "sha256:73ce21dd621619956d90593f87ca2dd666b26d1a27bc06e610c0e80965dbfae4",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:8289a79ce74a43231fc2e5658bd8cf9d445785f77e9bc04a371bc15646302986",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/design-history-prehistory/ch1-prehistory.md"
+    ]
+  },
+  "source_independence_group": "design-history",
+  "bibliographic_identification": {
+    "chapter": "第 1 章 史前时代",
+    "title": "未载",
+    "author": "未载",
+    "edition": "未载",
+    "publication": "未载"
+  },
+  "knowledge_screening": {
+    "repo_head": "adfda6ab1c18593d2b5589c1fda40090e0e91297",
+    "indexes": [
+      "04-knowledge/units/",
+      "04-knowledge/quality/claim-registry.yml",
+      "04-knowledge/quality/relation-index.yml",
+      "04-knowledge/quality/translation-index.yml",
+      "06-runtime/state/candidate-index.jsonl"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 17,
+    "source_blocks_reviewed": 17,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 92,
+    "scope_lines_reviewed": 92
+  },
+  "candidate_counts": {
+    "total": 13,
+    "by_state": {
+      "ready_for_review": 5,
+      "needs_evidence": 8
+    },
+    "by_type": {
+      "claim": 13
+    }
+  },
+  "knowledge_writeback": {
+    "status": "deferred",
+    "applied_count": 0,
+    "reason": "补审候选保留待复核。"
+  },
+  "output_hashes": {
+    "candidate-ledger.jsonl": "sha256:e0b1d2840fda782aa25b4ecdf148f1fc2f8b8d2fec1a48ad6d73ec9f41afdeee",
+    "semantic-units.jsonl": "sha256:6ee033c59cce6f759983a2700cceb7680973c7a08c7f2589a4dccdb0e8a12849",
+    "source-map.jsonl": "sha256:e8d55aec654406f3955537a9ce1afb5b3e7f1ab1f1b29e226c75cf35d40f13f7",
+    "summary.md": "sha256:9a741247b99abcbad399dc9df9f520f2e028e2e32723ceb132d2c32dd5de910b"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Codex",
+    "reviewed_at": "2026-12-04T22:35:33+08:00",
+    "omission_count": 0,
+    "source_version": "sha256:8289a79ce74a43231fc2e5658bd8cf9d445785f77e9bc04a371bc15646302986",
+    "acceptance_boundary": "本包 processing_scope 所列 1 份 Markdown（《世界设计史》第一卷 第1章，共 92 行）已逐段复读，并由 source-map 跨度逐行无缺口覆盖（17 个块）；该章 Markdown 无随文图片引用，未做图版核对。本文献与 2015-margolin-world-history-design-v1-batch 为同一著作的另一次转录，source_independence_group 同为 design-history，不构成独立来源。历史事实未作独立验证；正式知识写回为 0。"
+  }
+}

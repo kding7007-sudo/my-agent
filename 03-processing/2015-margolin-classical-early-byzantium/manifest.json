@@ -1,0 +1,95 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2015-margolin-classical-early-byzantium",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-classical-early-byzantium/ch3-classical-early-byzantium.md",
+      "sha256": "sha256:36eccb8552be7f276b8568d60aad4588819146ba5532a789baf64b3a748d6ef0",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:14bef8615dd9fd1de88bc95b4160d33047336ad52d6fb07732138d975f59f846",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-classical-early-byzantium/ch3-classical-early-byzantium.md"
+    ]
+  },
+  "source_independence_group": "design-history",
+  "bibliographic_identification": {
+    "citation": "维克多·马格林，《世界设计史》第一卷，第3章「古典时期和早期拜占庭」（中文 MinerU 转录）。",
+    "publisher_catalog": "https://www.bloomsbury.com/ca/world-history-of-design-volume-1-9781472568946/",
+    "original_basename": "MinerU_markdown_第3章_古典时期和早期拜占庭_2128444477369593856.md",
+    "original_raw_sha256": "sha256:36eccb8552be7f276b8568d60aad4588819146ba5532a789baf64b3a748d6ef0"
+  },
+  "review_reference": {
+    "kind": "same_edition_pdf_crosscheck",
+    "filename": "第3章 古典时期和早期拜占庭.pdf",
+    "raw_sha256": "sha256:ca209e043f6e10f57b240fbfbcb059b0fb48e1324e3c9ea4dc27c5c727a3f776",
+    "figures_reviewed": [
+      "3.01",
+      "3.02",
+      "3.03",
+      "3.04",
+      "3.05",
+      "3.06",
+      "3.07"
+    ]
+  },
+  "knowledge_screening": {
+    "repo_head": "adfda6ab1c18593d2b5589c1fda40090e0e91297",
+    "indexes": [
+      "04-knowledge/units/",
+      "04-knowledge/quality/claim-registry.yml",
+      "04-knowledge/quality/relation-index.yml",
+      "04-knowledge/quality/translation-index.yml",
+      "06-runtime/state/candidate-index.jsonl",
+      "04-knowledge/structure/hierarchy/index.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 34,
+    "source_blocks_reviewed": 34,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 252,
+    "scope_lines_reviewed": 252
+  },
+  "candidate_counts": {
+    "by_state": {
+      "ready_for_review": 69,
+      "needs_evidence": 15
+    },
+    "by_type": {
+      "unit": 67,
+      "claim": 16,
+      "evidence": 1
+    },
+    "total": 84
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Codex",
+    "reviewed_at": "2026-12-03T19:13:54+08:00",
+    "source_version": "sha256:14bef8615dd9fd1de88bc95b4160d33047336ad52d6fb07732138d975f59f846",
+    "omission_count": 0,
+    "acceptance_boundary": "Markdown 全文、图注、章内书目及候选召回；同章 PDF 有定点对照。Markdown 内没有独立双语平行文本。外部史实验证及正式知识库写回尚未完成。"
+  },
+  "knowledge_writeback": {
+    "status": "deferred",
+    "applied_count": 0,
+    "reason": "正式五级层级尚未配置；补证需 verify。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:c76099b55781f19d8ba7232e1a70e069e0190c21d807a7cadbb2a9634b74a05a",
+    "semantic-units.jsonl": "sha256:93220514cad9dc5959d320378c29d457c31bb8a1b30cfd08b1f6306fd016668c",
+    "candidate-ledger.jsonl": "sha256:97627cb10a9b13c800bdba8026e13ed30377020856467479b68f0fec0ca509f9",
+    "summary.md": "sha256:c344f177fe5a642ab09afa054ee99dfe457ff7939b7165faff9e7bd99c6db61e"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "doc_id": "2015-margolin-world-history-design-v1-batch",
+  "status": "completed",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "input_fingerprint": "sha256:dfd48ddf6db5574eb9e545b478e9a5fe198c7d65fc4541d42665d6758c2ba982",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-v1-contents/contents.md",
+      "sha256": "sha256:2ab2708f64735639cb9c433fc7a3df79e2e3a2c1172740dcfceaac9e5a6c5878",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-prefaces/prefaces.md",
+      "sha256": "sha256:4158e68df51869cfe18f6dcfd171087201965d00ca4956165c35edf8ea45eb5f",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-general-introduction/general-introduction.md",
+      "sha256": "sha256:9872eb211fe8c8002dac4f9fe74ab90fce641ea9c96911893fdd4de77242e9bd",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-personal-note/personal-note.md",
+      "sha256": "sha256:910ff4525208e8c07ef9ebc40d828b5dc9ec541a9d3a5acd405ec7227d2d9c56",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-translators-afterword/translators-afterword.md",
+      "sha256": "sha256:48864827a1cdf567a6189c64ba16c8272614930506443ef26dc37b903f190ca9",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch04-medieval-europe-and-islam/ch04-medieval-europe-and-islam.md",
+      "sha256": "sha256:aedaa79cf55ec2c116455c58fa3fc27863a0c1f2b0c0ea2d3211ed08f5e4b433",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch05-asia-africa-and-americas/ch05-asia-africa-and-americas.md",
+      "sha256": "sha256:d4787020e702c373b8523256cde505a070d1a1c41badde9b44c3ff3790993e13",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch06-renaissance-and-ottoman/ch06-renaissance-and-ottoman.md",
+      "sha256": "sha256:19b48fd75ef2aeffb3299e8957e0d3fc1e0e2723cb4c4c79a35070ad124a2467",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch07-cultural-encounters/ch07-cultural-encounters.md",
+      "sha256": "sha256:ff94a6c415165b44296578a283d0b1dd6aaf2e817e02a7d003762b159614984e",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch08-industrial-revolution/ch08-industrial-revolution.md",
+      "sha256": "sha256:2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch09-exhibitions-britain/ch09-exhibitions-britain.md",
+      "sha256": "sha256:ed7bd97ec023218c5017f2b11e5af5b281efb93faf83fa9297e645bb71a7f3bd",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch10-craft-ideal-and-art-movement/ch10-craft-ideal-and-art-movement.md",
+      "sha256": "sha256:63bcf05bb2f96c764276375df4704e41c124bdbf11343460e5eaf3edffa3ed3d",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch11-exhibitions-europe/ch11-exhibitions-europe.md",
+      "sha256": "sha256:50c303ff3c475e3cc335afa65ee2b05c53f92ab63d68c55156d34618e61adac7",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch12-art-nouveau/ch12-art-nouveau.md",
+      "sha256": "sha256:e0f60ce2370b983ccdb064d059e974fd126220710827641f1de706c398a6bde8",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch13-united-states/ch13-united-states.md",
+      "sha256": "sha256:d2cc49bd889917942236eafe4ee7ee593061458b6508a93d3ad743af6f65f28f",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch14-canada-australia-new-zealand/ch14-canada-australia-new-zealand.md",
+      "sha256": "sha256:acf58a51ba6c1db17ed16aadc95bd7cfa1dff508955809b31a8f2549026d8960",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch15-early-industrialization-elsewhere/ch15-early-industrialization-elsewhere.md",
+      "sha256": "sha256:57f8060c6573794806182d94e2c4b7668fe99d01878f553d52ae6cb521bece73",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch16-preindustrial-asia-africa/ch16-preindustrial-asia-africa.md",
+      "sha256": "sha256:c2fd00c5a56a1df0ce2081bae5335e956b3db64d91c82b5085851940009c1f20",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch17-modern-design-europe-and-america/ch17-modern-design-europe-and-america.md",
+      "sha256": "sha256:9d68a078b4742a199b8ea0b37270b8f81e5e55c2aa3a999e4c8605f19375f637",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch18-avant-garde/ch18-avant-garde.md",
+      "sha256": "sha256:1af38e747079f3fd05851c3609c10da960bfd4d1a6da5d2d2744d92436214cab",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2015-margolin-v1-ch19-first-world-war/ch19-first-world-war.md",
+      "sha256": "sha256:2e3a3a88e036c0d2c941c637d150dd12beec93dd50786d22c7c7680410e746b0",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-v1-contents/contents.md",
+      "02-sources/2015-margolin-v1-prefaces/prefaces.md",
+      "02-sources/2015-margolin-v1-general-introduction/general-introduction.md",
+      "02-sources/2015-margolin-v1-personal-note/personal-note.md",
+      "02-sources/2015-margolin-v1-translators-afterword/translators-afterword.md",
+      "02-sources/2015-margolin-v1-ch04-medieval-europe-and-islam/ch04-medieval-europe-and-islam.md",
+      "02-sources/2015-margolin-v1-ch05-asia-africa-and-americas/ch05-asia-africa-and-americas.md",
+      "02-sources/2015-margolin-v1-ch19-first-world-war/ch19-first-world-war.md",
+      "02-sources/2015-margolin-v1-ch06-renaissance-and-ottoman/ch06-renaissance-and-ottoman.md",
+      "02-sources/2015-margolin-v1-ch07-cultural-encounters/ch07-cultural-encounters.md",
+      "02-sources/2015-margolin-v1-ch08-industrial-revolution/ch08-industrial-revolution.md",
+      "02-sources/2015-margolin-v1-ch09-exhibitions-britain/ch09-exhibitions-britain.md",
+      "02-sources/2015-margolin-v1-ch10-craft-ideal-and-art-movement/ch10-craft-ideal-and-art-movement.md",
+      "02-sources/2015-margolin-v1-ch11-exhibitions-europe/ch11-exhibitions-europe.md",
+      "02-sources/2015-margolin-v1-ch12-art-nouveau/ch12-art-nouveau.md",
+      "02-sources/2015-margolin-v1-ch13-united-states/ch13-united-states.md",
+      "02-sources/2015-margolin-v1-ch14-canada-australia-new-zealand/ch14-canada-australia-new-zealand.md",
+      "02-sources/2015-margolin-v1-ch15-early-industrialization-elsewhere/ch15-early-industrialization-elsewhere.md",
+      "02-sources/2015-margolin-v1-ch16-preindustrial-asia-africa/ch16-preindustrial-asia-africa.md",
+      "02-sources/2015-margolin-v1-ch17-modern-design-europe-and-america/ch17-modern-design-europe-and-america.md",
+      "02-sources/2015-margolin-v1-ch18-avant-garde/ch18-avant-garde.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 403,
+    "source_blocks_reviewed": 403,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 21,
+    "scope_assets_reviewed": 21,
+    "scope_lines_total": 8119,
+    "scope_lines_reviewed": 8119
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Codex",
+    "reviewed_at": "2026-12-04T22:18:17+08:00",
+    "source_version": "sha256:dfd48ddf6db5574eb9e545b478e9a5fe198c7d65fc4541d42665d6758c2ba982",
+    "omission_count": 0,
+    "acceptance_boundary": "本批次 processing_scope.assets 所列 21 份 Markdown（卷首卷末材料 5 份、第 4、5、19 章及第 6–18 章正文），共 8,119 行，已逐段复读并由 source-map 跨度逐行无缺口覆盖（403 个块，unread_blocks 为 0）；各章随文图片引用及登记哈希已核对，另册彩图仅保留定位、未取得原图。跨栏、图注错位、字样转录及日期疑点已随跨度记录，历史事实未作独立验证。本批次不含第 1、2、3 章：第 3 章由独立批次 2015-margolin-classical-early-byzantium 完成验收，第 1、2 章按登记清单跳过，其补做属独立补审包；范围外原文待审。本批次仅完成摄入，正式知识写回为 0。"
+  },
+  "candidate_counts": {
+    "total": 986,
+    "by_state": {
+      "ready_for_review": 956,
+      "needs_evidence": 30
+    }
+  },
+  "source_independence_group": "design-history",
+  "registration_inventory": {
+    "path": "registration-inventory.json",
+    "sha256": "sha256:53f23441880ccb4cd4d664ff2c2f0d7ddb01bdedd7e6654cf8edfcda0e586d1e"
+  },
+  "pending_source_refs": [],
+  "output_hashes": {
+    "source-map.jsonl": "sha256:02d966335f3a1d326daff27921ab5e8ca677e7d40eec814a40c4aa884e0a3072",
+    "semantic-units.jsonl": "sha256:ae753c94c3b4ba6ec34271b7674acf851e4ec010452c4054fa26d25ee74f547f",
+    "candidate-ledger.jsonl": "sha256:14dd2dfde3cb671c9f52e5915e3ad0284f8cd8c4f7b2c67d9ff7e51ada55c627",
+    "summary.md": "sha256:e94d990d2be5e16f09825f743b05a95a76a14eeed6d04a31fb4f608a6a8d5192"
+  }
+}
