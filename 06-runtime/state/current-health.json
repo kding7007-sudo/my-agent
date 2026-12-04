@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T23:10:34",
+  "timestamp": "2026-12-04T23:19:53",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 19,
+    "total_units": 20,
     "type_coverage": "7/15",
     "base_type_coverage": "7/15",
     "structure_node_coverage": "0/4",
@@ -28,14 +28,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 19,
+    "total_units": 20,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 19,
+    "units_missing_any_assignment": 20,
     "field_coverage": {
-      "primary_domain": "0/19",
-      "primary_dimension": "0/19",
-      "primary_theme": "0/19",
-      "topic_memberships": "0/19"
+      "primary_domain": "0/20",
+      "primary_dimension": "0/20",
+      "primary_theme": "0/20",
+      "topic_memberships": "0/20"
     }
   },
   "counts_by_type": {
@@ -44,7 +44,7 @@
     "institutions": 0,
     "polities": 0,
     "civilizations": 3,
-    "cultures": 3,
+    "cultures": 4,
     "places": 0,
     "buildings": 0,
     "works": 0,
@@ -77,6 +77,7 @@
       "04-knowledge/units/civilizations/egyptian-civilization.md",
       "04-knowledge/units/civilizations/indus-valley-civilization.md",
       "04-knowledge/units/civilizations/sumerian-civilization.md",
+      "04-knowledge/units/cultures/aurignacian-culture.md",
       "04-knowledge/units/cultures/jomon-culture.md",
       "04-knowledge/units/cultures/mousterian-culture.md",
       "04-knowledge/units/cultures/oldowan-culture.md",
@@ -102,7 +103,7 @@
     },
     "cultures": {
       "sub_type": 0,
-      "tags": 3
+      "tags": 4
     },
     "terms": {
       "sub_type": 0,
@@ -186,19 +187,19 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 19,
+    "sources_with_evidence_ref": 20,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 19,
+    "evidence_ref_resolvable": 20,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 12,
-    "claims_with_source": 12,
-    "claims_with_source_span": 12,
+    "total_claims": 13,
+    "claims_with_source": 13,
+    "claims_with_source_span": 13,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 12,
-    "claims_with_statement_en": 12
+    "claims_with_supported_by": 13,
+    "claims_with_statement_en": 13
   },
   "relation_traceability": {
     "relation_index_exists": true,
@@ -345,12 +346,12 @@
       }
     },
     "cultures": {
-      "total": 3,
+      "total": 4,
       "coverage": {
-        "name_original": "0/3",
-        "language_original": "0/3",
-        "name_zh": "0/3",
-        "translation_status": "0/3"
+        "name_original": "0/4",
+        "language_original": "0/4",
+        "name_zh": "0/4",
+        "translation_status": "0/4"
       }
     },
     "buildings": {
@@ -406,27 +407,10 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 16,
-    "indexed": 0,
-    "declared_total": 0,
-    "missing": [
-      "civilizations/egyptian-civilization",
-      "civilizations/indus-valley-civilization",
-      "civilizations/sumerian-civilization",
-      "cultures/jomon-culture",
-      "cultures/mousterian-culture",
-      "cultures/oldowan-culture",
-      "notions/out-of-africa",
-      "persons/christopher-stringer",
-      "persons/daniel-wilson",
-      "persons/jurgensen-thomsen",
-      "persons/louis-leakey",
-      "terms/cuneiform",
-      "terms/hieroglyphs",
-      "terms/phoenician-alphabet",
-      "terms/prehistoric",
-      "terms/three-age-system"
-    ],
+    "expected": 17,
+    "indexed": 17,
+    "declared_total": 17,
+    "missing": [],
     "stale": [],
     "duplicate": [],
     "declared_total_mismatch": false
@@ -450,8 +434,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 6,
-    "r1_provenance": 6,
+    "files": 7,
+    "r1_provenance": 7,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -475,12 +459,12 @@
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 55,
+    "total": 54,
     "disambiguation": 15,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
-    "recommended_fields": 10,
+    "recommended_fields": 9,
     "hierarchy_assignment": 0
   },
   "evidence_quality": {
@@ -494,25 +478,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 19,
+    "total_units": 20,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 18
+      "single_source": 19
     },
     "confidence_distribution": {
-      "medium": 19
+      "medium": 20
     },
     "consensus_distribution": {
-      "tentative": 19
+      "tentative": 20
     },
     "evidence_status_distribution": {
-      "source_backed": 12,
+      "source_backed": 13,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 5,
+      "count": 6,
       "sample": [
         "civilizations/indus-valley-civilization.md",
+        "cultures/aurignacian-culture.md",
         "cultures/jomon-culture.md",
         "events/battle-of-kadesh.md",
         "procedures/piece-mold-casting.md",
@@ -555,20 +540,20 @@
       }
     },
     "research_debt": {
-      "single_source_units": 18,
-      "tentative_units": 19,
+      "single_source_units": 19,
+      "tentative_units": 20,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 64,
-      "units_missing_hierarchy_assignment": 19
+      "units_missing_hierarchy_assignment": 20
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 19,
+    "empty_frontmatter_values": 20,
     "missing_sections": 0,
-    "bilingual_description_unverified": 19,
+    "bilingual_description_unverified": 20,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -580,7 +565,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 19,
-    "total_findings": 38
+    "total_files": 20,
+    "total_findings": 40
   }
 }

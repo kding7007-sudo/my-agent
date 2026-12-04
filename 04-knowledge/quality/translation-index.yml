@@ -1,3 +1,105 @@
-generated: '2026-11-30'
-total: 0
-index: []
+generated: '2026-12-04'
+total: 17
+index:
+- slug: persons/christopher-stringer
+  type: persons
+  name_en: Christopher Stringer
+  title: 克里斯托弗·斯特林格（Christopher Stringer）
+  name_original: ''
+  language_original: ''
+- slug: persons/daniel-wilson
+  type: persons
+  name_en: Daniel Wilson
+  title: 丹尼尔·威尔逊（Daniel Wilson）
+  name_original: ''
+  language_original: ''
+- slug: persons/jurgensen-thomsen
+  type: persons
+  name_en: Jurgensen Thomsen
+  title: 托姆森（Jurgensen Thomsen）
+  name_original: ''
+  language_original: ''
+- slug: persons/louis-leakey
+  type: persons
+  name_en: Louis Leakey
+  title: 路易斯·利基（Louis Leakey）
+  name_original: ''
+  language_original: ''
+- slug: terms/cuneiform
+  type: terms
+  name_en: cuneiform
+  title: 楔形文字（cuneiform）
+  name_original: ''
+  language_original: ''
+- slug: terms/hieroglyphs
+  type: terms
+  name_en: hieroglyphs
+  title: 象形文字（hieroglyphs）
+  name_original: ''
+  language_original: ''
+- slug: terms/phoenician-alphabet
+  type: terms
+  name_en: Phoenician alphabet
+  title: 腓尼基字母（Phoenician alphabet）
+  name_original: ''
+  language_original: ''
+- slug: terms/prehistoric
+  type: terms
+  name_en: prehistoric
+  title: 史前（prehistoric）
+  name_original: ''
+  language_original: ''
+- slug: terms/three-age-system
+  type: terms
+  name_en: Three-age system
+  title: 三时代体系（Three-age system）
+  name_original: ''
+  language_original: ''
+- slug: notions/out-of-africa
+  type: notions
+  name_en: Out of Africa
+  title: 走出非洲理论（Out of Africa）
+  name_original: ''
+  language_original: ''
+- slug: civilizations/egyptian-civilization
+  type: civilizations
+  name_en: Egyptian civilization
+  title: 埃及文明（Egyptian civilization）
+  name_original: ''
+  language_original: ''
+- slug: civilizations/indus-valley-civilization
+  type: civilizations
+  name_en: Indus Valley civilization
+  title: 印度河流域文明（Indus Valley civilization）
+  name_original: ''
+  language_original: ''
+- slug: civilizations/sumerian-civilization
+  type: civilizations
+  name_en: Sumerian civilization
+  title: 苏美尔文明（Sumerian civilization）
+  name_original: ''
+  language_original: ''
+- slug: cultures/aurignacian-culture
+  type: cultures
+  name_en: Aurignacian culture
+  title: 奥瑞纳文化（Aurignacian culture）
+  name_original: ''
+  language_original: ''
+- slug: cultures/jomon-culture
+  type: cultures
+  name_en: Jomon culture
+  title: 绳文文化（Jomon culture）
+  name_original: ''
+  language_original: ''
+- slug: cultures/mousterian-culture
+  type: cultures
+  name_en: Mousterian
+  title: 莫斯特文化（Mousterian）
+  name_original: ''
+  language_original: ''
+- slug: cultures/oldowan-culture
+  type: cultures
+  name_en: Oldowan
+  title: 奥杜韦文化（Oldowan）
+  name_original: ''
+  language_original: ''

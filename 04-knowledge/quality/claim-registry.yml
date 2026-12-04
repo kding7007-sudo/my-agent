@@ -1,5 +1,5 @@
 # 断言表（claim-registry）
-# total: 12
+# total: 13
 - claim_id: claim-2026-001
   claim_type: factual
   statement_zh: 奥杜韦样品是现存最早可辨识的工具
@@ -165,6 +165,20 @@
     source_span: 最早的工具 · Mode 3 段
   supports: []
   supported_by: [ev-2026-012]
+  status: source_backed
+  confidence: medium
+  consensus: tentative
+- claim_id: claim-2026-013
+  claim_type: factual
+  statement_zh: 奥瑞纳文化以精制岩心打制的长火石刀与骨、鹿角工具为特征，并出现项链、手镯与象牙珠等身体装饰
+  statement_en: The Aurignacian culture is characterized by long flint blades struck from prepared cores, tools of worked bone and antler, and the appearance of necklaces, bracelets and ivory beads as body ornament
+  subject_ku: 04-knowledge/units/cultures/aurignacian-culture.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-prehistory
+    source_span: 最早的工具 · 奥瑞纳段（第49–50行）
+  supports: []
+  supported_by: [ev-2026-013]
   status: source_backed
   confidence: medium
   consensus: tentative
