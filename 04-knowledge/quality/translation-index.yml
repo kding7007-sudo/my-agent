@@ -1,5 +1,5 @@
 generated: '2026-12-04'
-total: 17
+total: 22
 index:
 - slug: persons/christopher-stringer
   type: persons
@@ -23,6 +23,12 @@ index:
   type: persons
   name_en: Louis Leakey
   title: 路易斯·利基（Louis Leakey）
+  name_original: ''
+  language_original: ''
+- slug: terms/acheulean-handaxe
+  type: terms
+  name_en: Acheulean handaxe
+  title: 阿舍利手斧（Acheulean handaxe）
   name_original: ''
   language_original: ''
 - slug: terms/cuneiform
@@ -49,6 +55,18 @@ index:
   title: 史前（prehistoric）
   name_original: ''
   language_original: ''
+- slug: terms/rock-art
+  type: terms
+  name_en: rock art
+  title: 岩画（rock art）
+  name_original: ''
+  language_original: ''
+- slug: terms/sickle
+  type: terms
+  name_en: sickle
+  title: 镰刀（sickle）
+  name_original: ''
+  language_original: ''
 - slug: terms/three-age-system
   type: terms
   name_en: Three-age system
@@ -59,6 +77,12 @@ index:
   type: notions
   name_en: Out of Africa
   title: 走出非洲理论（Out of Africa）
+  name_original: ''
+  language_original: ''
+- slug: polities/shang-dynasty
+  type: polities
+  name_en: Shang dynasty
+  title: 商朝（Shang dynasty）
   name_original: ''
   language_original: ''
 - slug: civilizations/egyptian-civilization
@@ -101,5 +125,11 @@ index:
   type: cultures
   name_en: Oldowan
   title: 奥杜韦文化（Oldowan）
+  name_original: ''
+  language_original: ''
+- slug: cultures/phoenician-culture
+  type: cultures
+  name_en: Phoenician culture
+  title: 腓尼基文化（Phoenician culture）
   name_original: ''
   language_original: ''

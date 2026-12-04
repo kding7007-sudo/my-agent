@@ -1,7 +1,7 @@
 # Relation Index v2.1
-# generated: 2026-12-03
-# total: 13
-# sources: {'explicit': 7, 'inferred_by_rule': 6}
+# generated: 2026-12-04
+# total: 17
+# sources: {'explicit': 9, 'inferred_by_rule': 8}
 
 - source: cultures/mousterian-culture.md
   source_type: culture
@@ -67,6 +67,22 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
+- source: terms/phoenician-alphabet.md
+  source_type: term
+  target: cultures/phoenician-culture.md
+  target_type: culture
+  relation_type: introduced_by
+  inverse_relation_type: null
+  note: ''
+  evidence: S2 腓尼基 · 字母段：腓尼基人在北闪米特字母基础上发明该字母系统
+  evidence_ref: &id004
+    doc_id: design-history-early-civilizations
+    source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: terms/prehistoric.md
   source_type: term
   target: persons/daniel-wilson.md
@@ -75,7 +91,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: &id004
+  evidence_ref: &id005
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -91,7 +107,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: &id005
+  evidence_ref: &id006
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -107,9 +123,25 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 石器时代的迁徙 第1段
-  evidence_ref: &id006
+  evidence_ref: &id007
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: procedures/piece-mold-casting.md
+  source_type: procedure
+  target: polities/shang-dynasty.md
+  target_type: polity
+  relation_type: introduced_by
+  inverse_relation_type: null
+  note: ''
+  evidence: S2 中国 · 商朝段：范铸法由商朝最先应用
+  evidence_ref: &id008
+    doc_id: design-history-early-civilizations
+    source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
   claim_id: null
   confidence: medium
   relation_source: explicit
@@ -157,6 +189,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: cultures/phoenician-culture.md
+  source_type: culture
+  target: terms/phoenician-alphabet.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: introduced_by
+  note: auto-inverse of introduced_by
+  evidence: S2 腓尼基 · 字母段：腓尼基人在北闪米特字母基础上发明该字母系统
+  evidence_ref: *id004
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: persons/daniel-wilson.md
   source_type: person
   target: terms/prehistoric.md
@@ -165,7 +211,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: *id004
+  evidence_ref: *id005
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -179,7 +225,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: *id005
+  evidence_ref: *id006
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -193,7 +239,21 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 石器时代的迁徙 第1段
-  evidence_ref: *id006
+  evidence_ref: *id007
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: polities/shang-dynasty.md
+  source_type: polity
+  target: procedures/piece-mold-casting.md
+  target_type: procedure
+  relation_type: introducer_of
+  inverse_relation_type: introduced_by
+  note: auto-inverse of introduced_by
+  evidence: S2 中国 · 商朝段：范铸法由商朝最先应用
+  evidence_ref: *id008
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule

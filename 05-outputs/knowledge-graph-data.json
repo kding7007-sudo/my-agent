@@ -169,6 +169,30 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "cultures:phoenician-culture",
+      "title": "腓尼基文化（Phoenician culture）",
+      "name_en": "Phoenician culture",
+      "type": "culture",
+      "type_zh": "文化",
+      "color": "#0EA5E9",
+      "tags": [],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "cultural_sphere",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "**中文：** 腓尼基人是定居于地中海东岸（今黎巴嫩及叙利亚、以色列部分地区）的航海民族，以船员、贸易商和殖民者著称；文化高峰约在公元前1200—前800年，工艺专长包括造船、金属加工、象牙与木雕、黄金加工以及紫色印染（叙利亚紫）。\n\n**English：** The Phoenicians were a seafaring people settled on the eastern Medite",
+      "path": "cultures/phoenician-culture.md",
+      "primary_domain": "",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "events:battle-of-kadesh",
       "title": "卡迭石之战（Battle of Kadesh）",
       "name_en": "Battle of Kadesh",
@@ -313,6 +337,30 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "polities:shang-dynasty",
+      "title": "商朝（Shang dynasty）",
+      "name_en": "Shang dynasty",
+      "type": "polity",
+      "type_zh": "政治实体",
+      "color": "#14B8A6",
+      "tags": [],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "dynasty",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "**中文：** 商朝（约公元前1600—公元前1046年）是中国青铜时代的王朝，制造各式青铜器是其文化的核心活动；青铜主要用于武器、战车挽具与礼器，城市中建有宫殿与皇家陵墓。原书据莎拉·艾兰（Sarah Allan）认为，商朝是考古发现能够证实存在的第一个中国朝代。\n\n**English：** The Shang dynasty (c. 1600–1046 BCE) was a Bronze Ag",
+      "path": "polities/shang-dynasty.md",
+      "primary_domain": "",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "procedures:levallois-technique",
       "title": "勒瓦卢瓦技术（Levallois technique）",
       "name_en": "Levallois technique",
@@ -351,6 +399,30 @@
       "evidence_status": "unverified",
       "description": "**中文：** 商朝最先应用的青铜铸造方法；始于制模，将软黏土按压在母模上形成陶范，剥离中心陶范表皮后倒入熔化青铜。\n\n**English:** A bronze-casting method first applied by the Shang dynasty; it began with a model, pressing soft clay onto it to form a mold, t",
       "path": "procedures/piece-mold-casting.md",
+      "primary_domain": "",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:acheulean-handaxe",
+      "title": "阿舍利手斧（Acheulean handaxe）",
+      "name_en": "Acheulean handaxe",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [],
+      "confidence": "low",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "**中文：** 阿舍利手斧是阿舍利石器工业（原书称「Mode 2」）中以心形、锥形、卵形划分的定型石器，特征为石料两端经对称处理、可两面使用；其用途在原书中属推测，并存在象征性或择偶展示的解释。\n\n**English:** The Acheulean handaxe is a shaped stone tool of the Acheulean industry (called \"Mode 2\" ",
+      "path": "terms/acheulean-handaxe.md",
       "primary_domain": "",
       "secondary_domains": [],
       "primary_dimension": "",
@@ -457,6 +529,54 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:rock-art",
+      "title": "岩画（rock art）",
+      "name_en": "rock art",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [],
+      "confidence": "low",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "**中文：** 岩画指绘制或刻画于洞穴壁面与岩石表面的图像，包括绘画、石刻及少量以塑性蜜蜡制成的浮雕；题材多为动物与狩猎场景，被视为人类最早制作的图像之一。\n\n**English:** Rock art refers to images painted or carved on cave walls and rock surfaces, including paintings, petroglyp",
+      "path": "terms/rock-art.md",
+      "primary_domain": "",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [],
+      "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:sickle",
+      "title": "镰刀（sickle）",
+      "name_en": "sickle",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "**中文：** 镰刀是用于割草或谷物的弯刀片工具；史前镰刀为火石锯齿刀片嵌入弯曲木柄或骨柄而成的复合工具，使用时依靠拉锯动作而非弯曲扫除的收割姿势。\n\n**English:** A sickle is a curved-bladed tool for cutting grass or grain. Prehistoric sickles were composite tools made of s",
+      "path": "terms/sickle.md",
+      "primary_domain": "",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [],
+      "hierarchy_scope_note": ""
+    },
+    {
       "id": "terms:three-age-system",
       "title": "三时代体系（Three-age system）",
       "name_en": "Three-age system",
@@ -531,6 +651,18 @@
       }
     },
     {
+      "source": "terms:phoenician-alphabet",
+      "target": "cultures:phoenician-culture",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "design-history-early-civilizations",
+        "source_file": "02-sources/design-history-early-civilizations/ch2-early-civilizations.md"
+      }
+    },
+    {
       "source": "terms:prehistoric",
       "target": "persons:daniel-wilson",
       "relation_type": "introduced_by",
@@ -567,6 +699,18 @@
       }
     },
     {
+      "source": "procedures:piece-mold-casting",
+      "target": "polities:shang-dynasty",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "design-history-early-civilizations",
+        "source_file": "02-sources/design-history-early-civilizations/ch2-early-civilizations.md"
+      }
+    },
+    {
       "source": "procedures:levallois-technique",
       "target": "cultures:mousterian-culture",
       "relation_type": "procedure_used_by",
@@ -593,6 +737,18 @@
     {
       "source": "civilizations:egyptian-civilization",
       "target": "terms:hieroglyphs",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "design-history-early-civilizations",
+        "source_file": "02-sources/design-history-early-civilizations/ch2-early-civilizations.md"
+      }
+    },
+    {
+      "source": "cultures:phoenician-culture",
+      "target": "terms:phoenician-alphabet",
       "relation_type": "introducer_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
@@ -637,6 +793,18 @@
         "doc_id": "design-history-prehistory",
         "source_file": "02-sources/design-history-prehistory/ch1-prehistory.md"
       }
+    },
+    {
+      "source": "polities:shang-dynasty",
+      "target": "procedures:piece-mold-casting",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "design-history-early-civilizations",
+        "source_file": "02-sources/design-history-early-civilizations/ch2-early-civilizations.md"
+      }
     }
   ],
   "structure": {
@@ -646,23 +814,23 @@
     "topics": []
   },
   "stats": {
-    "total_nodes": 20,
-    "total_links": 13,
-    "relation_index_total": 13,
+    "total_nodes": 25,
+    "total_links": 17,
+    "relation_index_total": 17,
     "skipped_non_unit_relations": 0,
     "by_type": {
       "person": 4,
       "family": 0,
       "institution": 0,
-      "polity": 0,
+      "polity": 1,
       "civilization": 3,
-      "culture": 4,
+      "culture": 5,
       "place": 0,
       "building": 0,
       "work": 0,
       "publication": 0,
       "archive": 0,
-      "term": 5,
+      "term": 8,
       "notion": 1,
       "event": 1,
       "procedure": 2
