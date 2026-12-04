@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T22:37:48",
+  "timestamp": "2026-12-04T23:03:26",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -450,8 +450,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 4,
-    "r1_provenance": 4,
+    "files": 5,
+    "r1_provenance": 5,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -520,18 +520,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 1108,
+      "total": 1096,
       "by_origin_type": {
-        "source": 1108
+        "source": 1096
       },
       "by_candidate_type": {
-        "claim": 82,
+        "claim": 70,
         "evidence": 1,
         "unit": 1025
       },
       "by_state": {
-        "needs_evidence": 74,
-        "ready_for_review": 1034
+        "needs_evidence": 64,
+        "ready_for_review": 1032
       }
     },
     "candidate_inventory": {
@@ -545,18 +545,20 @@
         "unit": 1025
       },
       "by_state": {
-        "needs_evidence": 74,
-        "ready_for_review": 1034
+        "needs_evidence": 64,
+        "no_delta": 12,
+        "ready_for_review": 1032
       },
       "by_lifecycle_class": {
-        "active": 1108
+        "active": 1096,
+        "terminal": 12
       }
     },
     "research_debt": {
       "single_source_units": 18,
       "tentative_units": 19,
       "low_confidence_units": 0,
-      "candidates_needing_evidence": 74,
+      "candidates_needing_evidence": 64,
       "units_missing_hierarchy_assignment": 19
     }
   },

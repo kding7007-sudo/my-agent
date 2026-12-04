@@ -10,7 +10,7 @@
       "name": "relation_index",
       "status": "rebuildable",
       "generator": "scripts/build_relation_index.py",
-      "generator_hash": "sha256:93181d4484b2f89a3803cb7c878264c3caacbeea9b26d3e7c4d9ccd05aa622d4",
+      "generator_hash": "sha256:966735bde66a7b4946f20106e0fc8223b20fccf78c3c9862f516530957a7c16b",
       "parameters": [],
       "effective_inputs": {
         "patterns": [
@@ -104,8 +104,8 @@
         "digest": "sha256:1d5e44d8e91670c2df8e515ebcbe06441ae609b0f23413864a81cd7051492acf"
       },
       "outputs": {
-        "06-runtime/state/candidate-index.jsonl": "sha256:773e32de0fc9bf23e9613b3bc5abc8aaef0abd50772f98682bfbca07f756b826",
-        "06-runtime/state/discovery-manifest.json": "sha256:18ea97b794b48529a4f4dfac363205efc20d35b2641db374956ff4dbf50674a1"
+        "06-runtime/state/candidate-index.jsonl": "sha256:85db490e7375ced8ed12fd666aa768caba770fede59806c8b9c8bd26679bb70f",
+        "06-runtime/state/discovery-manifest.json": "sha256:4e7ae02152031e838e9113ff3cb070cc44d0372bac19fe2526a96f4b7bd21fd8"
       },
       "missing_outputs": []
     },
@@ -138,7 +138,7 @@
           "06-runtime/state/current-health.json"
         ],
         "files": 1,
-        "digest": "sha256:2b2300d96e08d850b64cafee49446a41f2c311c6167b00f77cc2e755670f5e86"
+        "digest": "sha256:840c490acbbf23c85ea7e1a1365ecb6d40dcdcc940b9c2aef0ca843178233ac7"
       },
       "outputs": {
         "05-outputs/index/index.md": "sha256:03def084fc22d7bdb7b1ce03b5e0ecd29224d063696acc921504a9599988be5a"
@@ -155,11 +155,11 @@
         "patterns": [
           "06-runtime/automation/**/*"
         ],
-        "files": 4,
-        "digest": "sha256:59265366620dea897d1b9ed59f1cb968444baf0b519dd54264449cd1bd6d18bc"
+        "files": 5,
+        "digest": "sha256:9a1d70395a2423078048066605bdcbfbc3551b619862be6641c3dd66979e1c8a"
       },
       "outputs": {
-        "06-runtime/automation/index.md": "sha256:bea2ca6f52204444f1457e24385de453769f3a9c4209efa4220a86c71be2f852"
+        "06-runtime/automation/index.md": "sha256:64427c752d1c90f58ea5cf194d187c4ee18f90a084fc950927cd2e69e012ac05"
       },
       "missing_outputs": []
     },
@@ -198,8 +198,8 @@
         "digest": "sha256:5bbf4a9dc1b439661dede7302c0f89b250088b4edec3ef635da5c28b7b49af31"
       },
       "outputs": {
-        "06-runtime/state/current-health.json": "sha256:cbea5cb22d4d0dcca356da21f4897b7f78755802e2612199d8b4a4c4c437f61d",
-        "06-runtime/governance/governance-backlog.md": "sha256:cf976807795223b023500b0ab5cbb9ef5d447f271538e5f11ba18e15b3e1b083"
+        "06-runtime/state/current-health.json": "sha256:3a06586ec7aaf0624306ef4d96852270eac6f9cac93d0706c31b8fb0b94f69d5",
+        "06-runtime/governance/governance-backlog.md": "sha256:2e5107b71a1b1f40d0a6828d54c5fcb8044c290ec4786cd8ec0f23275622de27"
       },
       "missing_outputs": []
     }
