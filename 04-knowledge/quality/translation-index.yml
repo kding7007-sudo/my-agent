@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 162
+total: 171
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -109,6 +109,12 @@ index:
   title: '"弗朗切斯科·格里福（Francesco Griffo）"'
   name_original: ''
   language_original: ''
+- slug: persons/francis-bacon
+  type: persons
+  name_en: '"Francis Bacon"'
+  title: '"弗朗西斯·培根（Francis Bacon）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/francis-i-of-france
   type: persons
   name_en: '"Francis I of France"'
@@ -149,6 +155,18 @@ index:
   type: persons
   name_en: '"Henri Pirenne"'
   title: '"亨利·皮雷纳（Henri Pirenne）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/huai-su
+  type: persons
+  name_en: '"Huaisu"'
+  title: '"怀素（Huaisu）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/huang-tingjian
+  type: persons
+  name_en: '"Huang Tingjian"'
+  title: '"黄庭坚（Huang Tingjian）"'
   name_original: ''
   language_original: ''
 - slug: persons/ibn-al-bawwab
@@ -313,6 +331,12 @@ index:
   title: '"雅古特·穆斯泰阿绥米（Yaqut al-Musta''simi）"'
   name_original: ''
   language_original: ''
+- slug: persons/zhang-xu
+  type: persons
+  name_en: '"Zhang Xu"'
+  title: '"张旭（Zhang Xu）"'
+  name_original: ''
+  language_original: ''
 - slug: families/banu-musa
   type: families
   name_en: '"Banū Mūsā"'
@@ -397,6 +421,12 @@ index:
   title: '"迪塞尼奥（Disegno）"'
   name_original: ''
   language_original: ''
+- slug: terms/diwani
+  type: terms
+  name_en: '"Diwani script"'
+  title: '"迪瓦尼体（Diwani script）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/epigraphic-ware
   type: terms
   name_en: '"Epigraphic ware"'
@@ -475,10 +505,22 @@ index:
   title: '"光泽彩陶（Lustreware）"'
   name_original: ''
   language_original: ''
+- slug: terms/modular-production
+  type: terms
+  name_en: '"Modular production"'
+  title: '"模块化生产（Modular production）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/murano-glass
   type: terms
   name_en: '"Murano glass"'
   title: '"穆拉诺玻璃（Murano glass）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/nonesuch-chest
+  type: terms
+  name_en: '"Nonsuch chest"'
+  title: '"无双式镶嵌箱（Nonsuch chest）"'
   name_original: ''
   language_original: ''
 - slug: terms/phoenician-alphabet
@@ -655,6 +697,12 @@ index:
   title: '"《源氏物语》（The Tale of Genji）"'
   name_original: ''
   language_original: ''
+- slug: publications/ten-thousand-things
+  type: publications
+  name_en: '"Ten Thousand Things: Module and Mass Production in Chinese Art"'
+  title: '"《万物：中国艺术中的模件化和规模化生产》（Ten Thousand Things: Module and Mass Production in Chinese Art）"'
+  name_original: ''
+  language_original: ''
 - slug: archives/book-of-kells
   type: archives
   name_en: '"Book of Kells"'
@@ -785,6 +833,12 @@ index:
   type: institutions
   name_en: '"Müteferrika Press"'
   title: '"穆特菲卡印刷所（Müteferrika Press）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/ottoman-naval-engineering-school
+  type: institutions
+  name_en: '"Imperial School of Naval Engineering"'
+  title: '"奥斯曼皇家海军工程学校（Imperial School of Naval Engineering）"'
   name_original: ''
   language_original: ''
 - slug: institutions/venetian-arsenal

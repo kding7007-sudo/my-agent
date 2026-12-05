@@ -1,0 +1,81 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T13:19:03+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-huai-su"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-zhang-xu"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-huang-tingjian"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ten-thousand-things"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-modular-production"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-francis-bacon"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-diwani"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-nonesuch-chest"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ottoman-naval-engineering-school"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T13:19:03+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-huai-su",
+    "ev-design-history-zhang-xu",
+    "ev-design-history-huang-tingjian",
+    "ev-design-history-ten-thousand-things",
+    "ev-design-history-modular-production",
+    "ev-design-history-francis-bacon",
+    "ev-design-history-diwani",
+    "ev-design-history-nonesuch-chest",
+    "ev-design-history-ottoman-naval-engineering-school"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:f70f2cdcf216f381ab3f059f7b51b837555eb79fa012b1d956d4fe0dc60ac985"
+}
