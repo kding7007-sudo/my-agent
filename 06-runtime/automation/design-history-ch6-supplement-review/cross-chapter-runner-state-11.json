@@ -1,0 +1,51 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:06:54+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:06:54+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:06:54+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-woodblock-printing"
+    },
+    {
+      "at": "2026-12-05T11:06:54+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-shen-kuo"
+    },
+    {
+      "at": "2026-12-05T11:06:54+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-movable-type-printing"
+    },
+    {
+      "at": "2026-12-05T11:06:54+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-movable-type-genji"
+    },
+    {
+      "at": "2026-12-05T11:06:54+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:06:54+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-woodblock-printing",
+    "ev-design-history-shen-kuo",
+    "ev-design-history-movable-type-printing",
+    "ev-design-history-movable-type-genji"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:45fb08b048f05b8ccd86cade6240771b5256161c3ca32e2681bc146b9d1f9e30"
+}

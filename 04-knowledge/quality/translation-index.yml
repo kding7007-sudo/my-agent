@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 62
+total: 63
 index:
 - slug: persons/al-jazari
   type: persons
@@ -89,6 +89,12 @@ index:
   type: persons
   name_en: '"Nicolas Jenson"'
   title: '"尼古拉斯·简森（Nicolas Jenson）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/shen-kuo
+  type: persons
+  name_en: '"Shen Kuo"'
+  title: '"沈括（Shen Kuo）"'
   name_original: ''
   language_original: ''
 - slug: persons/william-caxton
