@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T13:26:24",
+  "timestamp": "2026-12-05T13:38:12",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -535,8 +535,8 @@
       },
       "by_state": {
         "approved": 7,
-        "needs_evidence": 52,
-        "ready_for_review": 1027
+        "needs_evidence": 51,
+        "ready_for_review": 1028
       }
     },
     "candidate_inventory": {
@@ -553,9 +553,9 @@
       "by_state": {
         "applied": 10,
         "approved": 7,
-        "needs_evidence": 52,
+        "needs_evidence": 51,
         "no_delta": 13,
-        "ready_for_review": 1027
+        "ready_for_review": 1028
       },
       "by_lifecycle_class": {
         "active": 1086,
@@ -566,7 +566,7 @@
       "single_source_units": 28,
       "tentative_units": 29,
       "low_confidence_units": 6,
-      "candidates_needing_evidence": 52,
+      "candidates_needing_evidence": 51,
       "units_missing_hierarchy_assignment": 29
     }
   },
