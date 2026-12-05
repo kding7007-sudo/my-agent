@@ -1,5 +1,5 @@
 # 断言表（claim-registry）
-# total: 36
+# total: 37
 - claim_id: claim-2026-001
   claim_type: factual
   statement_zh: 奥杜韦样品是现存最早可辨识的工具
@@ -503,6 +503,21 @@
     url: https://tutankhamun.griffith.ox.ac.uk/stories/unfolding-tutankhamuns-folding-bed
   supports: []
   supported_by: [ev-2026-028]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-037
+  claim_type: factual
+  statement_zh: 古希腊字母借用了部分腓尼基辅音符号来表示元音，例如希腊字母 alpha 对应表示喉塞音的腓尼基字母 aleph。
+  statement_en: The Greek alphabet repurposed some Phoenician consonant signs for vowels, for example adapting Phoenician aleph, which represented a glottal stop, as Greek alpha.
+  subject_ku: 04-knowledge/units/terms/phoenician-alphabet.md
+  claim_scope: basic_fact
+  source:
+    doc_id: 2015-margolin-classical-early-byzantium
+    source_span: 第3章·第79行，外部对照为大都会艺术博物馆字母 A 与 B 的演变说明
+    url: https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet
+  supports: []
+  supported_by: [ev-2026-029]
   status: source_backed
   confidence: low
   consensus: tentative

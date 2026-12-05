@@ -11,11 +11,11 @@ sources:
       doc_id: design-history-early-civilizations
       source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 relations:
   - target: ../cultures/phoenician-culture.md
     relation_type: introduced_by
@@ -25,7 +25,7 @@ relations:
       source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
     review_status: evidence_backed_relation
 evidence_status: source_backed
-last_verified: 2026-12-02
+last_verified: 2026-12-05
 term_original: Phoenician alphabet
 authority_sources:
 - https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_at_the_Dawn_of_the_Classical_Age.pdf#page=36
@@ -59,9 +59,10 @@ translation_note: 设计史第 2 章第 67 行使用中文名。大都会艺术�
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
-- **验证平台**: S2 设计史第2章
+- **验证层级**:
+- **验证平台**: 大都会艺术博物馆
 - **匹配质量**: strong
-- **验证日期**: 2026-12-02
+- **验证日期**: 2026-12-05
 - **证据范围**: basic_fact
-
+- **来源URL**: https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet
+- **说明**: 仅核对希腊字母对部分腓尼基辅音符号的元音改造，例为 aleph 与 alpha。不据此判定借用年代、最早字母系统或现存最早铭文。

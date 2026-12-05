@@ -1,0 +1,33 @@
+{
+  "batch_id": "design-history-ch3-greek-vowels",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T05:22:00+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T05:22:00+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T05:22:00+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-029"
+    },
+    {
+      "at": "2026-12-05T05:22:00+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T05:22:00+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-2026-029"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:8f08116fe05f5afa5fb4892b6943be335d7df667b088606a56a6035d93c588a4"
+}

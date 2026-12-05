@@ -30,3 +30,4 @@
 | 2026-12-05T03:50:11+00:00 | ev-2026-026 | 04-knowledge/units/civilizations/indus-valley-civilization.md | contested_claim |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
 | 2026-12-05T04:53:39+00:00 | ev-2026-027 | 04-knowledge/units/civilizations/egyptian-civilization.md | basic_fact |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-folding-furniture.jsonl |
 | 2026-12-05T04:53:39+00:00 | ev-2026-028 | 04-knowledge/units/civilizations/egyptian-civilization.md | basic_fact |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-folding-furniture.jsonl |
+| 2026-12-05T05:22:00+00:00 | ev-2026-029 | 04-knowledge/units/terms/phoenician-alphabet.md | basic_fact |  | applied | agent | 06-runtime/automation/design-history-ch3-supplement-review/evidence-greek-vowel-adaptation.jsonl |
