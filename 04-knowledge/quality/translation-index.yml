@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 59
+total: 62
 index:
 - slug: persons/al-jazari
   type: persons
@@ -113,6 +113,12 @@ index:
   type: terms
   name_en: Acheulean handaxe
   title: 阿舍利手斧（Acheulean handaxe）
+  name_original: ''
+  language_original: ''
+- slug: terms/boulle-marquetry
+  type: terms
+  name_en: '"Boulle marquetry"'
+  title: '"布勒镶嵌（Boulle marquetry）"'
   name_original: ''
   language_original: ''
 - slug: terms/caravel
@@ -245,6 +251,18 @@ index:
   type: works
   name_en: Throne of Tutankhamun
   title: 图坦卡蒙王座（Throne of Tutankhamun）
+  name_original: ''
+  language_original: ''
+- slug: institutions/gobelins-manufactory
+  type: institutions
+  name_en: '"Gobelins Manufactory"'
+  title: '"哥白林工场（Gobelins Manufactory）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/muteferrika-press
+  type: institutions
+  name_en: '"Müteferrika Press"'
+  title: '"穆特菲卡印刷所（Müteferrika Press）"'
   name_original: ''
   language_original: ''
 - slug: polities/chola-dynasty
