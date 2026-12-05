@@ -1,0 +1,45 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T10:52:17+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T10:52:17+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T10:52:17+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-nok-culture"
+    },
+    {
+      "at": "2026-12-05T10:52:17+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-igbo-ukwu"
+    },
+    {
+      "at": "2026-12-05T10:52:17+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-dorset-culture"
+    },
+    {
+      "at": "2026-12-05T10:52:17+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T10:52:17+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-nok-culture",
+    "ev-design-history-igbo-ukwu",
+    "ev-design-history-dorset-culture"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:687e8100ff55d6531aa0845a8283a27750b1bba47a85329dbbf41e869d17faf1"
+}

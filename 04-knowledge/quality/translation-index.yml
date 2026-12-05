@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 42
+total: 45
 index:
 - slug: persons/bi-sheng
   type: persons
@@ -223,6 +223,12 @@ index:
   title: 奥瑞纳文化（Aurignacian culture）
   name_original: Aurignacien
   language_original: fr
+- slug: cultures/dorset-culture
+  type: cultures
+  name_en: '"Dorset culture"'
+  title: '"多塞特文化（Dorset culture）"'
+  name_original: ''
+  language_original: ''
 - slug: cultures/jomon-culture
   type: cultures
   name_en: Jomon culture
@@ -235,6 +241,12 @@ index:
   title: 莫斯特文化（Mousterian）
   name_original: Moustérien
   language_original: fr
+- slug: cultures/nok-culture
+  type: cultures
+  name_en: '"Nok culture"'
+  title: '"诺克文化（Nok culture）"'
+  name_original: ''
+  language_original: ''
 - slug: cultures/oldowan-culture
   type: cultures
   name_en: Oldowan
@@ -245,6 +257,12 @@ index:
   type: cultures
   name_en: Phoenician culture
   title: 腓尼基文化（Phoenician culture）
+  name_original: ''
+  language_original: ''
+- slug: places/igbo-ukwu
+  type: places
+  name_en: '"Igbo-Ukwu"'
+  title: '"伊博乌科渥（Igbo-Ukwu）"'
   name_original: ''
   language_original: ''
 - slug: buildings/khajuraho-temples
