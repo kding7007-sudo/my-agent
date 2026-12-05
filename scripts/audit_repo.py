@@ -916,6 +916,7 @@ def rule_authority_check(base: Path) -> dict:
         "claude_entry_exists": claude_entry.is_file(),
         "claude_settings_exists": claude_settings.exists(),
         "claude_skill_adapters_exist": claude_skills.is_dir(),
+        "canonical_skills_exist": bool(canonical),
         "agent_guard_exists": guard_script.is_file(),
         "adapter_issues": adapter_issues,
         "legacy_references": 0,
@@ -1078,7 +1079,9 @@ def build_structural_health_score(results: dict) -> dict:
         ra_score -= 3
     if not rule_authority.get("claude_settings_exists", False):
         ra_score -= 2
-    if not rule_authority.get("claude_skill_adapters_exist", False):
+    # 只对版本库内的 .agents/skills 技能层计分：.claude/skills 是被 .gitignore
+    # 忽略的本地适配层，干净 checkout 中必然不存在，不能作为评分依据（否则分数随机器漂移）。
+    if not rule_authority.get("canonical_skills_exist", True):
         ra_score -= 2
     if not rule_authority.get("agent_guard_exists", False):
         ra_score -= 2

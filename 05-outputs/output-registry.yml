@@ -11,9 +11,9 @@ records:
     file_back_status: not_reviewed
     artifact_patterns:
       - "05-outputs/knowledge-graph*"
-      - "05-outputs/vendor/**"
-      - "05-outputs/assets/**"
-      - "05-outputs/exports/**"
+      - "05-outputs/vendor/**/*"
+      - "05-outputs/assets/**/*"
+      - "05-outputs/exports/**/*"
       - "05-outputs/index/index.md"
       - "05-outputs/index/.gitkeep"
-      - "05-outputs/drafts/**"
+      - "05-outputs/drafts/**/*"

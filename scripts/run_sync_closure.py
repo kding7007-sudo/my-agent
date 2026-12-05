@@ -12,6 +12,9 @@ from typing import Callable, Iterable
 
 BASE = Path(__file__).resolve().parents[1]
 PYTHON = sys.executable
+# Only deterministic artifacts belong here. The health snapshot, its derived
+# backlog/navigation files and the projection manifest embed a run timestamp
+# and local-only adapter state, so they can never match HEAD byte-for-byte.
 GENERATED_PATHS = [
     "04-knowledge/quality/relation-index.yml",
     "04-knowledge/quality/relation-candidates.yml",
@@ -19,14 +22,10 @@ GENERATED_PATHS = [
     "05-outputs/knowledge-graph-data.json",
     "05-outputs/knowledge-graph-data.js",
     "05-outputs/index/output-gallery.md",
-    "05-outputs/index/index.md",
     "06-runtime/automation/index.md",
-    "06-runtime/state/current-health.json",
     "06-runtime/state/skill-registry.json",
-    "06-runtime/state/generated-projections-manifest.json",
     "06-runtime/state/candidate-index.jsonl",
     "06-runtime/state/discovery-manifest.json",
-    "06-runtime/governance/governance-backlog.md",
 ]
 
 
