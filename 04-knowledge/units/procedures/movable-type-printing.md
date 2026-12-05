@@ -14,7 +14,7 @@ updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 3
+version: 4
 evidence_status: partially_verified
 verification_level: L3
 last_verified: 2026-12-05
@@ -34,9 +34,8 @@ last_verified: 2026-12-05
 
 - **证据状态**: partially_verified
 - **验证层级**: L3
-- **验证平台**: 日本国立国会图书馆
+- **验证平台**: 《世界设计史》第 6 章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://www.ndl.go.jp/exhibit60/e/copy1/1ise_2.html
-- **说明**: 馆藏物证支持较晚的活字印刷实例。
+- **证据范围**: historiographic_claim
+- **说明**: 仅核对教材的产业解释，未核定行业普及率、出版数量或对其他行业的影响。

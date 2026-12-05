@@ -14,7 +14,7 @@ updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 evidence_status: partially_verified
 verification_level: L3
 last_verified: 2026-12-05
@@ -34,9 +34,8 @@ last_verified: 2026-12-05
 
 - **证据状态**: partially_verified
 - **验证层级**: L3
-- **验证平台**: 威尼斯市政府
+- **验证平台**: 《世界设计史》第 6 章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://www.comune.venezia.it/it/content/storia-dellarsenale-venezia
-- **说明**: 早期厂区断代及造船设施的历史。
+- **证据范围**: historiographic_claim
+- **说明**: 仅确认教材将该厂作为案例，未核定工人数、产量及船只在水道中的具体移动工序。

@@ -14,7 +14,7 @@ updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 evidence_status: partially_verified
 verification_level: L3
 last_verified: 2026-12-05
@@ -34,9 +34,8 @@ last_verified: 2026-12-05
 
 - **证据状态**: partially_verified
 - **验证层级**: L3
-- **验证平台**: 伦敦市政府
+- **验证平台**: 《世界设计史》第 4 章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://www.cityoflondon.gov.uk/about-us/law-historic-governance/livery-companies
-- **说明**: 织工行会特许状及伦敦行会组织实例。
+- **证据范围**: historiographic_claim
+- **说明**: 教材对行会规范与创新关系的解释，范围限于作者的论述。

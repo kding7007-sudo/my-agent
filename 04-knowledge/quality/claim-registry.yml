@@ -1,5 +1,5 @@
 # 断言表（claim-registry）
-# total: 37
+# total: 46
 - claim_id: claim-2026-001
   claim_type: factual
   statement_zh: 奥杜韦样品是现存最早可辨识的工具
@@ -519,6 +519,132 @@
     url: https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet
   supports: []
   supported_by: [ev-2026-029]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-038
+  claim_type: historiographic
+  statement_zh: "马格林将中世纪手工业行会描述为用规章维持手艺规范，同时可能限制技术和产品创新。"
+  statement_en: "Margolin describes medieval craft guilds as maintaining craft standards through rules that could also constrain technical and product innovation."
+  subject_ku: 04-knowledge/units/terms/medieval-craft-guild.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch04-medieval-europe-and-islam
+    source_span: 第 4 章第 35–43 行
+  supports: []
+  supported_by: [ev-2026-031]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-039
+  claim_type: historiographic
+  statement_zh: "马格林转述卢卡斯的研究，列举中世纪西欧水磨在漂洗、锻铁等行业的应用，并指出卢卡斯质疑将水磨的应用直接视为工业革命。"
+  statement_en: "Margolin cites Lucas on uses of watermills in medieval western Europe, including fulling and ironworking, and notes his challenge to equating these uses with an industrial revolution."
+  subject_ku: 04-knowledge/units/publications/lucas-industrial-milling.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch04-medieval-europe-and-islam
+    source_span: 第 4 章第 68–72 行
+  supports: []
+  supported_by: [ev-2026-032]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-040
+  claim_type: historiographic
+  statement_zh: "马格林以中世纪城镇的工坊、客栈和机构为例，说明标志和徽章可用于商业与机构识别。"
+  statement_en: "Margolin uses workshops, inns, and institutions in medieval towns to illustrate the commercial and institutional use of signs and emblems."
+  subject_ku: 04-knowledge/units/terms/heraldry.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch04-medieval-europe-and-islam
+    source_span: 第 4 章第 124–126 行
+  supports: []
+  supported_by: [ev-2026-033]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-041
+  claim_type: historiographic
+  statement_zh: "马格林把秦始皇兵马俑的制造描述为工组先用有限种基本部件组装，再手工添加细节。"
+  statement_en: "Margolin describes teams assembling the First Qin Emperor's terracotta figures from a limited set of basic components and then adding details by hand."
+  subject_ku: 04-knowledge/units/works/terracotta-army.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch05-asia-africa-and-americas
+    source_span: 第 5 章第 19–24 行
+  supports: []
+  supported_by: [ev-2026-034]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-042
+  claim_type: historiographic
+  statement_zh: "马格林以伽利略的木梁分析说明，改变构件尺寸时，自重与承载能力并不同步变化，因此模型结果不能简单等比例外推。"
+  statement_en: "Margolin uses Galileo's beam analysis to explain that self-weight and load-bearing capacity do not scale in the same way, so model results cannot simply be extrapolated proportionally."
+  subject_ku: 04-knowledge/units/persons/galileo-galilei.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch06-renaissance-and-ottoman
+    source_span: 第 6 章第 25–27 行
+  supports: []
+  supported_by: [ev-2026-035]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-043
+  claim_type: historiographic
+  statement_zh: "马格林以威廉·佩蒂组织爱尔兰土地调查为例，说明测量和仪器制作可以按技能分派给不同人员。"
+  statement_en: "Margolin uses William Petty's Irish land survey to illustrate the assignment of surveying and instrument-making tasks to people with different skills."
+  subject_ku: 04-knowledge/units/persons/william-petty.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch06-renaissance-and-ottoman
+    source_span: 第 6 章第 29 行
+  supports: []
+  supported_by: [ev-2026-036]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-044
+  claim_type: historiographic
+  statement_zh: "马格林以威尼斯军械厂为例，说明造船可以按工序分工并使用标准部件。"
+  statement_en: "Margolin uses the Venetian Arsenal to illustrate the division of shipbuilding into stages and the use of standardized parts."
+  subject_ku: 04-knowledge/units/institutions/venetian-arsenal.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch06-renaissance-and-ottoman
+    source_span: 第 6 章第 81–83 行
+  supports: []
+  supported_by: [ev-2026-037]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-045
+  claim_type: historiographic
+  statement_zh: "马格林将印刷文本和复制图像的传播与宗教改革影响的扩大联系起来，以路德论纲及克拉纳赫制作的路德肖像为例。"
+  statement_en: "Margolin links circulation of printed texts and reproduced images to the wider reach of the Reformation, citing Luther's theses and Cranach's portraits of Luther."
+  subject_ku: 04-knowledge/units/persons/lucas-cranach-elder.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch06-renaissance-and-ottoman
+    source_span: 第 6 章第 205–207 行
+  supports: []
+  supported_by: [ev-2026-038]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-046
+  claim_type: historiographic
+  statement_zh: "马格林把欧洲早期印刷商作为生产分工与图书销售并存的商业案例。"
+  statement_en: "Margolin presents early European printers as a commercial case combining specialized production with book sales."
+  subject_ku: 04-knowledge/units/procedures/movable-type-printing.md
+  claim_scope: historiographic_claim
+  source:
+    doc_id: 2015-margolin-v1-ch06-renaissance-and-ottoman
+    source_span: 第 6 章第 460–462 行
+  supports: []
+  supported_by: [ev-2026-039]
   status: source_backed
   confidence: low
   consensus: tentative

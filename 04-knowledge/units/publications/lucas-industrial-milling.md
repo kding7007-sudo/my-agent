@@ -14,7 +14,7 @@ updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 evidence_status: partially_verified
 verification_level: L3
 last_verified: 2026-12-05
@@ -34,9 +34,8 @@ last_verified: 2026-12-05
 
 - **证据状态**: partially_verified
 - **验证层级**: L3
-- **验证平台**: 《Technology and Culture》期刊
+- **验证平台**: 《世界设计史》第 4 章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://muse.jhu.edu/article/179769
-- **说明**: 原文书目信息和论文研究范围。
+- **证据范围**: historiographic_claim
+- **说明**: 教材对卢卡斯研究的转述，未核定各行业应用规模或经济影响。

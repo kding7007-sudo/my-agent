@@ -14,7 +14,7 @@ updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 evidence_status: partially_verified
 verification_level: L3
 last_verified: 2026-12-05
@@ -34,9 +34,8 @@ last_verified: 2026-12-05
 
 - **证据状态**: partially_verified
 - **验证层级**: L3
-- **验证平台**: 大都会艺术博物馆
+- **验证平台**: 《世界设计史》第 4 章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Art_A_Resource_for_Educators.pdf#page=169
-- **说明**: 中世纪纹章的识别用途及形式特点。
+- **证据范围**: historiographic_claim
+- **说明**: 教材所列识别用途，不据以确立视觉标识的单一起源或传播顺序。

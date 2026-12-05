@@ -1,0 +1,81 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T13:46:19+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-031"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-032"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-033"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-034"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-035"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-036"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-037"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-038"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-039"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T13:46:19+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-2026-031",
+    "ev-2026-032",
+    "ev-2026-033",
+    "ev-2026-034",
+    "ev-2026-035",
+    "ev-2026-036",
+    "ev-2026-037",
+    "ev-2026-038",
+    "ev-2026-039"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:212f0fc959a74d6225982d7bfa3a230bf6951a53276f291a419415d0f415fb06"
+}

@@ -14,7 +14,7 @@ updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 3
+version: 4
 evidence_status: partially_verified
 verification_level: L3
 last_verified: 2026-12-05
@@ -34,9 +34,8 @@ last_verified: 2026-12-05
 
 - **证据状态**: partially_verified
 - **验证层级**: L3
-- **验证平台**: 联合国教科文组织世界遗产中心
+- **验证平台**: 《世界设计史》第 5 章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://whc.unesco.org/en/list/441
-- **说明**: 确认考古遗址与器物群的关系。
+- **证据范围**: historiographic_claim
+- **说明**: 仅记录教材对生产组织的解释，工组构成、部件数量和具体工序仍待考古证据。

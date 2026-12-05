@@ -14,7 +14,7 @@ updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 evidence_status: partially_verified
 verification_level: L3
 last_verified: 2026-12-05
@@ -34,9 +34,8 @@ last_verified: 2026-12-05
 
 - **证据状态**: partially_verified
 - **验证层级**: L3
-- **验证平台**: 大都会艺术博物馆
+- **验证平台**: 《世界设计史》第 6 章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://www.metmuseum.org/fr/art/collection/search/436037
-- **说明**: 馆藏画作题名、作者与年代。
+- **证据范围**: historiographic_claim
+- **说明**: 仅确认教材采用的解释与例证，未裁定钉论纲事件或单一媒介的因果权重。
