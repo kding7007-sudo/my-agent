@@ -120,7 +120,7 @@
           "05-outputs/**/*"
         ],
         "files": 23,
-        "digest": "sha256:187cdd692d7da77459203a2b7be263670e520810caa98e5eb8cfdf06bac1a225"
+        "digest": "sha256:5b829a13f3d30734fe929cb2670cf564892061650998a60df371f7baa51538de"
       },
       "outputs": {
         "05-outputs/index/output-gallery.md": "sha256:9874581b7134cd14baab80568784dfa7024b6233d74b7ef9e058c8943edeb71f"
@@ -138,7 +138,7 @@
           "06-runtime/state/current-health.json"
         ],
         "files": 1,
-        "digest": "sha256:3fdfe418c608beae9c06e5bf27c6d0200c74f11e55ceab7f0cb29262f9fbbe50"
+        "digest": "sha256:238015eb389eadea3d22b1340be25e3791255e3662303c817a07c149dbb379b5"
       },
       "outputs": {
         "05-outputs/index/index.md": "sha256:156587abaeb9a642eab4b44fda5960a911a996b83d18dbaca02005fd785383d9"
@@ -198,8 +198,8 @@
         "digest": "sha256:241bb2165b1ce8783cca86bda812797f654acb36ce577ca5730380f12bd4dd79"
       },
       "outputs": {
-        "06-runtime/state/current-health.json": "sha256:ec80954a29c90875399436ea9cd75ca5ead1c95c7490b3f9a8d5a4979384db56",
-        "06-runtime/governance/governance-backlog.md": "sha256:479b541e5bf4758f90b2abec30300fc8701110088e68267aac6ad7a044bb423f"
+        "06-runtime/state/current-health.json": "sha256:be2915f70a7018aa771dbd8d5466c07e39443702cd5258c46dd7e5e129a7dc55",
+        "06-runtime/governance/governance-backlog.md": "sha256:fdefa35227f5739295452931fa8b69cb448fe674d26b3f2f01f58fce86080c27"
       },
       "missing_outputs": []
     }

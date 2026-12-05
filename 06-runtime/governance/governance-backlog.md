@@ -1,7 +1,7 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-05 20:15
+> Snapshot: 2026-12-05 20:16
 > Structural health: 119/130
 > Knowledge units: 118
 > Maturity metrics: unscored_semantic_maturity
