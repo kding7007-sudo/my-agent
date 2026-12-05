@@ -5,26 +5,26 @@ index:
   type: persons
   name_en: Christopher Stringer
   title: 克里斯托弗·斯特林格（Christopher Stringer）
-  name_original: ''
-  language_original: ''
+  name_original: Christopher Brian Stringer
+  language_original: en
 - slug: persons/daniel-wilson
   type: persons
   name_en: Daniel Wilson
   title: 丹尼尔·威尔逊（Daniel Wilson）
-  name_original: ''
-  language_original: ''
+  name_original: Daniel Wilson
+  language_original: en
 - slug: persons/jurgensen-thomsen
   type: persons
   name_en: Jurgensen Thomsen
   title: 托姆森（Jurgensen Thomsen）
-  name_original: ''
-  language_original: ''
+  name_original: Christian Jürgensen Thomsen
+  language_original: da
 - slug: persons/louis-leakey
   type: persons
   name_en: Louis Leakey
   title: 路易斯·利基（Louis Leakey）
-  name_original: ''
-  language_original: ''
+  name_original: Louis Seymour Bazett Leakey
+  language_original: en
 - slug: terms/acheulean-handaxe
   type: terms
   name_en: Acheulean handaxe

@@ -1,7 +1,7 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-05 12:05
+> Snapshot: 2026-12-05 12:19
 > Structural health: 119/130
 > Knowledge units: 29
 > Maturity metrics: unscored_semantic_maturity
@@ -14,8 +14,6 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P1-TRANSLATION-PERSONS-NAME_ORIGINAL | translation field coverage incomplete: persons.name_original | 4 missing | open |
-| P1-TRANSLATION-PERSONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: persons.language_original | 4 missing | open |
 | P1-TRANSLATION-PERSONS-TRANSLATION_STATUS | translation field coverage incomplete: persons.translation_status | 4 missing | open |
 | P1-TRANSLATION-POLITIES-NAME_ORIGINAL | translation field coverage incomplete: polities.name_original | 1 missing | open |
 | P1-TRANSLATION-POLITIES-LANGUAGE_ORIGINAL | translation field coverage incomplete: polities.language_original | 1 missing | open |
@@ -28,7 +26,7 @@ No active items.
 | P1-TRANSLATION-CULTURES-TRANSLATION_STATUS | translation field coverage incomplete: cultures.translation_status | 6 missing | open |
 | P1-TRANSLATION-WORKS-TITLE_ORIGINAL | translation field coverage incomplete: works.title_original | 1 missing | open |
 | P1-TRANSLATION-WORKS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: works.title_original_language | 1 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 10 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 7 missing | open |
 | P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 10 missing | open |
 | P1-TRANSLATION-NOTIONS-NAME_ORIGINAL | translation field coverage incomplete: notions.name_original | 1 missing | open |
 | P1-TRANSLATION-NOTIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: notions.language_original | 1 missing | open |
@@ -39,7 +37,7 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 29 findings | open |
+| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 25 findings | open |
 
 ## Research debt (not a system defect)
 

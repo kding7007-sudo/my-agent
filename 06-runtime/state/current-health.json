@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T12:05:57",
+  "timestamp": "2026-12-05T12:19:51",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -320,8 +320,8 @@
     "persons": {
       "total": 4,
       "coverage": {
-        "name_original": "0/4",
-        "language_original": "0/4",
+        "name_original": "4/4",
+        "language_original": "4/4",
         "name_zh": "4/4",
         "translation_status": "0/4"
       }
@@ -407,7 +407,7 @@
     "terms": {
       "total": 10,
       "coverage": {
-        "term_original": "0/10",
+        "term_original": "3/10",
         "term_zh": "10/10",
         "academic_translation_status": "0/10"
       }
@@ -578,7 +578,7 @@
     "empty_body": 0,
     "empty_frontmatter_values": 29,
     "missing_sections": 0,
-    "bilingual_description_unverified": 29,
+    "bilingual_description_unverified": 25,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -591,6 +591,6 @@
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
     "total_files": 29,
-    "total_findings": 58
+    "total_findings": 54
   }
 }
