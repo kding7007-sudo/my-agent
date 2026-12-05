@@ -6,8 +6,8 @@
 ## Snapshot
 
 - Batch directories: `8`
-- Files: `24`
-- Size: `86724` bytes
+- Files: `29`
+- Size: `92713` bytes
 
 ## Retention Signals
 
@@ -16,7 +16,7 @@
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
 - Ephemeral residue: `0`
-- R1 provenance: `24` files
+- R1 provenance: `29` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
 - R3 ephemeral residue: `0` files
@@ -32,10 +32,11 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 1 | - |
-| `other` | 6 | - |
+| `other` | 6 | [summary](design-history-ch3-supplement-review/summary.md) |
 
 ## Recent Batches (15)
 
+- [design-history-ch3-supplement-review](design-history-ch3-supplement-review/summary.md)
 
 ## Current State
 

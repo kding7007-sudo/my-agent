@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T13:22:28",
+  "timestamp": "2026-12-05T13:26:24",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -451,8 +451,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 24,
-    "r1_provenance": 24,
+    "files": 29,
+    "r1_provenance": 29,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -540,17 +540,18 @@
       }
     },
     "candidate_inventory": {
-      "total": 1108,
+      "total": 1109,
       "by_origin_type": {
+        "knowledge": 1,
         "source": 1108
       },
       "by_candidate_type": {
-        "claim": 82,
+        "claim": 83,
         "evidence": 1,
         "unit": 1025
       },
       "by_state": {
-        "applied": 9,
+        "applied": 10,
         "approved": 7,
         "needs_evidence": 52,
         "no_delta": 13,
@@ -558,7 +559,7 @@
       },
       "by_lifecycle_class": {
         "active": 1086,
-        "terminal": 22
+        "terminal": 23
       }
     },
     "research_debt": {
