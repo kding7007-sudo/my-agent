@@ -1,5 +1,5 @@
-generated: '2026-12-04'
-total: 22
+generated: '2026-12-05'
+total: 25
 index:
 - slug: persons/christopher-stringer
   type: persons
@@ -43,6 +43,12 @@ index:
   title: 象形文字（hieroglyphs）
   name_original: ''
   language_original: ''
+- slug: terms/kamares-ware
+  type: terms
+  name_en: Kamares ware
+  title: 卡马瑞斯陶器（Kamares ware）
+  name_original: ''
+  language_original: ''
 - slug: terms/phoenician-alphabet
   type: terms
   name_en: Phoenician alphabet
@@ -73,10 +79,22 @@ index:
   title: 三时代体系（Three-age system）
   name_original: ''
   language_original: ''
+- slug: terms/uruk-beveled-rim-bowls
+  type: terms
+  name_en: Uruk beveled-rim bowls
+  title: 乌鲁克斜缘碗（Uruk beveled-rim bowls）
+  name_original: ''
+  language_original: ''
 - slug: notions/out-of-africa
   type: notions
   name_en: Out of Africa
   title: 走出非洲理论（Out of Africa）
+  name_original: ''
+  language_original: ''
+- slug: works/tutankhamun-throne
+  type: works
+  name_en: Throne of Tutankhamun
+  title: 图坦卡蒙王座（Throne of Tutankhamun）
   name_original: ''
   language_original: ''
 - slug: polities/shang-dynasty

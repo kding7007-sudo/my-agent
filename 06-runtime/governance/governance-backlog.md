@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-04 23:54
-> Structural health: 120/130
-> Knowledge units: 25
+> Snapshot: 2026-12-05 11:55
+> Structural health: 119/130
+> Knowledge units: 28
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -30,9 +30,12 @@ No active items.
 | P1-TRANSLATION-CULTURES-LANGUAGE_ORIGINAL | translation field coverage incomplete: cultures.language_original | 5 missing | open |
 | P1-TRANSLATION-CULTURES-NAME_ZH | translation field coverage incomplete: cultures.name_zh | 5 missing | open |
 | P1-TRANSLATION-CULTURES-TRANSLATION_STATUS | translation field coverage incomplete: cultures.translation_status | 5 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 8 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 8 missing | open |
-| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 8 missing | open |
+| P1-TRANSLATION-WORKS-TITLE_ORIGINAL | translation field coverage incomplete: works.title_original | 1 missing | open |
+| P1-TRANSLATION-WORKS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: works.title_original_language | 1 missing | open |
+| P1-TRANSLATION-WORKS-TITLE_ZH | translation field coverage incomplete: works.title_zh | 1 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 10 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 10 missing | open |
+| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 10 missing | open |
 | P1-TRANSLATION-NOTIONS-NOTION_ZH | translation field coverage incomplete: notions.notion_zh | 1 missing | open |
 | P1-TRANSLATION-NOTIONS-NAME_ORIGINAL | translation field coverage incomplete: notions.name_original | 1 missing | open |
 | P1-TRANSLATION-NOTIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: notions.language_original | 1 missing | open |
@@ -43,29 +46,29 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 25 findings | open |
+| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 28 findings | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 24 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 25 | research_debt |
-| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 2 | research_debt |
-| RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 64 | research_debt |
-| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 25 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 27 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 28 | research_debt |
+| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 5 | research_debt |
+| RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 53 | research_debt |
+| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 28 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 7 | candidate_opportunity |
-| OPP-CANDIDATES | active discovery candidates | 1096 | candidate_opportunity |
+| OPP-ISOLATED | isolated units may warrant relation review | 10 | candidate_opportunity |
+| OPP-CANDIDATES | active discovery candidates | 1089 | candidate_opportunity |
 
 ## Completed mechanical signals
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| C-FM | required frontmatter coverage complete | 2026-12-04 | completed |
-| C-VERIFY | verification state conflicts absent | 2026-12-04 | completed |
-| C-SCHEMA | deprecated type drift absent | 2026-12-04 | completed |
+| C-FM | required frontmatter coverage complete | 2026-12-05 | completed |
+| C-VERIFY | verification state conflicts absent | 2026-12-05 | completed |
+| C-SCHEMA | deprecated type drift absent | 2026-12-05 | completed |

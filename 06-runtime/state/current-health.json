@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T23:54:09",
+  "timestamp": "2026-12-05T11:55:16",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,9 +12,9 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 25,
-    "type_coverage": "8/15",
-    "base_type_coverage": "8/15",
+    "total_units": 28,
+    "type_coverage": "9/15",
+    "base_type_coverage": "9/15",
     "structure_node_coverage": "0/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "unknown"
@@ -28,14 +28,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 25,
+    "total_units": 28,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 25,
+    "units_missing_any_assignment": 28,
     "field_coverage": {
-      "primary_domain": "0/25",
-      "primary_dimension": "0/25",
-      "primary_theme": "0/25",
-      "topic_memberships": "0/25"
+      "primary_domain": "0/28",
+      "primary_dimension": "0/28",
+      "primary_theme": "0/28",
+      "topic_memberships": "0/28"
     }
   },
   "counts_by_type": {
@@ -47,10 +47,10 @@
     "cultures": 5,
     "places": 0,
     "buildings": 0,
-    "works": 0,
+    "works": 1,
     "publications": 0,
     "archives": 0,
-    "terms": 8,
+    "terms": 10,
     "notions": 1,
     "events": 1,
     "procedures": 2
@@ -83,14 +83,17 @@
       "04-knowledge/units/cultures/mousterian-culture.md",
       "04-knowledge/units/cultures/oldowan-culture.md",
       "04-knowledge/units/cultures/phoenician-culture.md",
+      "04-knowledge/units/works/tutankhamun-throne.md",
       "04-knowledge/units/terms/acheulean-handaxe.md",
       "04-knowledge/units/terms/cuneiform.md",
       "04-knowledge/units/terms/hieroglyphs.md",
+      "04-knowledge/units/terms/kamares-ware.md",
       "04-knowledge/units/terms/phoenician-alphabet.md",
       "04-knowledge/units/terms/prehistoric.md",
       "04-knowledge/units/terms/rock-art.md",
       "04-knowledge/units/terms/sickle.md",
       "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/terms/uruk-beveled-rim-bowls.md",
       "04-knowledge/units/notions/out-of-africa.md",
       "04-knowledge/units/events/battle-of-kadesh.md",
       "04-knowledge/units/procedures/levallois-technique.md",
@@ -114,9 +117,13 @@
       "sub_type": 0,
       "tags": 5
     },
+    "works": {
+      "sub_type": 0,
+      "tags": 1
+    },
     "terms": {
       "sub_type": 0,
-      "tags": 8
+      "tags": 10
     },
     "notions": {
       "sub_type": 0,
@@ -196,19 +203,19 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 25,
+    "sources_with_evidence_ref": 28,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 25,
+    "evidence_ref_resolvable": 28,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 19,
-    "claims_with_source": 19,
-    "claims_with_source_span": 19,
+    "total_claims": 34,
+    "claims_with_source": 34,
+    "claims_with_source_span": 34,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 19,
-    "claims_with_statement_en": 19
+    "claims_with_supported_by": 26,
+    "claims_with_statement_en": 34
   },
   "relation_traceability": {
     "relation_index_exists": true,
@@ -373,11 +380,11 @@
       }
     },
     "works": {
-      "total": 0,
+      "total": 1,
       "coverage": {
-        "title_original": "0/0",
-        "title_original_language": "0/0",
-        "title_zh": "0/0"
+        "title_original": "0/1",
+        "title_original_language": "0/1",
+        "title_zh": "0/1"
       }
     },
     "publications": {
@@ -397,11 +404,11 @@
       }
     },
     "terms": {
-      "total": 8,
+      "total": 10,
       "coverage": {
-        "term_original": "0/8",
-        "term_zh": "0/8",
-        "academic_translation_status": "0/8"
+        "term_original": "0/10",
+        "term_zh": "0/10",
+        "academic_translation_status": "0/10"
       }
     },
     "notions": {
@@ -416,9 +423,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 22,
-    "indexed": 22,
-    "declared_total": 22,
+    "expected": 25,
+    "indexed": 25,
+    "declared_total": 25,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -443,8 +450,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 11,
-    "r1_provenance": 11,
+    "files": 13,
+    "r1_provenance": 13,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -454,11 +461,11 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 120,
+    "total": 119,
     "rule_authority": 20,
     "frontmatter": 20,
     "verification_semantics": 20,
-    "traceability": 15,
+    "traceability": 14,
     "dataflow": 0,
     "report_freshness": 10,
     "engineering_safety": 5,
@@ -487,47 +494,52 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 25,
+    "total_units": 28,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 24
+      "single_source": 27
     },
     "confidence_distribution": {
-      "low": 2,
+      "low": 5,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 25
+      "tentative": 28
     },
     "evidence_status_distribution": {
-      "source_backed": 18,
-      "unverified": 7
+      "source_backed": 22,
+      "unverified": 6
     },
     "isolated_units": {
-      "count": 7,
+      "count": 10,
       "sample": [
         "civilizations/indus-valley-civilization.md",
         "cultures/aurignacian-culture.md",
         "cultures/jomon-culture.md",
         "events/battle-of-kadesh.md",
         "terms/acheulean-handaxe.md",
+        "terms/kamares-ware.md",
         "terms/rock-art.md",
-        "terms/sickle.md"
+        "terms/sickle.md",
+        "terms/uruk-beveled-rim-bowls.md",
+        "works/tutankhamun-throne.md"
       ]
     },
     "candidate_debt": {
-      "total": 1096,
+      "total": 1089,
       "by_origin_type": {
-        "source": 1096
+        "source": 1089
       },
       "by_candidate_type": {
-        "claim": 70,
+        "claim": 63,
         "evidence": 1,
         "unit": 1025
       },
       "by_state": {
-        "needs_evidence": 64,
-        "ready_for_review": 1032
+        "approved": 7,
+        "deferred": 1,
+        "needs_evidence": 53,
+        "ready_for_review": 1028
       }
     },
     "candidate_inventory": {
@@ -541,30 +553,33 @@
         "unit": 1025
       },
       "by_state": {
-        "needs_evidence": 64,
+        "applied": 7,
+        "approved": 7,
+        "deferred": 1,
+        "needs_evidence": 53,
         "no_delta": 12,
-        "ready_for_review": 1032
+        "ready_for_review": 1028
       },
       "by_lifecycle_class": {
-        "active": 1096,
-        "terminal": 12
+        "active": 1089,
+        "terminal": 19
       }
     },
     "research_debt": {
-      "single_source_units": 24,
-      "tentative_units": 25,
-      "low_confidence_units": 2,
-      "candidates_needing_evidence": 64,
-      "units_missing_hierarchy_assignment": 25
+      "single_source_units": 27,
+      "tentative_units": 28,
+      "low_confidence_units": 5,
+      "candidates_needing_evidence": 53,
+      "units_missing_hierarchy_assignment": 28
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 25,
+    "empty_frontmatter_values": 28,
     "missing_sections": 0,
-    "bilingual_description_unverified": 25,
+    "bilingual_description_unverified": 28,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -576,7 +591,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 25,
-    "total_findings": 50
+    "total_files": 28,
+    "total_findings": 56
   }
 }
