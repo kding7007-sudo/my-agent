@@ -1,0 +1,87 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T13:07:57+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-agostino-ramelli"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-leon-battista-alberti"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-de-re-aedificatoria"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-hans-holbein-younger"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-lucas-cranach-elder"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-galileo-galilei"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-house-of-elzevir"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-william-petty"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-london-gazette"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-london-gazette-first-issue"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T13:07:57+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-agostino-ramelli",
+    "ev-design-history-leon-battista-alberti",
+    "ev-design-history-de-re-aedificatoria",
+    "ev-design-history-hans-holbein-younger",
+    "ev-design-history-lucas-cranach-elder",
+    "ev-design-history-galileo-galilei",
+    "ev-design-history-house-of-elzevir",
+    "ev-design-history-william-petty",
+    "ev-design-history-london-gazette",
+    "ev-design-history-london-gazette-first-issue"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:fc77daffd0fa3f7fc9ab93ee3331328bc73dc77960852ca106db9a9e6e1c4d49"
+}

@@ -1,10 +1,16 @@
 generated: '2026-12-05'
-total: 134
+total: 143
 index:
 - slug: persons/adam-robert-lucas
   type: persons
   name_en: '"Adam Robert Lucas"'
   title: '"亚当·罗伯特·卢卡斯（Adam Robert Lucas）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/agostino-ramelli
+  type: persons
+  name_en: '"Agostino Ramelli"'
+  title: '"阿戈斯蒂诺·拉梅利（Agostino Ramelli）"'
   name_original: ''
   language_original: ''
 - slug: persons/al-jazari
@@ -97,10 +103,22 @@ index:
   title: '"艾哈德·拉特多特（Erhard Ratdolt）"'
   name_original: ''
   language_original: ''
+- slug: persons/galileo-galilei
+  type: persons
+  name_en: '"Galileo Galilei"'
+  title: '"伽利略·伽利莱（Galileo Galilei）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/geoffroy-tory
   type: persons
   name_en: '"Geoffroy Tory"'
   title: '"杰弗里·托里（Geoffroy Tory）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/hans-holbein-younger
+  type: persons
+  name_en: '"Hans Holbein the Younger"'
+  title: '"小汉斯·霍尔拜因（Hans Holbein the Younger）"'
   name_original: ''
   language_original: ''
 - slug: persons/henri-pirenne
@@ -163,6 +181,12 @@ index:
   title: '"卡马勒丁·比赫扎德（Kamal al-Din Behzad）"'
   name_original: ''
   language_original: ''
+- slug: persons/leon-battista-alberti
+  type: persons
+  name_en: '"Leon Battista Alberti"'
+  title: '"莱昂·巴蒂斯塔·阿尔贝蒂（Leon Battista Alberti）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/leonardo-da-vinci
   type: persons
   name_en: '"Leonardo da Vinci"'
@@ -175,6 +199,12 @@ index:
   title: 路易斯·利基（Louis Leakey）
   name_original: Louis Seymour Bazett Leakey
   language_original: en
+- slug: persons/lucas-cranach-elder
+  type: persons
+  name_en: '"Lucas Cranach the Elder"'
+  title: '"老卢卡斯·克拉纳赫（Lucas Cranach the Elder）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/mehmed-ii
   type: persons
   name_en: '"Mehmed II"'
@@ -221,6 +251,12 @@ index:
   type: persons
   name_en: '"William Caxton"'
   title: '"威廉·卡克斯顿（William Caxton）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/william-petty
+  type: persons
+  name_en: '"William Petty"'
+  title: '"威廉·佩蒂（William Petty）"'
   name_original: ''
   language_original: ''
 - slug: persons/yaqut-al-mustasimi
@@ -475,6 +511,18 @@ index:
   title: '"《Champ fleury》1529 年版（Champ fleury (1529 edition)）"'
   name_original: ''
   language_original: ''
+- slug: publications/de-re-aedificatoria
+  type: publications
+  name_en: '"De re aedificatoria (1485 edition)"'
+  title: '"《论建筑》1485 年版（De re aedificatoria (1485 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/london-gazette
+  type: publications
+  name_en: '"The London Gazette"'
+  title: '"《伦敦宪报》（The London Gazette）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/lucas-industrial-milling
   type: publications
   name_en: '"Industrial Milling in the Ancient and Medieval Worlds"'
@@ -611,6 +659,12 @@ index:
   type: institutions
   name_en: '"Gobelins Manufactory"'
   title: '"哥白林工场（Gobelins Manufactory）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/house-of-elzevir
+  type: institutions
+  name_en: '"House of Elzevir"'
+  title: '"艾尔塞维尔出版社（House of Elzevir）"'
   name_original: ''
   language_original: ''
 - slug: institutions/medici-oriental-press
