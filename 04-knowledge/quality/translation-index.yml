@@ -89,8 +89,8 @@ index:
   type: notions
   name_en: Out of Africa
   title: 走出非洲理论（Out of Africa）
-  name_original: ''
-  language_original: ''
+  name_original: Out of Africa
+  language_original: en
 - slug: works/tutankhamun-throne
   type: works
   name_en: Throne of Tutankhamun
@@ -125,32 +125,32 @@ index:
   type: cultures
   name_en: Acheulean industry
   title: 阿舍利石器工业（Acheulean industry）
-  name_original: ''
-  language_original: ''
+  name_original: Acheuléen
+  language_original: fr
 - slug: cultures/aurignacian-culture
   type: cultures
   name_en: Aurignacian culture
   title: 奥瑞纳文化（Aurignacian culture）
-  name_original: ''
-  language_original: ''
+  name_original: Aurignacien
+  language_original: fr
 - slug: cultures/jomon-culture
   type: cultures
   name_en: Jomon culture
   title: 绳文文化（Jomon culture）
-  name_original: ''
-  language_original: ''
+  name_original: 縄文文化
+  language_original: ja
 - slug: cultures/mousterian-culture
   type: cultures
   name_en: Mousterian
   title: 莫斯特文化（Mousterian）
-  name_original: ''
-  language_original: ''
+  name_original: Moustérien
+  language_original: fr
 - slug: cultures/oldowan-culture
   type: cultures
   name_en: Oldowan
   title: 奥杜韦文化（Oldowan）
-  name_original: ''
-  language_original: ''
+  name_original: Oldowan
+  language_original: en
 - slug: cultures/phoenician-culture
   type: cultures
   name_en: Phoenician culture

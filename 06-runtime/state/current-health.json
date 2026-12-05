@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T12:41:02",
+  "timestamp": "2026-12-05T12:45:47",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -365,8 +365,8 @@
     "cultures": {
       "total": 6,
       "coverage": {
-        "name_original": "0/6",
-        "language_original": "0/6",
+        "name_original": "5/6",
+        "language_original": "5/6",
         "name_zh": "6/6",
         "translation_status": "0/6"
       }
@@ -416,8 +416,8 @@
       "total": 1,
       "coverage": {
         "notion_zh": "1/1",
-        "name_original": "0/1",
-        "language_original": "0/1",
+        "name_original": "1/1",
+        "language_original": "1/1",
         "translation_status": "0/1"
       }
     }
@@ -578,7 +578,7 @@
     "empty_body": 0,
     "empty_frontmatter_values": 29,
     "missing_sections": 0,
-    "bilingual_description_unverified": 25,
+    "bilingual_description_unverified": 19,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -591,6 +591,6 @@
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
     "total_files": 29,
-    "total_findings": 54
+    "total_findings": 48
   }
 }
