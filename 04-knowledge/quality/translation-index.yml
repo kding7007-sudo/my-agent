@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 143
+total: 151
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -101,6 +101,12 @@ index:
   type: persons
   name_en: '"Erhard Ratdolt"'
   title: '"艾哈德·拉特多特（Erhard Ratdolt）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/francesco-griffo
+  type: persons
+  name_en: '"Francesco Griffo"'
+  title: '"弗朗切斯科·格里福（Francesco Griffo）"'
   name_original: ''
   language_original: ''
 - slug: persons/galileo-galilei
@@ -271,6 +277,12 @@ index:
   title: '"巴努·穆萨兄弟（Banū Mūsā）"'
   name_original: ''
   language_original: ''
+- slug: families/soncino-printing-family
+  type: families
+  name_en: '"Soncino printing family"'
+  title: '"松奇诺印刷家族（Soncino printing family）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/acheulean-handaxe
   type: terms
   name_en: Acheulean handaxe
@@ -341,6 +353,12 @@ index:
   type: terms
   name_en: '"Epigraphic ware"'
   title: '"铭文陶器（Epigraphic ware）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/fell-types
+  type: terms
+  name_en: '"Fell types"'
+  title: '"菲尔活字（Fell types）"'
   name_original: ''
   language_original: ''
 - slug: terms/fluyt
@@ -439,6 +457,18 @@ index:
   title: 岩画（rock art）
   name_original: ''
   language_original: ''
+- slug: terms/romain-du-roi
+  type: terms
+  name_en: '"Romain du Roi"'
+  title: '"皇家罗马体（Romain du Roi）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/roman-printing-type
+  type: terms
+  name_en: '"Roman printing type"'
+  title: '"罗马活字（Roman printing type）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/scriptorium
   type: terms
   name_en: '"Scriptorium"'
@@ -449,6 +479,12 @@ index:
   type: terms
   name_en: sickle
   title: 镰刀（sickle）
+  name_original: ''
+  language_original: ''
+- slug: terms/textura
+  type: terms
+  name_en: '"Textura"'
+  title: '"特克斯图拉体（Textura）"'
   name_original: ''
   language_original: ''
 - slug: terms/three-age-system
@@ -491,6 +527,12 @@ index:
   type: publications
   name_en: '"Alphabetum arabicum (1592 edition)"'
   title: '"《阿拉伯语字母表》1592 年版（Alphabetum arabicum (1592 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/book-of-hebrew-script-yardeni
+  type: publications
+  name_en: '"The Book of Hebrew Script"'
+  title: '"《希伯来文字之书》（The Book of Hebrew Script）"'
   name_original: ''
   language_original: ''
 - slug: publications/book-of-ingenious-devices
@@ -539,6 +581,12 @@ index:
   type: publications
   name_en: '"The Pillow Book"'
   title: '"《枕草子》（The Pillow Book）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/printing-types-updike
+  type: publications
+  name_en: '"Printing Types: Their History, Forms, and Use"'
+  title: '"《印刷字体：历史、形式与用途》（Printing Types: Their History, Forms, and Use）"'
   name_original: ''
   language_original: ''
 - slug: publications/tale-of-genji
