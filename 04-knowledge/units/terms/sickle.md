@@ -18,6 +18,10 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-04
+term_original: sickle
+authority_sources:
+- https://www.londonmuseum.org.uk/collections/v/object-428/sickle/
+translation_note: 设计史第 1 章第 61 行描述镰刀。伦敦博物馆以 Sickle 编目一件新石器时代的燧石镰刀。 核对范围为术语名称。
 ---
 
 ## 描述

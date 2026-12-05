@@ -26,6 +26,10 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-02
+term_original: three-age system
+authority_sources:
+- https://en.natmus.dk/fileadmin/user_upload/Editor/natmus/antikken/dokumenter/Introduction_UK.pdf#page=6
+translation_note: 设计史第 1 章第 53 行介绍托姆森的三时代体系。丹麦国家博物馆英文资料使用 three-age system。 核对范围为术语名称。
 ---
 
 ## 描述

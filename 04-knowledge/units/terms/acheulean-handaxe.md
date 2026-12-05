@@ -26,6 +26,10 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-04
+term_original: Acheulean handaxe
+authority_sources:
+- https://humanorigins.si.edu/research/asian-research-projects/bose-china
+translation_note: 设计史第 1 章第 41–43 行描述阿舍利手斧。史密森学会研究介绍使用复数 Acheulean handaxes，本条记录单数术语。 核对范围为术语名称。
 ---
 
 ## 描述

@@ -18,6 +18,10 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-04
+term_original: rock art
+authority_sources:
+- https://africanrockart.britishmuseum.org/
+translation_note: 设计史第 1 章第 65–72 行讨论洞穴绘画与岩石艺术。大英博物馆岩画项目使用 rock art。 核对范围为术语名称。
 ---
 
 ## 描述
