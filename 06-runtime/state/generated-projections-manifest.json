@@ -156,10 +156,10 @@
           "06-runtime/automation/**/*"
         ],
         "files": 31,
-        "digest": "sha256:a50b8c56bf7bcff14eec8018413acc822fdea2d87694ab00dcf3f76575b5006f"
+        "digest": "sha256:f444e936337aae54c49047a2853a62b6f5ac6e8faaefd9fd820033390019a28c"
       },
       "outputs": {
-        "06-runtime/automation/index.md": "sha256:c9c111a19070f877328dd012da60bc874497712ff04317cb31ad85e871a6fa0d"
+        "06-runtime/automation/index.md": "sha256:59bea6700ed3c054c60944998d181d519f0fc89fc4d2606a58bf09270330746d"
       },
       "missing_outputs": []
     },
