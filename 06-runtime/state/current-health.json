@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T12:38:26",
+  "timestamp": "2026-12-05T12:41:02",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -407,7 +407,7 @@
     "terms": {
       "total": 10,
       "coverage": {
-        "term_original": "6/10",
+        "term_original": "10/10",
         "term_zh": "10/10",
         "academic_translation_status": "0/10"
       }
