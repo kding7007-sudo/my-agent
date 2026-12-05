@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T11:55:16",
+  "timestamp": "2026-12-05T12:05:57",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 28,
+    "total_units": 29,
     "type_coverage": "9/15",
     "base_type_coverage": "9/15",
     "structure_node_coverage": "0/4",
@@ -28,14 +28,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 28,
+    "total_units": 29,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 28,
+    "units_missing_any_assignment": 29,
     "field_coverage": {
-      "primary_domain": "0/28",
-      "primary_dimension": "0/28",
-      "primary_theme": "0/28",
-      "topic_memberships": "0/28"
+      "primary_domain": "0/29",
+      "primary_dimension": "0/29",
+      "primary_theme": "0/29",
+      "topic_memberships": "0/29"
     }
   },
   "counts_by_type": {
@@ -44,7 +44,7 @@
     "institutions": 0,
     "polities": 1,
     "civilizations": 3,
-    "cultures": 5,
+    "cultures": 6,
     "places": 0,
     "buildings": 0,
     "works": 1,
@@ -78,6 +78,7 @@
       "04-knowledge/units/civilizations/egyptian-civilization.md",
       "04-knowledge/units/civilizations/indus-valley-civilization.md",
       "04-knowledge/units/civilizations/sumerian-civilization.md",
+      "04-knowledge/units/cultures/acheulean-industry.md",
       "04-knowledge/units/cultures/aurignacian-culture.md",
       "04-knowledge/units/cultures/jomon-culture.md",
       "04-knowledge/units/cultures/mousterian-culture.md",
@@ -115,7 +116,7 @@
     },
     "cultures": {
       "sub_type": 0,
-      "tags": 5
+      "tags": 6
     },
     "works": {
       "sub_type": 0,
@@ -203,9 +204,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 28,
+    "sources_with_evidence_ref": 29,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 28,
+    "evidence_ref_resolvable": 29,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -219,8 +220,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 9,
-    "explicit_relations_with_evidence": 9
+    "explicit_relations": 11,
+    "explicit_relations_with_evidence": 11
   },
   "source_hash": {
     "total_sources": 0,
@@ -321,7 +322,7 @@
       "coverage": {
         "name_original": "0/4",
         "language_original": "0/4",
-        "name_zh": "0/4",
+        "name_zh": "4/4",
         "translation_status": "0/4"
       }
     },
@@ -348,7 +349,7 @@
       "coverage": {
         "name_original": "0/1",
         "language_original": "0/1",
-        "name_zh": "0/1",
+        "name_zh": "1/1",
         "translation_status": "0/1"
       }
     },
@@ -357,17 +358,17 @@
       "coverage": {
         "name_original": "0/3",
         "language_original": "0/3",
-        "name_zh": "0/3",
+        "name_zh": "3/3",
         "translation_status": "0/3"
       }
     },
     "cultures": {
-      "total": 5,
+      "total": 6,
       "coverage": {
-        "name_original": "0/5",
-        "language_original": "0/5",
-        "name_zh": "0/5",
-        "translation_status": "0/5"
+        "name_original": "0/6",
+        "language_original": "0/6",
+        "name_zh": "6/6",
+        "translation_status": "0/6"
       }
     },
     "buildings": {
@@ -384,7 +385,7 @@
       "coverage": {
         "title_original": "0/1",
         "title_original_language": "0/1",
-        "title_zh": "0/1"
+        "title_zh": "1/1"
       }
     },
     "publications": {
@@ -407,14 +408,14 @@
       "total": 10,
       "coverage": {
         "term_original": "0/10",
-        "term_zh": "0/10",
+        "term_zh": "10/10",
         "academic_translation_status": "0/10"
       }
     },
     "notions": {
       "total": 1,
       "coverage": {
-        "notion_zh": "0/1",
+        "notion_zh": "1/1",
         "name_original": "0/1",
         "language_original": "0/1",
         "translation_status": "0/1"
@@ -423,9 +424,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 25,
-    "indexed": 25,
-    "declared_total": 25,
+    "expected": 26,
+    "indexed": 26,
+    "declared_total": 26,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -433,14 +434,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 17,
-    "explicit_relation_count": 9,
-    "inferred_relation_count": 8,
+    "relation_index_total": 21,
+    "explicit_relation_count": 11,
+    "inferred_relation_count": 10,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
-    "weak_evidence_count": 0,
+    "weak_evidence_count": 2,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "5/67"
+    "relation_type_coverage": "9/69"
   },
   "output_file_back": {
     "total_outputs": 1,
@@ -494,30 +495,28 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 28,
+    "total_units": 29,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 27
+      "single_source": 28
     },
     "confidence_distribution": {
-      "low": 5,
+      "low": 6,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 28
+      "tentative": 29
     },
     "evidence_status_distribution": {
       "source_backed": 22,
-      "unverified": 6
+      "unverified": 7
     },
     "isolated_units": {
-      "count": 10,
+      "count": 8,
       "sample": [
         "civilizations/indus-valley-civilization.md",
         "cultures/aurignacian-culture.md",
         "cultures/jomon-culture.md",
-        "events/battle-of-kadesh.md",
-        "terms/acheulean-handaxe.md",
         "terms/kamares-ware.md",
         "terms/rock-art.md",
         "terms/sickle.md",
@@ -566,20 +565,20 @@
       }
     },
     "research_debt": {
-      "single_source_units": 27,
-      "tentative_units": 28,
-      "low_confidence_units": 5,
+      "single_source_units": 28,
+      "tentative_units": 29,
+      "low_confidence_units": 6,
       "candidates_needing_evidence": 53,
-      "units_missing_hierarchy_assignment": 28
+      "units_missing_hierarchy_assignment": 29
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 28,
+    "empty_frontmatter_values": 29,
     "missing_sections": 0,
-    "bilingual_description_unverified": 28,
+    "bilingual_description_unverified": 29,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -591,7 +590,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 28,
-    "total_findings": 56
+    "total_files": 29,
+    "total_findings": 58
   }
 }

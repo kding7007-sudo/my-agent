@@ -1,8 +1,25 @@
 # Relation Index v2.1
-# generated: 2026-12-04
-# total: 17
-# sources: {'explicit': 9, 'inferred_by_rule': 8}
+# generated: 2026-12-05
+# total: 21
+# sources: {'explicit': 11, 'inferred_by_rule': 10}
 
+- source: civilizations/egyptian-civilization.md
+  source_type: civilization
+  target: events/battle-of-kadesh.md
+  target_type: event
+  relation_type: participant_in
+  inverse_relation_type: null
+  note: 埃及是卡迭石之战的交战方
+  evidence: ''
+  evidence_ref: &id001
+    doc_id: design-history-early-civilizations
+    source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
+    location: 美索不达米亚 · 赫梯人段（第49行）
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: cultures/mousterian-culture.md
   source_type: culture
   target: procedures/levallois-technique.md
@@ -11,7 +28,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 最早的工具 Mode 3 段
-  evidence_ref: &id001
+  evidence_ref: &id002
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -35,6 +52,22 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: evidence_backed_relation
+- source: terms/acheulean-handaxe.md
+  source_type: term
+  target: cultures/acheulean-industry.md
+  target_type: culture
+  relation_type: member_of
+  inverse_relation_type: null
+  note: ''
+  evidence: 原书第41–43行将手斧与切肉刀、刮刀和再加工石片工具列为阿舍利工具。
+  evidence_ref: &id003
+    doc_id: design-history-prehistory
+    source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: terms/cuneiform.md
   source_type: term
   target: civilizations/sumerian-civilization.md
@@ -43,7 +76,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S2 美索不达米亚 楔形文字段
-  evidence_ref: &id002
+  evidence_ref: &id004
     doc_id: design-history-early-civilizations
     source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
   claim_id: null
@@ -59,7 +92,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S2 埃及 象形文字段
-  evidence_ref: &id003
+  evidence_ref: &id005
     doc_id: design-history-early-civilizations
     source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
   claim_id: null
@@ -75,7 +108,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S2 腓尼基 · 字母段：腓尼基人在北闪米特字母基础上发明该字母系统
-  evidence_ref: &id004
+  evidence_ref: &id006
     doc_id: design-history-early-civilizations
     source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
   claim_id: null
@@ -91,7 +124,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: &id005
+  evidence_ref: &id007
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -107,7 +140,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: &id006
+  evidence_ref: &id008
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -123,7 +156,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S1 石器时代的迁徙 第1段
-  evidence_ref: &id007
+  evidence_ref: &id009
     doc_id: design-history-prehistory
     source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
   claim_id: null
@@ -139,7 +172,7 @@
   inverse_relation_type: null
   note: ''
   evidence: S2 中国 · 商朝段：范铸法由商朝最先应用
-  evidence_ref: &id008
+  evidence_ref: &id010
     doc_id: design-history-early-civilizations
     source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
   claim_id: null
@@ -147,6 +180,20 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
+- source: events/battle-of-kadesh.md
+  source_type: event
+  target: civilizations/egyptian-civilization.md
+  target_type: civilization
+  relation_type: has_participant
+  inverse_relation_type: participant_in
+  note: auto-inverse of participant_in
+  evidence: ''
+  evidence_ref: *id001
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: procedures/levallois-technique.md
   source_type: procedure
   target: cultures/mousterian-culture.md
@@ -155,7 +202,21 @@
   inverse_relation_type: uses_procedure
   note: auto-inverse of uses_procedure
   evidence: S1 最早的工具 Mode 3 段
-  evidence_ref: *id001
+  evidence_ref: *id002
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: cultures/acheulean-industry.md
+  source_type: culture
+  target: terms/acheulean-handaxe.md
+  target_type: term
+  relation_type: contains
+  inverse_relation_type: member_of
+  note: auto-inverse of member_of
+  evidence: 原书第41–43行将手斧与切肉刀、刮刀和再加工石片工具列为阿舍利工具。
+  evidence_ref: *id003
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -169,7 +230,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S2 美索不达米亚 楔形文字段
-  evidence_ref: *id002
+  evidence_ref: *id004
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -183,7 +244,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S2 埃及 象形文字段
-  evidence_ref: *id003
+  evidence_ref: *id005
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -197,7 +258,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S2 腓尼基 · 字母段：腓尼基人在北闪米特字母基础上发明该字母系统
-  evidence_ref: *id004
+  evidence_ref: *id006
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -211,7 +272,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: *id005
+  evidence_ref: *id007
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -225,7 +286,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 最早的工具 三时代体系段
-  evidence_ref: *id006
+  evidence_ref: *id008
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -239,7 +300,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S1 石器时代的迁徙 第1段
-  evidence_ref: *id007
+  evidence_ref: *id009
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -253,7 +314,7 @@
   inverse_relation_type: introduced_by
   note: auto-inverse of introduced_by
   evidence: S2 中国 · 商朝段：范铸法由商朝最先应用
-  evidence_ref: *id008
+  evidence_ref: *id010
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule

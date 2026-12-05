@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 25
+total: 26
 index:
 - slug: persons/christopher-stringer
   type: persons
@@ -119,6 +119,12 @@ index:
   type: civilizations
   name_en: Sumerian civilization
   title: 苏美尔文明（Sumerian civilization）
+  name_original: ''
+  language_original: ''
+- slug: cultures/acheulean-industry
+  type: cultures
+  name_en: Acheulean industry
+  title: 阿舍利石器工业（Acheulean industry）
   name_original: ''
   language_original: ''
 - slug: cultures/aurignacian-culture
