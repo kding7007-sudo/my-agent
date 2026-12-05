@@ -1,0 +1,45 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:18:18+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:18:18+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:18:18+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-heian-period"
+    },
+    {
+      "at": "2026-12-05T11:18:18+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-kamakura-shogunate"
+    },
+    {
+      "at": "2026-12-05T11:18:18+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-teotihuacan"
+    },
+    {
+      "at": "2026-12-05T11:18:18+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:18:18+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-heian-period",
+    "ev-design-history-kamakura-shogunate",
+    "ev-design-history-teotihuacan"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:e28d54368cc99ae0ca887c5c8ed98e7a00b19f900764118c8ff01ffd767e02b9"
+}

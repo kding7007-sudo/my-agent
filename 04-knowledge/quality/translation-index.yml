@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 72
+total: 75
 index:
 - slug: persons/al-jazari
   type: persons
@@ -161,6 +161,12 @@ index:
   type: terms
   name_en: '"Ding ware"'
   title: '"定窑瓷器（Ding ware）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/heian-period
+  type: terms
+  name_en: '"Heian period"'
+  title: '"平安时代（Heian period）"'
   name_original: ''
   language_original: ''
 - slug: terms/hieroglyphs
@@ -325,6 +331,12 @@ index:
   title: '"朱罗王朝（Chola dynasty）"'
   name_original: ''
   language_original: ''
+- slug: polities/kamakura-shogunate
+  type: polities
+  name_en: '"Kamakura shogunate"'
+  title: '"镰仓幕府（Kamakura shogunate）"'
+  name_original: ''
+  language_original: ''
 - slug: polities/shang-dynasty
   type: polities
   name_en: Shang dynasty
@@ -425,6 +437,12 @@ index:
   type: places
   name_en: '"Igbo-Ukwu"'
   title: '"伊博乌科渥（Igbo-Ukwu）"'
+  name_original: ''
+  language_original: ''
+- slug: places/teotihuacan
+  type: places
+  name_en: '"Teotihuacan"'
+  title: '"特奥蒂瓦坎（Teotihuacan）"'
   name_original: ''
   language_original: ''
 - slug: buildings/khajuraho-temples
