@@ -15,7 +15,7 @@ updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 3
+version: 4
 relations:
   - target: ../cultures/phoenician-culture.md
     relation_type: introduced_by
@@ -34,23 +34,23 @@ translation_note: 设计史第 2 章第 67 行使用中文名。大都会艺术�
 
 ## 描述
 
-**中文：** 腓尼基人在叙利亚北闪米特字母基础上发明的、被认为是首个字母文字系统的音标字母系统；现存最早雕刻于比布鲁斯国王阿希雷姆的石棺上，可追溯到公元前11世纪。
+**中文：** 腓尼基人使用的字母书写系统。原书将其与叙利亚北闪米特字母相联系，并以比布鲁斯国王阿希雷姆的石棺铭文为早期实例。
 
-**English:** The phonetic alphabet invented by the Phoenicians, considered the first alphabetic writing system; the earliest survives on the sarcophagus of King Ahiram of Byblos, datable to the eleventh century BCE.
+**English:** An alphabetic writing system used by the Phoenicians. The chapter connects it with North Semitic writing and cites the inscription on the sarcophagus of King Ahiram of Byblos as an early example.
 
 ## 知识主体
 
 - **term_original**: Phoenician alphabet
-- **definition**: 首个字母文字系统的音标字母系统，由腓尼基人在北闪米特字母基础上发明
-- **scope_note**: 现存最早刻于比布鲁斯国王阿希雷姆石棺（公元前11世纪）；直接促进希腊、罗马字母，衍生阿拉伯、希伯来字母
+- **definition**: 腓尼基人使用的字母书写系统
+- **scope_note**: 原书将比布鲁斯阿希雷姆石棺铭文约定在公元前 11 世纪，并讨论腓尼基字母与希腊、罗马、阿拉伯及希伯来字母的联系。本次独立核对覆盖希腊人改用部分腓尼基辅音符号来标记元音（claim-2026-037）。
 
 ## 来源语境
 
-本条内容仅来自 S2（设计史第2章「腓尼基」节），未引入外部来源。
+原书第 2 章第 67 行为本条的初始来源，第 3 章第 79 行补充希腊字母的元音改造。两处同属一部书；外部研究分别用于核对元音改造和首创说的范围。
 
 ## 评价与争议
 
-文献载：对是否衍生印度婆罗米字母存在相当大的争议。
+马格林转述过腓尼基字母为「首个字母文字系统」的看法（claim-2026-007）。[拉吉早期字母铭文的发掘研究](https://www.cambridge.org/core/journals/antiquity/article/early-alphabetic-writing-in-the-ancient-near-east-the-missing-link-from-tel-lachish/C73F769B7CF3A7E4E2607958A096B7D8)及其引用的瓦迪埃尔霍勒资料记录了更早的原始字母材料。字母发源地与更早谱系仍待考。原书另指出，腓尼基字母与印度婆罗米字母的传承关系存在争议。
 
 ## 关系
 
@@ -60,9 +60,8 @@ translation_note: 设计史第 2 章第 67 行使用中文名。大都会艺术�
 
 - **证据状态**: source_backed
 - **验证层级**:
-- **验证平台**: 大都会艺术博物馆
+- **验证平台**: S2 设计史第2章
 - **匹配质量**: strong
 - **验证日期**: 2026-12-05
-- **证据范围**: basic_fact
-- **来源URL**: https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet
-- **说明**: 仅核对希腊字母对部分腓尼基辅音符号的元音改造，例为 aleph 与 alpha。不据此判定借用年代、最早字母系统或现存最早铭文。
+- **证据范围**: historiographic_claim
+- **说明**: 本证据仅支持马格林在第2章转述腓尼基字母的首创说。拉吉和瓦迪埃尔霍勒的较早原始字母材料限制了绝对首创判断；不判定字母发源地或原始字母谱系。

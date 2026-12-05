@@ -85,16 +85,17 @@
   confidence: medium
   consensus: tentative
 - claim_id: claim-2026-007
-  claim_type: factual
-  statement_zh: 腓尼基字母是首个字母文字系统的音标字母系统
-  statement_en: The Phoenician alphabet is the first alphabetic writing system
+  claim_type: historiographic
+  statement_zh: 马格林在《世界设计史》第2章转述了一种看法，即腓尼基字母是首个字母文字系统。
+  statement_en: In chapter 2 of World History of Design, Victor Margolin reports the view that the Phoenician alphabet was the first alphabetic writing system.
   subject_ku: 04-knowledge/units/terms/phoenician-alphabet.md
-  claim_scope: basic_fact
+  claim_scope: historiographic_claim
   source:
     doc_id: design-history-early-civilizations
     source_span: 腓尼基 · 字母段
   supports: []
-  supported_by: [ev-2026-007]
+  supported_by:
+  - ev-2026-030
   status: source_backed
   confidence: medium
   consensus: tentative

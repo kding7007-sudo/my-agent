@@ -1,0 +1,33 @@
+{
+  "batch_id": "phoenician-priority-reconcile",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T05:26:21+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T05:26:21+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T05:26:21+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-030"
+    },
+    {
+      "at": "2026-12-05T05:26:21+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T05:26:21+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-2026-030"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:720c7e51d19437dd4bf531c2b221944fdae3426d16e18e7e6f5563a10f885396"
+}
