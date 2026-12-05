@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 29
+total: 34
 index:
 - slug: persons/christopher-stringer
   type: persons
@@ -13,6 +13,12 @@ index:
   title: 丹尼尔·威尔逊（Daniel Wilson）
   name_original: Daniel Wilson
   language_original: en
+- slug: persons/ibn-al-bawwab
+  type: persons
+  name_en: '"Ibn al-Bawwab"'
+  title: '"伊本·巴瓦卜（Ibn al-Bawwab）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/jurgensen-thomsen
   type: persons
   name_en: Jurgensen Thomsen
@@ -29,6 +35,12 @@ index:
   type: terms
   name_en: Acheulean handaxe
   title: 阿舍利手斧（Acheulean handaxe）
+  name_original: ''
+  language_original: ''
+- slug: terms/caravel
+  type: terms
+  name_en: '"Caravel"'
+  title: '"卡拉维尔帆船（Caravel）"'
   name_original: ''
   language_original: ''
 - slug: terms/cuneiform
@@ -79,6 +91,12 @@ index:
   title: 三时代体系（Three-age system）
   name_original: ''
   language_original: ''
+- slug: terms/tughra
+  type: terms
+  name_en: '"Tughra"'
+  title: '"图格拉（Tughra）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/uruk-beveled-rim-bowls
   type: terms
   name_en: Uruk beveled-rim bowls
@@ -107,6 +125,12 @@ index:
   type: works
   name_en: '"Diamond Sutra (868 printed scroll)"'
   title: '"868 年雕版印本《金刚经》（Diamond Sutra (868 printed scroll)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/hypnerotomachia-poliphili
+  type: works
+  name_en: '"Hypnerotomachia Poliphili (1499 edition)"'
+  title: '"《寻爱绮梦》1499 年印本（Hypnerotomachia Poliphili (1499 edition)）"'
   name_original: ''
   language_original: ''
 - slug: works/tutankhamun-throne
@@ -173,5 +197,11 @@ index:
   type: cultures
   name_en: Phoenician culture
   title: 腓尼基文化（Phoenician culture）
+  name_original: ''
+  language_original: ''
+- slug: buildings/khajuraho-temples
+  type: buildings
+  name_en: '"Khajuraho Group of Monuments"'
+  title: '"克久拉霍寺庙群（Khajuraho Group of Monuments）"'
   name_original: ''
   language_original: ''

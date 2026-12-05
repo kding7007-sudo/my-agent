@@ -1,0 +1,63 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T10:41:29+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ibn-al-bawwab"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-khajuraho-temples"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-caravel"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-hypnerotomachia-poliphili"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-tughra"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-tughra-orhan"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T10:41:29+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-ibn-al-bawwab",
+    "ev-design-history-khajuraho-temples",
+    "ev-design-history-caravel",
+    "ev-design-history-hypnerotomachia-poliphili",
+    "ev-design-history-tughra",
+    "ev-design-history-tughra-orhan"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:ae99ff106a1828e45994ea278857d457d097bdf0e65ab02d7fa065433046da05"
+}
