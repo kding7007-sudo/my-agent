@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "generator": "scripts/build_discovery_index.py",
   "parameters": [],
-  "baseline_input_fingerprint": "sha256:de86101ef8170e51f72c6c0b66cace749c9a0c406d06978fe72fa7d05f8a2ad2",
+  "baseline_input_fingerprint": "sha256:9e861968c9dd62823aef5b7162265caf75af4db64704447500f932052388290c",
   "input_state": {
     "03-processing/2015-margolin-classical-early-byzantium/candidate-ledger.jsonl": "sha256:97627cb10a9b13c800bdba8026e13ed30377020856467479b68f0fec0ca509f9",
     "03-processing/2015-margolin-world-history-design-v1-batch/candidate-ledger.jsonl": "sha256:14dd2dfde3cb671c9f52e5915e3ad0284f8cd8c4f7b2c67d9ff7e51ada55c627",
@@ -10,7 +10,7 @@
     "03-processing/design-history-prehistory/candidate-ledger.jsonl": "sha256:e0b1d2840fda782aa25b4ecdf148f1fc2f8b8d2fec1a48ad6d73ec9f41afdeee",
     "04-knowledge/quality/relation-candidates.yml": "sha256:20cccba4366513f733dfdf493787cb0e5de9789eea8cd7e99b578272c1e1d68a",
     "06-runtime/automation/design-history-ch3-supplement-review/candidate-ledger.jsonl": "sha256:13fadfc4bcbf2baea4fa8f53b813515b68be08aa671e76835564272c8f469544",
-    "06-runtime/automation/design-history-ch3-supplement-review/candidate-decision-ledger.jsonl": "sha256:1dd2709aa60d8361f02481469aa27c126757bd1d19ae7bbea997ae077a84281d",
+    "06-runtime/automation/design-history-ch3-supplement-review/candidate-decision-ledger.jsonl": "sha256:f9311f44c63b49b11cc28f570655cfdcc1aa79134aaa3ea315d04bd2c7b11b28",
     "06-runtime/automation/design-history-supplement-review/candidate-decision-ledger.jsonl": "sha256:3841b3c5529665c091ed5303b257d146c43fd106fc3689ec0d59de621ab2ef35"
   },
   "source_counts": {
@@ -22,7 +22,7 @@
     "06-runtime/automation/design-history-ch3-supplement-review/candidate-ledger.jsonl": 1
   },
   "candidate_transition_source_counts": {
-    "06-runtime/automation/design-history-ch3-supplement-review/candidate-decision-ledger.jsonl": 2,
+    "06-runtime/automation/design-history-ch3-supplement-review/candidate-decision-ledger.jsonl": 3,
     "06-runtime/automation/design-history-supplement-review/candidate-decision-ledger.jsonl": 36
   },
   "applied_candidate_transition_counts": {
@@ -33,7 +33,8 @@
     "needs_evidence->no_delta": 11,
     "ready_for_review->applied": 1,
     "ready_for_review->approved": 4,
-    "ready_for_review->no_delta": 2
+    "ready_for_review->no_delta": 2,
+    "ready_for_review->ready_for_review": 1
   },
   "candidate_counts": {
     "total": 1109,
@@ -76,6 +77,6 @@
   "legacy_projection_normalizations": {},
   "issues": [],
   "output_hashes": {
-    "06-runtime/state/candidate-index.jsonl": "sha256:23a123e6e172d939e7339fddcd19c3b315a407c482ac47d83acdfdbb7651b497"
+    "06-runtime/state/candidate-index.jsonl": "sha256:0a2ddfe8711124f6d9120d9b73828229da9ec2dcee3804a3f45ac0a9f2d459f0"
   }
 }

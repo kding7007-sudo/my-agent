@@ -104,8 +104,8 @@
         "digest": "sha256:a4ef238550e7a48d28880f82579d106d257660ab3a9ae86bf3be8d0ec1b812b5"
       },
       "outputs": {
-        "06-runtime/state/candidate-index.jsonl": "sha256:23a123e6e172d939e7339fddcd19c3b315a407c482ac47d83acdfdbb7651b497",
-        "06-runtime/state/discovery-manifest.json": "sha256:be2c3d0271a0c3a50aec70baa838e68d908fcb409679f0ffb94e58b3f8d02c1c"
+        "06-runtime/state/candidate-index.jsonl": "sha256:0a2ddfe8711124f6d9120d9b73828229da9ec2dcee3804a3f45ac0a9f2d459f0",
+        "06-runtime/state/discovery-manifest.json": "sha256:1d3119fc415ddb3276daa48641ae94845313bd210ff1cf05bf3958bffdb7abaa"
       },
       "missing_outputs": []
     },
@@ -156,10 +156,10 @@
           "06-runtime/automation/**/*"
         ],
         "files": 29,
-        "digest": "sha256:047680c5777fce0e76a9b08cde980ee047b6ad0655aa60e641b88e0215953b9f"
+        "digest": "sha256:5b6c9fd9ca7f92b01eb8588695a09853e87c80c380a607fe4ee535d345530b1d"
       },
       "outputs": {
-        "06-runtime/automation/index.md": "sha256:a459d7459ccde813e10c410cc00434e763a86fd143aadf52fa7e5f5534f3f2ff"
+        "06-runtime/automation/index.md": "sha256:2d7ed699e72b4f81d1455640af6013dd7b3f6b68ba981258fb2296a6f76f2985"
       },
       "missing_outputs": []
     },
