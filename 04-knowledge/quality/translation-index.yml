@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 78
+total: 81
 index:
 - slug: persons/al-jazari
   type: persons
@@ -247,6 +247,12 @@ index:
   title: 三时代体系（Three-age system）
   name_original: ''
   language_original: ''
+- slug: terms/tifinagh
+  type: terms
+  name_en: '"Tifinagh"'
+  title: '"提非纳文（Tifinagh）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/tughra
   type: terms
   name_en: '"Tughra"'
@@ -341,6 +347,12 @@ index:
   type: polities
   name_en: '"Chola dynasty"'
   title: '"朱罗王朝（Chola dynasty）"'
+  name_original: ''
+  language_original: ''
+- slug: polities/ghana-empire
+  type: polities
+  name_en: '"Ghana Empire"'
+  title: '"加纳帝国（Ghana Empire）"'
   name_original: ''
   language_original: ''
 - slug: polities/kamakura-shogunate
@@ -461,6 +473,12 @@ index:
   type: places
   name_en: '"Teotihuacan"'
   title: '"特奥蒂瓦坎（Teotihuacan）"'
+  name_original: ''
+  language_original: ''
+- slug: buildings/great-mosque-of-kairouan
+  type: buildings
+  name_en: '"Great Mosque of Kairouan"'
+  title: '"凯鲁万大清真寺（Great Mosque of Kairouan）"'
   name_original: ''
   language_original: ''
 - slug: buildings/khajuraho-temples

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:20:57",
+  "timestamp": "2026-12-05T19:22:51",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 83,
+    "total_units": 86,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -28,29 +28,29 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 83,
+    "total_units": 86,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 83,
+    "units_missing_any_assignment": 86,
     "field_coverage": {
-      "primary_domain": "0/83",
-      "primary_dimension": "0/83",
-      "primary_theme": "0/83",
-      "topic_memberships": "0/83"
+      "primary_domain": "0/86",
+      "primary_dimension": "0/86",
+      "primary_theme": "0/86",
+      "topic_memberships": "0/86"
     }
   },
   "counts_by_type": {
     "persons": 19,
     "families": 1,
     "institutions": 2,
-    "polities": 4,
+    "polities": 5,
     "civilizations": 3,
     "cultures": 12,
     "places": 2,
-    "buildings": 1,
+    "buildings": 2,
     "works": 5,
     "publications": 4,
     "archives": 1,
-    "terms": 23,
+    "terms": 24,
     "notions": 1,
     "events": 1,
     "procedures": 4
@@ -88,6 +88,7 @@
       "04-knowledge/units/institutions/gobelins-manufactory.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/polities/chola-dynasty.md",
+      "04-knowledge/units/polities/ghana-empire.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
       "04-knowledge/units/polities/song-dynasty.md",
       "04-knowledge/units/cultures/dorset-culture.md",
@@ -98,6 +99,7 @@
       "04-knowledge/units/cultures/zapotec-culture.md",
       "04-knowledge/units/places/igbo-ukwu.md",
       "04-knowledge/units/places/teotihuacan.md",
+      "04-knowledge/units/buildings/great-mosque-of-kairouan.md",
       "04-knowledge/units/buildings/khajuraho-temples.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
@@ -120,6 +122,7 @@
       "04-knowledge/units/terms/kharosthi-script.md",
       "04-knowledge/units/terms/longquan-celadon.md",
       "04-knowledge/units/terms/qulliq.md",
+      "04-knowledge/units/terms/tifinagh.md",
       "04-knowledge/units/terms/tughra.md",
       "04-knowledge/units/procedures/movable-type-printing.md",
       "04-knowledge/units/procedures/woodblock-printing.md"
@@ -148,6 +151,7 @@
       "04-knowledge/units/institutions/gobelins-manufactory.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/polities/chola-dynasty.md",
+      "04-knowledge/units/polities/ghana-empire.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
       "04-knowledge/units/polities/shang-dynasty.md",
       "04-knowledge/units/polities/song-dynasty.md",
@@ -168,6 +172,7 @@
       "04-knowledge/units/cultures/zapotec-culture.md",
       "04-knowledge/units/places/igbo-ukwu.md",
       "04-knowledge/units/places/teotihuacan.md",
+      "04-knowledge/units/buildings/great-mosque-of-kairouan.md",
       "04-knowledge/units/buildings/khajuraho-temples.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
@@ -200,6 +205,7 @@
       "04-knowledge/units/terms/rock-art.md",
       "04-knowledge/units/terms/sickle.md",
       "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/terms/tifinagh.md",
       "04-knowledge/units/terms/tughra.md",
       "04-knowledge/units/terms/uruk-beveled-rim-bowls.md",
       "04-knowledge/units/notions/out-of-africa.md",
@@ -224,8 +230,8 @@
       "tags": 2
     },
     "polities": {
-      "sub_type": 3,
-      "tags": 4
+      "sub_type": 4,
+      "tags": 5
     },
     "civilizations": {
       "sub_type": 0,
@@ -240,8 +246,8 @@
       "tags": 2
     },
     "buildings": {
-      "sub_type": 1,
-      "tags": 1
+      "sub_type": 2,
+      "tags": 2
     },
     "works": {
       "sub_type": 4,
@@ -256,8 +262,8 @@
       "tags": 1
     },
     "terms": {
-      "sub_type": 13,
-      "tags": 23
+      "sub_type": 14,
+      "tags": 24
     },
     "notions": {
       "sub_type": 0,
@@ -337,9 +343,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 83,
+    "sources_with_evidence_ref": 86,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 83,
+    "evidence_ref_resolvable": 86,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -478,12 +484,12 @@
       }
     },
     "polities": {
-      "total": 4,
+      "total": 5,
       "coverage": {
-        "name_original": "0/4",
-        "language_original": "0/4",
-        "name_zh": "1/4",
-        "translation_status": "0/4"
+        "name_original": "0/5",
+        "language_original": "0/5",
+        "name_zh": "1/5",
+        "translation_status": "0/5"
       }
     },
     "civilizations": {
@@ -505,12 +511,12 @@
       }
     },
     "buildings": {
-      "total": 1,
+      "total": 2,
       "coverage": {
-        "name_original": "0/1",
-        "language_original": "0/1",
-        "name_zh": "0/1",
-        "translation_status": "0/1"
+        "name_original": "0/2",
+        "language_original": "0/2",
+        "name_zh": "0/2",
+        "translation_status": "0/2"
       }
     },
     "works": {
@@ -538,11 +544,11 @@
       }
     },
     "terms": {
-      "total": 23,
+      "total": 24,
       "coverage": {
-        "term_original": "10/23",
-        "term_zh": "10/23",
-        "academic_translation_status": "0/23"
+        "term_original": "10/24",
+        "term_zh": "10/24",
+        "academic_translation_status": "0/24"
       }
     },
     "notions": {
@@ -557,9 +563,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 78,
-    "indexed": 78,
-    "declared_total": 78,
+    "expected": 81,
+    "indexed": 81,
+    "declared_total": 81,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -584,8 +590,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 133,
-    "r1_provenance": 133,
+    "files": 135,
+    "r1_provenance": 135,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -609,12 +615,12 @@
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 49,
+    "total": 48,
     "disambiguation": 15,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
-    "recommended_fields": 4,
+    "recommended_fields": 3,
     "hierarchy_assignment": 0
   },
   "evidence_quality": {
@@ -628,27 +634,28 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 83,
+    "total_units": 86,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 82
+      "single_source": 85
     },
     "confidence_distribution": {
-      "low": 60,
+      "low": 63,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 83
+      "tentative": 86
     },
     "evidence_status_distribution": {
-      "partially_verified": 54,
+      "partially_verified": 57,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 62,
+      "count": 65,
       "sample": [
         "archives/book-of-kells.md",
+        "buildings/great-mosque-of-kairouan.md",
         "buildings/khajuraho-temples.md",
         "civilizations/indus-valley-civilization.md",
         "cultures/aurignacian-culture.md",
@@ -671,23 +678,22 @@
         "persons/geoffroy-tory.md",
         "persons/ibn-al-bawwab.md",
         "persons/ibrahim-muteferrika.md",
-        "persons/leonardo-da-vinci.md",
-        "persons/nicolas-jenson.md"
+        "persons/leonardo-da-vinci.md"
       ]
     },
     "candidate_debt": {
-      "total": 1032,
+      "total": 1029,
       "by_origin_type": {
-        "source": 1032
+        "source": 1029
       },
       "by_candidate_type": {
         "claim": 61,
-        "unit": 971
+        "unit": 968
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 977
+        "ready_for_review": 974
       }
     },
     "candidate_inventory": {
@@ -702,32 +708,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 64,
+        "applied": 67,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 977
+        "ready_for_review": 974
       },
       "by_lifecycle_class": {
-        "active": 1032,
-        "terminal": 77
+        "active": 1029,
+        "terminal": 80
       }
     },
     "research_debt": {
-      "single_source_units": 82,
-      "tentative_units": 83,
-      "low_confidence_units": 60,
+      "single_source_units": 85,
+      "tentative_units": 86,
+      "low_confidence_units": 63,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 83
+      "units_missing_hierarchy_assignment": 86
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 137,
+    "empty_frontmatter_values": 143,
     "missing_sections": 0,
-    "bilingual_description_unverified": 73,
+    "bilingual_description_unverified": 76,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -739,7 +745,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 83,
-    "total_findings": 210
+    "total_files": 86,
+    "total_findings": 219
   }
 }
