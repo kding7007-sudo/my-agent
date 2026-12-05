@@ -10,13 +10,13 @@ sources:
       doc_id: design-history-early-civilizations
       source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 evidence_status: source_backed
-last_verified: 2026-12-04
+last_verified: 2026-12-05
 ---
 
 ## 描述
@@ -55,10 +55,9 @@ last_verified: 2026-12-04
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
-- **验证平台**: S2 设计史第2章（design-history-early-civilizations）
+- **验证层级**:
+- **验证平台**: S2 设计史第2章（早期文明补审包）
 - **匹配质量**: strong
-- **验证日期**: 2026-12-04
-- **证据范围**: basic_fact
-- **说明**: P1 宿主 KU（孤立单元关系审查批的解锁动作）：单源 S2 腓尼基节，不升 consensus。吹制玻璃（原书『一些学者认为』）与婆罗米字母争议均未写入主体字段。
-
+- **验证日期**: 2026-12-05
+- **证据范围**: interpretive_claim
+- **说明**: 原书第61行将部件生产、船体建造与装配的协调列为造船设计挑战。

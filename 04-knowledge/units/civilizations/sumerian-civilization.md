@@ -10,13 +10,13 @@ sources:
       doc_id: design-history-early-civilizations
       source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 2
+version: 4
 evidence_status: source_backed
-last_verified: 2026-12-02
+last_verified: 2026-12-05
 ---
 
 ## 描述
@@ -47,9 +47,9 @@ last_verified: 2026-12-02
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
-- **验证平台**: S2 设计史第2章
+- **验证层级**:
+- **验证平台**: S2 设计史第2章（早期文明补审包）
 - **匹配质量**: strong
-- **验证日期**: 2026-12-02
+- **验证日期**: 2026-12-05
 - **证据范围**: basic_fact
-
+- **说明**: 原书第41行明确描述瓶盖与房门上的滚印用于标明财产归属。同批第23行还涉及苏美尔城邦的工匠与项目专家分工。

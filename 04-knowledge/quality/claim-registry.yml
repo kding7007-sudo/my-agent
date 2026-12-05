@@ -1,5 +1,5 @@
 # 断言表（claim-registry）
-# total: 19
+# total: 34
 - claim_id: claim-2026-001
   claim_type: factual
   statement_zh: 奥杜韦样品是现存最早可辨识的工具
@@ -265,4 +265,214 @@
   supported_by: [ev-2026-019]
   status: source_backed
   confidence: medium
+  consensus: tentative
+- claim_id: claim-2026-020
+  claim_type: interpretive
+  statement_zh: 该书作者以生存需求推动工具制造，以及史前工具制造与后来设计活动具有相似的目的性为理由，将史前工具制造纳入设计史。
+  statement_en: The author includes prehistoric toolmaking in the history of design because survival needs drove toolmaking and because prehistoric toolmaking and later design activities shared a similar purposefulness.
+  subject_ku: null
+  claim_scope: interpretive_claim
+  source:
+    doc_id: design-history-prehistory
+    source_span: 简介 · 第7–12行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-021
+  claim_type: contested
+  statement_zh: 原书列奥贝德人为早期陶轮可能的使用者，并将中国与欧洲东南部列为陶轮的可能起源地。
+  statement_en: The chapter identifies the Ubaid people as possible early users of the potter’s wheel and lists China and southeastern Europe as possible places of origin.
+  subject_ku: null
+  claim_scope: contested_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第15–20行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-022
+  claim_type: interpretive
+  statement_zh: 原书将苏美尔城邦中制作日用物的工匠与负责灌溉、建筑及城市规划的技术专家区分为不同角色。
+  statement_en: The chapter distinguishes artisans making everyday objects in Sumerian city-states from specialists designing irrigation, buildings, and urban plans.
+  subject_ku: 04-knowledge/units/civilizations/sumerian-civilization.md
+  claim_scope: interpretive_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第21–24行
+  supports: []
+  supported_by: [ev-2026-020]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-023
+  claim_type: contested
+  statement_zh: 原书列举了乌鲁克斜缘碗用于公共食物配给或神庙奉献的两种假说，其用途仍未确定。
+  statement_en: 'The chapter reports two hypotheses for the use of Uruk beveled-rim bowls: public food distribution and temple offerings. Their purpose remains uncertain.'
+  subject_ku: 04-knowledge/units/terms/uruk-beveled-rim-bowls.md
+  claim_scope: contested_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第25–28行
+  supports: []
+  supported_by: [ev-2026-021]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-024
+  claim_type: factual
+  statement_zh: 原书记载，苏美尔圆柱印章滚压于瓶盖或房门上的图案可标明财产归属。
+  statement_en: The chapter describes impressions made by Sumerian cylinder seals on jar lids or doors as marks of property ownership.
+  subject_ku: 04-knowledge/units/civilizations/sumerian-civilization.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第35–42行
+  supports: []
+  supported_by: [ev-2026-022]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-025
+  claim_type: historiographic
+  statement_zh: 原书作者提出吕底亚钱币的外形承继自苏美尔印章。
+  statement_en: The author proposes that Lydian coins inherited their shape from Sumerian seals.
+  subject_ku: null
+  claim_scope: historiographic_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第43–46行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-026
+  claim_type: interpretive
+  statement_zh: 原书将协调船体建造、部件生产和最终装配视为腓尼基大型造船设计的一项挑战。
+  statement_en: The author identifies coordination of hull construction, component production, and final assembly as a design challenge in large-scale Phoenician shipbuilding.
+  subject_ku: 04-knowledge/units/cultures/phoenician-culture.md
+  claim_scope: interpretive_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第57–66行
+  supports: []
+  supported_by: [ev-2026-023]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-027
+  claim_type: factual
+  statement_zh: 原书记载，受委托制作的《死亡之书》个人抄本由抄写员记录文本、画师绘制插图。
+  statement_en: The chapter describes scribes recording the text and artists painting illustrations for privately commissioned copies of the Book of the Dead.
+  subject_ku: null
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第77–82行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-028
+  claim_type: interpretive
+  statement_zh: 原书作者将图坦卡蒙王座的王室图像、动物形装饰和王号铭文解读为王室身份及来世观的表达。
+  statement_en: The author interprets the royal imagery, animal ornament, and royal titulary on Tutankhamun’s throne as expressions of royal identity and beliefs about the afterlife.
+  subject_ku: 04-knowledge/units/works/tutankhamun-throne.md
+  claim_scope: interpretive_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第87–92行
+  supports: []
+  supported_by: [ev-2026-024]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-029
+  claim_type: factual
+  statement_zh: 原书以克里特岛卡马瑞斯陶器为例，描述其丰富用色和大胆的抽象装饰。
+  statement_en: The chapter describes the rich colors and bold abstract decoration of Kamares ware from Crete.
+  subject_ku: 04-knowledge/units/terms/kamares-ware.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第101–108行
+  supports: []
+  supported_by: [ev-2026-025]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-030
+  claim_type: contested
+  statement_zh: 原书并列印度河印章可能用于宗教护身或辨识商品的两种解释，其功能仍未确定。
+  statement_en: The chapter reports religious protection and identification of goods as possible uses of Indus seals, whose function remains uncertain.
+  subject_ku: 04-knowledge/units/civilizations/indus-valley-civilization.md
+  claim_scope: contested_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第117–120行
+  supports: []
+  supported_by: [ev-2026-026]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-031
+  claim_type: contested
+  statement_zh: 原书列举半坡陶符可能是早期文字、群体或工匠标记，或纯装饰，并指出早期文字说受到质疑。
+  statement_en: The chapter lists early writing, group or maker marks, and decoration as possible interpretations of Banpo pottery marks, and notes objections to the early-writing interpretation.
+  subject_ku: null
+  claim_scope: contested_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第125–132行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-032
+  claim_type: interpretive
+  statement_zh: 原书以《考工记》说明工种专业化与生产统一调度并存，并以战车生产为跨工种协作的例子。
+  statement_en: The author uses the Kaogongji to illustrate specialized trades alongside coordinated production, citing chariot manufacture as an example of collaboration across trades.
+  subject_ku: null
+  claim_scope: interpretive_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第151–156行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-033
+  claim_type: contested
+  statement_zh: 原书并列撒哈拉以南非洲冶铁独立发展与从外部传入两说，并区分尼日尔器物与炉址的断代。
+  statement_en: The chapter presents independent development and introduction from outside as competing explanations for ironworking in sub-Saharan Africa, distinguishing the dates assigned to artifacts and furnaces in Niger.
+  subject_ku: null
+  claim_scope: contested_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第171–176行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-034
+  claim_type: interpretive
+  statement_zh: 原书用进口铜锡、外来器型和当地装饰的结合描述斯堪的纳维亚青铜时代的工艺。
+  statement_en: The chapter portrays Scandinavian Bronze Age craftsmanship as combining imported copper and tin, external object forms, and local ornament.
+  subject_ku: null
+  claim_scope: interpretive_claim
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第177–180行
+  supports: []
+  supported_by: []
+  status: needs_evidence
+  confidence: low
   consensus: tentative

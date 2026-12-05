@@ -10,12 +10,13 @@ sources:
       doc_id: design-history-early-civilizations
       source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 1
-evidence_status: unverified
+version: 2
+evidence_status: source_backed
+last_verified: 2026-12-05
 ---
 ## 描述
 
@@ -40,3 +41,13 @@ evidence_status: unverified
 ## 关系
 
 无。
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**:
+- **验证平台**: S2 设计史第2章（早期文明补审包）
+- **匹配质量**: strong
+- **验证日期**: 2026-12-05
+- **证据范围**: contested_claim
+- **说明**: 原书第117行并列宗教护身与辨识商品两种解释，并明确印章用途未知。

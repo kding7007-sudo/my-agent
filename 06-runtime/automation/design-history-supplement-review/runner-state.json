@@ -1,0 +1,69 @@
+{
+  "batch_id": "design-history-ch2-s3",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T03:50:11+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-020"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-021"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-022"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-023"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-024"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-025"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-026"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T03:50:11+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-2026-020",
+    "ev-2026-021",
+    "ev-2026-022",
+    "ev-2026-023",
+    "ev-2026-024",
+    "ev-2026-025",
+    "ev-2026-026"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:a024c7ce6fafba4278edadda201429ce276dce3868f9e69514d67504634ea7fe"
+}

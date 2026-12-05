@@ -21,3 +21,10 @@
 | 2026-12-04T15:23:05+00:00 | ev-2026-016 | 04-knowledge/units/terms/rock-art.md | historiographic_claim |  | applied | agent-batch2-pilot | 06-runtime/automation/design-history-supplement-review/evidence.jsonl |
 | 2026-12-04T15:53:43+00:00 | ev-2026-018 | 04-knowledge/units/cultures/phoenician-culture.md | basic_fact |  | applied | agent-relation-unlock | 06-runtime/automation/relation-unlock-host-ku/evidence.jsonl |
 | 2026-12-04T15:53:43+00:00 | ev-2026-019 | 04-knowledge/units/polities/shang-dynasty.md | basic_fact |  | applied | agent-relation-unlock | 06-runtime/automation/relation-unlock-host-ku/evidence.jsonl |
+| 2026-12-05T03:50:11+00:00 | ev-2026-020 | 04-knowledge/units/civilizations/sumerian-civilization.md | interpretive_claim |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
+| 2026-12-05T03:50:11+00:00 | ev-2026-021 | 04-knowledge/units/terms/uruk-beveled-rim-bowls.md | contested_claim |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
+| 2026-12-05T03:50:11+00:00 | ev-2026-022 | 04-knowledge/units/civilizations/sumerian-civilization.md | basic_fact |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
+| 2026-12-05T03:50:11+00:00 | ev-2026-023 | 04-knowledge/units/cultures/phoenician-culture.md | interpretive_claim |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
+| 2026-12-05T03:50:11+00:00 | ev-2026-024 | 04-knowledge/units/works/tutankhamun-throne.md | interpretive_claim |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
+| 2026-12-05T03:50:11+00:00 | ev-2026-025 | 04-knowledge/units/terms/kamares-ware.md | basic_fact |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
+| 2026-12-05T03:50:11+00:00 | ev-2026-026 | 04-knowledge/units/civilizations/indus-valley-civilization.md | contested_claim |  | applied | agent | 06-runtime/automation/design-history-supplement-review/evidence-ch2-s3.jsonl |
