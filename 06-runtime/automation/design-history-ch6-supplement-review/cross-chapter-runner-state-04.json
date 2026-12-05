@@ -1,0 +1,57 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T10:49:04+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-al-jazari-book-of-knowledge"
+    },
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-terracotta-army"
+    },
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-leonardo-da-vinci"
+    },
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-nicolas-jenson"
+    },
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-terracotta-army-site"
+    },
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T10:49:04+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-al-jazari-book-of-knowledge",
+    "ev-design-history-terracotta-army",
+    "ev-design-history-leonardo-da-vinci",
+    "ev-design-history-nicolas-jenson",
+    "ev-design-history-terracotta-army-site"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:9ba177a62381e95b0bfefb38b979d722d04bcdda635ec1727b6a8c414ce10b5a"
+}

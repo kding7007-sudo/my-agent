@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 38
+total: 42
 index:
 - slug: persons/bi-sheng
   type: persons
@@ -43,12 +43,24 @@ index:
   title: 托姆森（Jurgensen Thomsen）
   name_original: Christian Jürgensen Thomsen
   language_original: da
+- slug: persons/leonardo-da-vinci
+  type: persons
+  name_en: '"Leonardo da Vinci"'
+  title: '"列奥纳多·达·芬奇（Leonardo da Vinci）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/louis-leakey
   type: persons
   name_en: Louis Leakey
   title: 路易斯·利基（Louis Leakey）
   name_original: Louis Seymour Bazett Leakey
   language_original: en
+- slug: persons/nicolas-jenson
+  type: persons
+  name_en: '"Nicolas Jenson"'
+  title: '"尼古拉斯·简森（Nicolas Jenson）"'
+  name_original: ''
+  language_original: ''
 - slug: families/banu-musa
   type: families
   name_en: '"Banū Mūsā"'
@@ -133,6 +145,12 @@ index:
   title: 走出非洲理论（Out of Africa）
   name_original: Out of Africa
   language_original: en
+- slug: publications/al-jazari-book-of-knowledge
+  type: publications
+  name_en: '"The Book of Knowledge of Ingenious Mechanical Devices"'
+  title: '"《精巧机械装置的知识之书》（The Book of Knowledge of Ingenious Mechanical Devices）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/nuremberg-chronicle
   type: publications
   name_en: '"Nuremberg Chronicle (1493 Latin edition)"'
@@ -155,6 +173,12 @@ index:
   type: works
   name_en: '"Hypnerotomachia Poliphili (1499 edition)"'
   title: '"《寻爱绮梦》1499 年印本（Hypnerotomachia Poliphili (1499 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/terracotta-army
+  type: works
+  name_en: '"Terracotta Army of the First Qin Emperor"'
+  title: '"秦始皇兵马俑（Terracotta Army of the First Qin Emperor）"'
   name_original: ''
   language_original: ''
 - slug: works/tutankhamun-throne
