@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T14:01:18",
+  "timestamp": "2026-12-05T14:02:31",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -451,8 +451,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 38,
-    "r1_provenance": 38,
+    "files": 39,
+    "r1_provenance": 39,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
