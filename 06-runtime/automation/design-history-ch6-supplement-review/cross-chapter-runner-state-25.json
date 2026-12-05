@@ -1,0 +1,93 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T13:16:01+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-giorgio-vasari"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-disegno"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-francis-i-of-france"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-gerrit-jensen"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ludovico-sforza"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-suleiman-i"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-sah-kulu"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-kara-memi"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-saz-decoration"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-vargueno"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-venetian-arsenal"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T13:16:01+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-giorgio-vasari",
+    "ev-design-history-disegno",
+    "ev-design-history-francis-i-of-france",
+    "ev-design-history-gerrit-jensen",
+    "ev-design-history-ludovico-sforza",
+    "ev-design-history-suleiman-i",
+    "ev-design-history-sah-kulu",
+    "ev-design-history-kara-memi",
+    "ev-design-history-saz-decoration",
+    "ev-design-history-vargueno",
+    "ev-design-history-venetian-arsenal"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:8f9c1cca60cdedbda898f4bb7db7fe20d67ca24338b3382cac9c4cfdbe794670"
+}

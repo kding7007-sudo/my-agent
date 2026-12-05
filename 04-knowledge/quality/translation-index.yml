@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 151
+total: 162
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -109,6 +109,12 @@ index:
   title: '"弗朗切斯科·格里福（Francesco Griffo）"'
   name_original: ''
   language_original: ''
+- slug: persons/francis-i-of-france
+  type: persons
+  name_en: '"Francis I of France"'
+  title: '"弗朗索瓦一世（Francis I of France）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/galileo-galilei
   type: persons
   name_en: '"Galileo Galilei"'
@@ -119,6 +125,18 @@ index:
   type: persons
   name_en: '"Geoffroy Tory"'
   title: '"杰弗里·托里（Geoffroy Tory）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/gerrit-jensen
+  type: persons
+  name_en: '"Gerrit Jensen"'
+  title: '"赫里特·延森（Gerrit Jensen）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/giorgio-vasari
+  type: persons
+  name_en: '"Giorgio Vasari"'
+  title: '"乔尔乔·瓦萨里（Giorgio Vasari）"'
   name_original: ''
   language_original: ''
 - slug: persons/hans-holbein-younger
@@ -187,6 +205,12 @@ index:
   title: '"卡马勒丁·比赫扎德（Kamal al-Din Behzad）"'
   name_original: ''
   language_original: ''
+- slug: persons/kara-memi
+  type: persons
+  name_en: '"Kara Memi"'
+  title: '"卡拉·梅米（Kara Memi）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/leon-battista-alberti
   type: persons
   name_en: '"Leon Battista Alberti"'
@@ -209,6 +233,12 @@ index:
   type: persons
   name_en: '"Lucas Cranach the Elder"'
   title: '"老卢卡斯·克拉纳赫（Lucas Cranach the Elder）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/ludovico-sforza
+  type: persons
+  name_en: '"Ludovico Sforza"'
+  title: '"卢多维科·斯福尔扎（Ludovico Sforza）"'
   name_original: ''
   language_original: ''
 - slug: persons/mehmed-ii
@@ -235,10 +265,22 @@ index:
   title: '"罗吉尔·培根（Roger Bacon）"'
   name_original: ''
   language_original: ''
+- slug: persons/sah-kulu
+  type: persons
+  name_en: '"Shah Quli"'
+  title: '"沙阿·库鲁（Shah Quli）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/shen-kuo
   type: persons
   name_en: '"Shen Kuo"'
   title: '"沈括（Shen Kuo）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/suleiman-i
+  type: persons
+  name_en: '"Süleiman I"'
+  title: '"苏莱曼一世（Süleiman I）"'
   name_original: ''
   language_original: ''
 - slug: persons/villard-de-honnecourt
@@ -347,6 +389,12 @@ index:
   type: terms
   name_en: '"Ding ware"'
   title: '"定窑瓷器（Ding ware）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/disegno
+  type: terms
+  name_en: '"Disegno"'
+  title: '"迪塞尼奥（Disegno）"'
   name_original: ''
   language_original: ''
 - slug: terms/epigraphic-ware
@@ -469,6 +517,12 @@ index:
   title: '"罗马活字（Roman printing type）"'
   name_original: ''
   language_original: ''
+- slug: terms/saz-decoration
+  type: terms
+  name_en: '"Saz decoration"'
+  title: '"萨兹装饰（Saz decoration）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/scriptorium
   type: terms
   name_en: '"Scriptorium"'
@@ -509,6 +563,12 @@ index:
   type: terms
   name_en: Uruk beveled-rim bowls
   title: 乌鲁克斜缘碗（Uruk beveled-rim bowls）
+  name_original: ''
+  language_original: ''
+- slug: terms/vargueno
+  type: terms
+  name_en: '"Vargueño"'
+  title: '"瓦尔格尼奥立柜（Vargueño）"'
   name_original: ''
   language_original: ''
 - slug: notions/out-of-africa
@@ -725,6 +785,12 @@ index:
   type: institutions
   name_en: '"Müteferrika Press"'
   title: '"穆特菲卡印刷所（Müteferrika Press）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/venetian-arsenal
+  type: institutions
+  name_en: '"Venetian Arsenal"'
+  title: '"威尼斯军械厂（Venetian Arsenal）"'
   name_original: ''
   language_original: ''
 - slug: polities/chola-dynasty
