@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T13:10:05",
+  "timestamp": "2026-12-05T13:22:28",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -211,12 +211,12 @@
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 36,
-    "claims_with_source": 36,
-    "claims_with_source_span": 36,
+    "total_claims": 37,
+    "claims_with_source": 37,
+    "claims_with_source_span": 37,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 28,
-    "claims_with_statement_en": 36
+    "claims_with_supported_by": 29,
+    "claims_with_statement_en": 37
   },
   "relation_traceability": {
     "relation_index_exists": true,
@@ -451,8 +451,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 21,
-    "r1_provenance": 21,
+    "files": 24,
+    "r1_provenance": 24,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -525,19 +525,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 1088,
+      "total": 1086,
       "by_origin_type": {
-        "source": 1088
+        "source": 1086
       },
       "by_candidate_type": {
-        "claim": 62,
-        "evidence": 1,
+        "claim": 61,
         "unit": 1025
       },
       "by_state": {
         "approved": 7,
-        "needs_evidence": 53,
-        "ready_for_review": 1028
+        "needs_evidence": 52,
+        "ready_for_review": 1027
       }
     },
     "candidate_inventory": {
@@ -551,22 +550,22 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 8,
+        "applied": 9,
         "approved": 7,
-        "needs_evidence": 53,
-        "no_delta": 12,
-        "ready_for_review": 1028
+        "needs_evidence": 52,
+        "no_delta": 13,
+        "ready_for_review": 1027
       },
       "by_lifecycle_class": {
-        "active": 1088,
-        "terminal": 20
+        "active": 1086,
+        "terminal": 22
       }
     },
     "research_debt": {
       "single_source_units": 28,
       "tentative_units": 29,
       "low_confidence_units": 6,
-      "candidates_needing_evidence": 53,
+      "candidates_needing_evidence": 52,
       "units_missing_hierarchy_assignment": 29
     }
   },
