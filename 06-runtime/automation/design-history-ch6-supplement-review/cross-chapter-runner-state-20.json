@@ -1,0 +1,99 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T12:14:48+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-aldine-press"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-medici-oriental-press"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-gutenberg-bible"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-johannes-gutenberg"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-johann-fust"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-peter-schoeffer"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-christophe-plantin"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-plantin-polyglot-bible"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-cassone"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-cellini-salt-cellar"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-benvenuto-cellini"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-hall-of-mirrors-versailles"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T12:14:48+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-aldine-press",
+    "ev-design-history-medici-oriental-press",
+    "ev-design-history-gutenberg-bible",
+    "ev-design-history-johannes-gutenberg",
+    "ev-design-history-johann-fust",
+    "ev-design-history-peter-schoeffer",
+    "ev-design-history-christophe-plantin",
+    "ev-design-history-plantin-polyglot-bible",
+    "ev-design-history-cassone",
+    "ev-design-history-cellini-salt-cellar",
+    "ev-design-history-benvenuto-cellini",
+    "ev-design-history-hall-of-mirrors-versailles"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:55aee82853cb5ce576ffcb5c80b053dddbd3b15e79606880e2e47d4da33234c7"
+}

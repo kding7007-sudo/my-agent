@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:28:04",
+  "timestamp": "2026-12-05T20:15:03",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 106,
+    "total_units": 118,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -28,29 +28,29 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 106,
+    "total_units": 118,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 106,
+    "units_missing_any_assignment": 118,
     "field_coverage": {
-      "primary_domain": "0/106",
-      "primary_dimension": "0/106",
-      "primary_theme": "0/106",
-      "topic_memberships": "0/106"
+      "primary_domain": "0/118",
+      "primary_dimension": "0/118",
+      "primary_theme": "0/118",
+      "topic_memberships": "0/118"
     }
   },
   "counts_by_type": {
-    "persons": 25,
+    "persons": 30,
     "families": 1,
-    "institutions": 2,
+    "institutions": 4,
     "polities": 5,
     "civilizations": 3,
     "cultures": 12,
     "places": 2,
-    "buildings": 4,
-    "works": 7,
+    "buildings": 5,
+    "works": 10,
     "publications": 7,
     "archives": 3,
-    "terms": 29,
+    "terms": 30,
     "notions": 1,
     "events": 1,
     "procedures": 4
@@ -75,23 +75,30 @@
       "04-knowledge/units/persons/andre-charles-boulle.md",
       "04-knowledge/units/persons/andrea-del-verrocchio.md",
       "04-knowledge/units/persons/anton-koberger.md",
+      "04-knowledge/units/persons/benvenuto-cellini.md",
       "04-knowledge/units/persons/bi-sheng.md",
       "04-knowledge/units/persons/charles-le-brun.md",
+      "04-knowledge/units/persons/christophe-plantin.md",
       "04-knowledge/units/persons/erhard-ratdolt.md",
       "04-knowledge/units/persons/geoffroy-tory.md",
       "04-knowledge/units/persons/ibn-al-bawwab.md",
       "04-knowledge/units/persons/ibrahim-muteferrika.md",
       "04-knowledge/units/persons/jean-baptiste-colbert.md",
+      "04-knowledge/units/persons/johann-fust.md",
+      "04-knowledge/units/persons/johannes-gutenberg.md",
       "04-knowledge/units/persons/kamal-al-din-behzad.md",
       "04-knowledge/units/persons/leonardo-da-vinci.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
+      "04-knowledge/units/persons/peter-schoeffer.md",
       "04-knowledge/units/persons/shen-kuo.md",
       "04-knowledge/units/persons/villard-de-honnecourt.md",
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
       "04-knowledge/units/persons/william-caxton.md",
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/families/banu-musa.md",
+      "04-knowledge/units/institutions/aldine-press.md",
       "04-knowledge/units/institutions/gobelins-manufactory.md",
+      "04-knowledge/units/institutions/medici-oriental-press.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/ghana-empire.md",
@@ -107,10 +114,14 @@
       "04-knowledge/units/places/teotihuacan.md",
       "04-knowledge/units/buildings/chartres-cathedral.md",
       "04-knowledge/units/buildings/great-mosque-of-kairouan.md",
+      "04-knowledge/units/buildings/hall-of-mirrors-versailles.md",
       "04-knowledge/units/buildings/khajuraho-temples.md",
       "04-knowledge/units/buildings/notre-dame-de-paris.md",
+      "04-knowledge/units/works/cellini-salt-cellar.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
+      "04-knowledge/units/works/gutenberg-bible.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
+      "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/terracotta-army.md",
       "04-knowledge/units/works/throne-of-dagobert.md",
@@ -130,6 +141,7 @@
       "04-knowledge/units/terms/brahmi-script.md",
       "04-knowledge/units/terms/caravel.md",
       "04-knowledge/units/terms/carolingian-minuscule.md",
+      "04-knowledge/units/terms/cassone.md",
       "04-knowledge/units/terms/chinese-junk.md",
       "04-knowledge/units/terms/devanagari.md",
       "04-knowledge/units/terms/ding-ware.md",
@@ -154,8 +166,10 @@
       "04-knowledge/units/persons/andre-charles-boulle.md",
       "04-knowledge/units/persons/andrea-del-verrocchio.md",
       "04-knowledge/units/persons/anton-koberger.md",
+      "04-knowledge/units/persons/benvenuto-cellini.md",
       "04-knowledge/units/persons/bi-sheng.md",
       "04-knowledge/units/persons/charles-le-brun.md",
+      "04-knowledge/units/persons/christophe-plantin.md",
       "04-knowledge/units/persons/christopher-stringer.md",
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/erhard-ratdolt.md",
@@ -163,18 +177,23 @@
       "04-knowledge/units/persons/ibn-al-bawwab.md",
       "04-knowledge/units/persons/ibrahim-muteferrika.md",
       "04-knowledge/units/persons/jean-baptiste-colbert.md",
+      "04-knowledge/units/persons/johann-fust.md",
+      "04-knowledge/units/persons/johannes-gutenberg.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
       "04-knowledge/units/persons/kamal-al-din-behzad.md",
       "04-knowledge/units/persons/leonardo-da-vinci.md",
       "04-knowledge/units/persons/louis-leakey.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
+      "04-knowledge/units/persons/peter-schoeffer.md",
       "04-knowledge/units/persons/shen-kuo.md",
       "04-knowledge/units/persons/villard-de-honnecourt.md",
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
       "04-knowledge/units/persons/william-caxton.md",
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/families/banu-musa.md",
+      "04-knowledge/units/institutions/aldine-press.md",
       "04-knowledge/units/institutions/gobelins-manufactory.md",
+      "04-knowledge/units/institutions/medici-oriental-press.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/ghana-empire.md",
@@ -200,10 +219,14 @@
       "04-knowledge/units/places/teotihuacan.md",
       "04-knowledge/units/buildings/chartres-cathedral.md",
       "04-knowledge/units/buildings/great-mosque-of-kairouan.md",
+      "04-knowledge/units/buildings/hall-of-mirrors-versailles.md",
       "04-knowledge/units/buildings/khajuraho-temples.md",
       "04-knowledge/units/buildings/notre-dame-de-paris.md",
+      "04-knowledge/units/works/cellini-salt-cellar.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
+      "04-knowledge/units/works/gutenberg-bible.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
+      "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/terracotta-army.md",
       "04-knowledge/units/works/throne-of-dagobert.md",
@@ -225,6 +248,7 @@
       "04-knowledge/units/terms/brahmi-script.md",
       "04-knowledge/units/terms/caravel.md",
       "04-knowledge/units/terms/carolingian-minuscule.md",
+      "04-knowledge/units/terms/cassone.md",
       "04-knowledge/units/terms/chinese-junk.md",
       "04-knowledge/units/terms/cuneiform.md",
       "04-knowledge/units/terms/devanagari.md",
@@ -258,16 +282,16 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 21,
-      "tags": 25
+      "sub_type": 26,
+      "tags": 30
     },
     "families": {
       "sub_type": 1,
       "tags": 1
     },
     "institutions": {
-      "sub_type": 2,
-      "tags": 2
+      "sub_type": 4,
+      "tags": 4
     },
     "polities": {
       "sub_type": 4,
@@ -286,12 +310,12 @@
       "tags": 2
     },
     "buildings": {
-      "sub_type": 4,
-      "tags": 4
+      "sub_type": 5,
+      "tags": 5
     },
     "works": {
-      "sub_type": 6,
-      "tags": 7
+      "sub_type": 9,
+      "tags": 10
     },
     "publications": {
       "sub_type": 7,
@@ -302,8 +326,8 @@
       "tags": 3
     },
     "terms": {
-      "sub_type": 19,
-      "tags": 29
+      "sub_type": 20,
+      "tags": 30
     },
     "notions": {
       "sub_type": 0,
@@ -383,9 +407,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 106,
+    "sources_with_evidence_ref": 118,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 106,
+    "evidence_ref_resolvable": 118,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -497,12 +521,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 25,
+      "total": 30,
       "coverage": {
-        "name_original": "4/25",
-        "language_original": "4/25",
-        "name_zh": "4/25",
-        "translation_status": "0/25"
+        "name_original": "4/30",
+        "language_original": "4/30",
+        "name_zh": "4/30",
+        "translation_status": "0/30"
       }
     },
     "families": {
@@ -515,12 +539,12 @@
       }
     },
     "institutions": {
-      "total": 2,
+      "total": 4,
       "coverage": {
-        "name_original": "0/2",
-        "language_original": "0/2",
-        "name_zh": "0/2",
-        "translation_status": "0/2"
+        "name_original": "0/4",
+        "language_original": "0/4",
+        "name_zh": "0/4",
+        "translation_status": "0/4"
       }
     },
     "polities": {
@@ -551,20 +575,20 @@
       }
     },
     "buildings": {
-      "total": 4,
+      "total": 5,
       "coverage": {
-        "name_original": "0/4",
-        "language_original": "0/4",
-        "name_zh": "0/4",
-        "translation_status": "0/4"
+        "name_original": "0/5",
+        "language_original": "0/5",
+        "name_zh": "0/5",
+        "translation_status": "0/5"
       }
     },
     "works": {
-      "total": 7,
+      "total": 10,
       "coverage": {
-        "title_original": "0/7",
-        "title_original_language": "0/7",
-        "title_zh": "7/7"
+        "title_original": "0/10",
+        "title_original_language": "0/10",
+        "title_zh": "10/10"
       }
     },
     "publications": {
@@ -584,11 +608,11 @@
       }
     },
     "terms": {
-      "total": 29,
+      "total": 30,
       "coverage": {
-        "term_original": "10/29",
-        "term_zh": "10/29",
-        "academic_translation_status": "0/29"
+        "term_original": "10/30",
+        "term_zh": "10/30",
+        "academic_translation_status": "0/30"
       }
     },
     "notions": {
@@ -603,9 +627,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 101,
-    "indexed": 101,
-    "declared_total": 101,
+    "expected": 113,
+    "indexed": 113,
+    "declared_total": 113,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -630,8 +654,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 139,
-    "r1_provenance": 139,
+    "files": 141,
+    "r1_provenance": 141,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -655,12 +679,12 @@
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 46,
+    "total": 45,
     "disambiguation": 15,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
-    "recommended_fields": 1,
+    "recommended_fields": 0,
     "hierarchy_assignment": 0
   },
   "evidence_quality": {
@@ -674,31 +698,32 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 106,
+    "total_units": 118,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 105
+      "single_source": 117
     },
     "confidence_distribution": {
-      "low": 83,
+      "low": 95,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 106
+      "tentative": 118
     },
     "evidence_status_distribution": {
-      "partially_verified": 77,
+      "partially_verified": 89,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 85,
+      "count": 97,
       "sample": [
         "archives/book-of-kells.md",
         "archives/tres-riches-heures.md",
         "archives/villard-portfolio.md",
         "buildings/chartres-cathedral.md",
         "buildings/great-mosque-of-kairouan.md",
+        "buildings/hall-of-mirrors-versailles.md",
         "buildings/khajuraho-temples.md",
         "buildings/notre-dame-de-paris.md",
         "civilizations/indus-valley-civilization.md",
@@ -711,29 +736,28 @@
         "cultures/thule-culture.md",
         "cultures/zapotec-culture.md",
         "families/banu-musa.md",
+        "institutions/aldine-press.md",
         "institutions/gobelins-manufactory.md",
+        "institutions/medici-oriental-press.md",
         "institutions/muteferrika-press.md",
         "persons/al-jazari.md",
         "persons/albrecht-durer.md",
-        "persons/aldus-manutius.md",
-        "persons/andre-charles-boulle.md",
-        "persons/andrea-del-verrocchio.md",
-        "persons/anton-koberger.md"
+        "persons/aldus-manutius.md"
       ]
     },
     "candidate_debt": {
-      "total": 1009,
+      "total": 997,
       "by_origin_type": {
-        "source": 1009
+        "source": 997
       },
       "by_candidate_type": {
         "claim": 61,
-        "unit": 948
+        "unit": 936
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 954
+        "ready_for_review": 942
       }
     },
     "candidate_inventory": {
@@ -748,32 +772,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 87,
+        "applied": 99,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 954
+        "ready_for_review": 942
       },
       "by_lifecycle_class": {
-        "active": 1009,
-        "terminal": 100
+        "active": 997,
+        "terminal": 112
       }
     },
     "research_debt": {
-      "single_source_units": 105,
-      "tentative_units": 106,
-      "low_confidence_units": 83,
+      "single_source_units": 117,
+      "tentative_units": 118,
+      "low_confidence_units": 95,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 106
+      "units_missing_hierarchy_assignment": 118
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 183,
+    "empty_frontmatter_values": 207,
     "missing_sections": 0,
-    "bilingual_description_unverified": 96,
+    "bilingual_description_unverified": 108,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -785,7 +809,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 106,
-    "total_findings": 279
+    "total_files": 118,
+    "total_findings": 315
   }
 }
