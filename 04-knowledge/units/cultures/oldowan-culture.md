@@ -26,6 +26,11 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-02
+name_original: Oldowan
+language_original: en
+authority_sources:
+- https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools
+translation_note: 设计史第 1 章第 37–39 行使用 Oldowan，史密森学会亦将该词用于石器组合。 此处登记现代考古学分类名称，史前人群自称无可核记录。
 ---
 
 ## 描述

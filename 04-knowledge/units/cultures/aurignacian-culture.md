@@ -18,6 +18,11 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-04
+name_original: Aurignacien
+language_original: fr
+authority_sources:
+- https://musee-archeologienationale.fr/collection/periode/du-paleolithique-au-mesolithique
+translation_note: 法国国家考古博物馆采用 Aurignacien，设计史第 1 章第 49 行使用英文 Aurignacian。 此处登记现代考古学分类名称，史前人群自称无可核记录。
 ---
 
 ## 描述

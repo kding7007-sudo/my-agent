@@ -17,6 +17,11 @@ consensus: tentative
 source_count: 1
 version: 1
 evidence_status: unverified
+name_original: Acheuléen
+language_original: fr
+authority_sources:
+- https://www.mnhn.fr/fr/actualites/premieres-preuves-d-une-occupation-acheuleenne-il-y-a-700-000-ans-dans-le-centre-de-la
+translation_note: 法国国家自然历史博物馆采用 Acheuléen，设计史第 1 章第 39–43 行使用英文 Acheulean。 此处登记现代考古学分类名称，史前人群自称无可核记录。
 ---
 
 ## 描述

@@ -26,6 +26,11 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-02
+name_original: Out of Africa
+language_original: en
+authority_sources:
+- https://www.nhm.ac.uk/discover/news/2023/october/natural-history-museum-human-evolution-expert-awarded-huxley-medal.html
+translation_note: 设计史第 1 章第 29 行并列「走出非洲」与 Out of Africa，英国自然历史博物馆沿用该名称。此处仅核对名称，关于迁徙及祖源的具体表述需另行核验。
 ---
 
 ## 描述

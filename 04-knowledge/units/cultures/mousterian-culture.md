@@ -26,6 +26,11 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-03
+name_original: Moustérien
+language_original: fr
+authority_sources:
+- https://musee-archeologienationale.fr/collection/periode/du-paleolithique-au-mesolithique
+translation_note: 法国国家考古博物馆采用 Moustérien，设计史第 1 章第 47 行使用英文 Mousterian。 此处登记现代考古学分类名称，史前人群自称无可核记录。
 ---
 
 ## 描述

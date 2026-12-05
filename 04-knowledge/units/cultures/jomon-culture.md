@@ -23,6 +23,11 @@ source_count: 2
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-02
+name_original: 縄文文化
+language_original: ja
+authority_sources:
+- https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/94111201_01.pdf#page=43
+translation_note: 日本文化厅发布的研究讲演材料使用「縄文文化」。此处登记现代日文学术名称，所指文化的史前自称未载。
 ---
 
 ## 描述
