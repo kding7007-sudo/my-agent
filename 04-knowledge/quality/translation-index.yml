@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 26
+total: 29
 index:
 - slug: persons/christopher-stringer
   type: persons
@@ -91,6 +91,24 @@ index:
   title: 走出非洲理论（Out of Africa）
   name_original: Out of Africa
   language_original: en
+- slug: publications/nuremberg-chronicle
+  type: publications
+  name_en: '"Nuremberg Chronicle (1493 Latin edition)"'
+  title: '"《纽伦堡编年史》1493 年拉丁文版（Nuremberg Chronicle (1493 Latin edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: archives/book-of-kells
+  type: archives
+  name_en: '"Book of Kells"'
+  title: '"《凯尔经》（Book of Kells）"'
+  name_original: ''
+  language_original: ''
+- slug: works/diamond-sutra-868
+  type: works
+  name_en: '"Diamond Sutra (868 printed scroll)"'
+  title: '"868 年雕版印本《金刚经》（Diamond Sutra (868 printed scroll)）"'
+  name_original: ''
+  language_original: ''
 - slug: works/tutankhamun-throne
   type: works
   name_en: Throne of Tutankhamun
