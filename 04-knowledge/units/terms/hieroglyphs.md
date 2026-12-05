@@ -26,6 +26,10 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-02
+term_original: hieroglyphs
+authority_sources:
+- https://giza.fas.harvard.edu/lessons/ancient-egyptian-writing/
+translation_note: 来源为设计史第 2 章第 77 行。原书与哈佛大学 Digital Giza 均使用 hieroglyphs。中文展示名「象形文字」在本条限指古埃及文字。 本次核对限于术语名称。
 ---
 
 ## 描述

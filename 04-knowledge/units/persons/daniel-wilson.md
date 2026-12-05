@@ -18,6 +18,12 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-03
+name_original: Daniel Wilson
+language_original: en
+script_original: Latn
+authority_sources:
+- https://artmuseum.utoronto.ca/exhibition/sir-daniel-wilson/
+translation_note: 多伦多大学艺术博物馆展览页载姓名及生卒年，设计史第 1 章第 53 行并列中文译名和英文名。 本次核对仅覆盖姓名。
 ---
 
 ## 描述

@@ -18,6 +18,12 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-02
+name_original: Louis Seymour Bazett Leakey
+language_original: en
+script_original: Latn
+authority_sources:
+- https://leakeyfoundation.org/about-us/the-leakey-family/
+translation_note: 利基基金会载全名，设计史第 1 章第 37 行并列中文译名和简称 Louis Leakey。 本次核对仅覆盖姓名。
 ---
 
 ## 描述

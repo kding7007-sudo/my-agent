@@ -17,6 +17,12 @@ consensus: tentative
 source_count: 1
 version: 1
 evidence_status: unverified
+name_original: Christopher Brian Stringer
+language_original: en
+script_original: Latn
+authority_sources:
+- https://www.thegazette.co.uk/London/issue/63918#page=11
+translation_note: 《伦敦公报》载全名，设计史第 1 章第 29 行并列中文译名和简称 Christopher Stringer。 本次核对仅覆盖姓名。
 ---
 ## 描述
 

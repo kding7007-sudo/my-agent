@@ -18,6 +18,10 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-05
+term_original: Kamares Ware
+authority_sources:
+- https://www.metmuseum.org/art/collection/search/248529
+translation_note: 来源为设计史第 2 章第 105 行。原书使用 Kamares Ware，括注前译作「卡马瑞斯陶罐」。大都会艺术博物馆目录使用 Kamares ware 表示陶器类别，卡片沿用「卡马瑞斯陶器」。 本次核对限于术语名称。
 ---
 
 ## 描述

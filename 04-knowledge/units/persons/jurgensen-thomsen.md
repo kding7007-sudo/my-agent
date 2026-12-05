@@ -17,6 +17,12 @@ consensus: tentative
 source_count: 1
 version: 1
 evidence_status: unverified
+name_original: Christian Jürgensen Thomsen
+language_original: da
+script_original: Latn
+authority_sources:
+- https://natmus.dk/historisk-viden/temaer/nationalmuseets-historie/c-j-thomsen/
+translation_note: 丹麦国家博物馆载完整丹麦文姓名。设计史第 1 章第 53 行的拉丁字母写法为 Jurgensen Thomsen，卡片沿用托姆森作为中文简称。 本次核对仅覆盖姓名。
 ---
 ## 描述
 

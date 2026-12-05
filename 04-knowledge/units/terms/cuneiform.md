@@ -26,6 +26,10 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-02
+term_original: cuneiform
+authority_sources:
+- https://smarthistory.org/writing-cuneiform/
+translation_note: 来源为设计史第 2 章第 29 行。原书明确并列「楔形文字」与 cuneiform，大英博物馆也使用这一英文术语。 本次核对限于术语名称。
 ---
 
 ## 描述
