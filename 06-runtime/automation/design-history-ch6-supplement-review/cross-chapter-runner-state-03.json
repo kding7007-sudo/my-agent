@@ -1,0 +1,51 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T10:45:44+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T10:45:44+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T10:45:44+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-banu-musa"
+    },
+    {
+      "at": "2026-12-05T10:45:44+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-bi-sheng"
+    },
+    {
+      "at": "2026-12-05T10:45:44+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-erhard-ratdolt"
+    },
+    {
+      "at": "2026-12-05T10:45:44+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-geoffroy-tory"
+    },
+    {
+      "at": "2026-12-05T10:45:44+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T10:45:44+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-banu-musa",
+    "ev-design-history-bi-sheng",
+    "ev-design-history-erhard-ratdolt",
+    "ev-design-history-geoffroy-tory"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:268c5ff4ccadac25d900788a95948d77f05bc253d5dada539633b1f4c569bfc8"
+}

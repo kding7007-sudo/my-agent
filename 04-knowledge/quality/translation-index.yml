@@ -1,6 +1,12 @@
 generated: '2026-12-05'
-total: 34
+total: 38
 index:
+- slug: persons/bi-sheng
+  type: persons
+  name_en: '"Bi Sheng"'
+  title: '"毕昇（Bi Sheng）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/christopher-stringer
   type: persons
   name_en: Christopher Stringer
@@ -13,6 +19,18 @@ index:
   title: 丹尼尔·威尔逊（Daniel Wilson）
   name_original: Daniel Wilson
   language_original: en
+- slug: persons/erhard-ratdolt
+  type: persons
+  name_en: '"Erhard Ratdolt"'
+  title: '"艾哈德·拉特多特（Erhard Ratdolt）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/geoffroy-tory
+  type: persons
+  name_en: '"Geoffroy Tory"'
+  title: '"杰弗里·托里（Geoffroy Tory）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/ibn-al-bawwab
   type: persons
   name_en: '"Ibn al-Bawwab"'
@@ -31,6 +49,12 @@ index:
   title: 路易斯·利基（Louis Leakey）
   name_original: Louis Seymour Bazett Leakey
   language_original: en
+- slug: families/banu-musa
+  type: families
+  name_en: '"Banū Mūsā"'
+  title: '"巴努·穆萨兄弟（Banū Mūsā）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/acheulean-handaxe
   type: terms
   name_en: Acheulean handaxe
