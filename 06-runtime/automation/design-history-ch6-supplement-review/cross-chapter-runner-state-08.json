@@ -1,0 +1,51 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:00:33+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:00:33+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:00:33+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-al-jazari"
+    },
+    {
+      "at": "2026-12-05T11:00:33+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-aldus-manutius"
+    },
+    {
+      "at": "2026-12-05T11:00:33+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ratdolt-euclid-1482"
+    },
+    {
+      "at": "2026-12-05T11:00:33+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-william-caxton"
+    },
+    {
+      "at": "2026-12-05T11:00:33+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:00:33+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-al-jazari",
+    "ev-design-history-aldus-manutius",
+    "ev-design-history-ratdolt-euclid-1482",
+    "ev-design-history-william-caxton"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:5d822e760a5c0b3a3d020833304ca4c76bb0452dc732783ddabb7a69a5ce0652"
+}

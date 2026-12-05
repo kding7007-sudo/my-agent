@@ -1,6 +1,18 @@
 generated: '2026-12-05'
-total: 51
+total: 55
 index:
+- slug: persons/al-jazari
+  type: persons
+  name_en: '"Al-Jazari"'
+  title: '"加扎利（Al-Jazari）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/aldus-manutius
+  type: persons
+  name_en: '"Aldus Manutius"'
+  title: '"阿尔都斯·马努蒂乌斯（Aldus Manutius）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/bi-sheng
   type: persons
   name_en: '"Bi Sheng"'
@@ -59,6 +71,12 @@ index:
   type: persons
   name_en: '"Nicolas Jenson"'
   title: '"尼古拉斯·简森（Nicolas Jenson）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/william-caxton
+  type: persons
+  name_en: '"William Caxton"'
+  title: '"威廉·卡克斯顿（William Caxton）"'
   name_original: ''
   language_original: ''
 - slug: families/banu-musa
@@ -185,6 +203,12 @@ index:
   type: works
   name_en: '"Hypnerotomachia Poliphili (1499 edition)"'
   title: '"《寻爱绮梦》1499 年印本（Hypnerotomachia Poliphili (1499 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/ratdolt-euclid-1482
+  type: works
+  name_en: '"Ratdolt’s Edition of Euclid’s Elements (1482)"'
+  title: '"拉特多特《几何原本》1482 年版（Ratdolt’s Edition of Euclid’s Elements (1482)）"'
   name_original: ''
   language_original: ''
 - slug: works/terracotta-army

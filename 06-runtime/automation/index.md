@@ -6,8 +6,8 @@
 ## Snapshot
 
 - Batch directories: `11`
-- Files: `115`
-- Size: `236081` bytes
+- Files: `117`
+- Size: `241963` bytes
 
 ## Retention Signals
 
@@ -16,7 +16,7 @@
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
 - Ephemeral residue: `0`
-- R1 provenance: `115` files
+- R1 provenance: `117` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
 - R3 ephemeral residue: `0` files
