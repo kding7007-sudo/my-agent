@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T20:24:49",
+  "timestamp": "2026-12-05T20:28:17",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 129,
+    "total_units": 139,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,29 +29,29 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 129,
+    "total_units": 139,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 129,
+    "units_missing_any_assignment": 139,
     "field_coverage": {
-      "primary_domain": "0/129",
-      "primary_dimension": "0/129",
-      "primary_theme": "0/129",
-      "topic_memberships": "0/129"
+      "primary_domain": "0/139",
+      "primary_dimension": "0/139",
+      "primary_theme": "0/139",
+      "topic_memberships": "0/139"
     }
   },
   "counts_by_type": {
-    "persons": 34,
+    "persons": 38,
     "families": 1,
-    "institutions": 6,
+    "institutions": 8,
     "polities": 6,
     "civilizations": 3,
     "cultures": 12,
     "places": 2,
     "buildings": 7,
     "works": 10,
-    "publications": 7,
+    "publications": 9,
     "archives": 3,
-    "terms": 32,
+    "terms": 34,
     "notions": 1,
     "events": 1,
     "procedures": 4
@@ -70,6 +70,7 @@
   },
   "recommended_field_missing": {
     "sub_type": [
+      "04-knowledge/units/persons/adam-robert-lucas.md",
       "04-knowledge/units/persons/al-jazari.md",
       "04-knowledge/units/persons/albrecht-durer.md",
       "04-knowledge/units/persons/aldus-manutius.md",
@@ -84,9 +85,11 @@
       "04-knowledge/units/persons/daniel-bomberg.md",
       "04-knowledge/units/persons/erhard-ratdolt.md",
       "04-knowledge/units/persons/geoffroy-tory.md",
+      "04-knowledge/units/persons/henri-pirenne.md",
       "04-knowledge/units/persons/ibn-al-bawwab.md",
       "04-knowledge/units/persons/ibrahim-muteferrika.md",
       "04-knowledge/units/persons/jean-baptiste-colbert.md",
+      "04-knowledge/units/persons/jean-gimpel.md",
       "04-knowledge/units/persons/johann-froben.md",
       "04-knowledge/units/persons/johann-fust.md",
       "04-knowledge/units/persons/johannes-gutenberg.md",
@@ -95,6 +98,7 @@
       "04-knowledge/units/persons/mehmed-ii.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
       "04-knowledge/units/persons/peter-schoeffer.md",
+      "04-knowledge/units/persons/roger-bacon.md",
       "04-knowledge/units/persons/shen-kuo.md",
       "04-knowledge/units/persons/villard-de-honnecourt.md",
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
@@ -102,6 +106,8 @@
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/families/banu-musa.md",
       "04-knowledge/units/institutions/aldine-press.md",
+      "04-knowledge/units/institutions/benedictine-order.md",
+      "04-knowledge/units/institutions/cistercian-order.md",
       "04-knowledge/units/institutions/dutch-east-india-company.md",
       "04-knowledge/units/institutions/english-east-india-company.md",
       "04-knowledge/units/institutions/gobelins-manufactory.md",
@@ -139,7 +145,9 @@
       "04-knowledge/units/publications/al-jazari-book-of-knowledge.md",
       "04-knowledge/units/publications/alphabetum-arabicum.md",
       "04-knowledge/units/publications/book-of-ingenious-devices.md",
+      "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
+      "04-knowledge/units/publications/lucas-industrial-milling.md",
       "04-knowledge/units/publications/nuremberg-chronicle.md",
       "04-knowledge/units/publications/pillow-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
@@ -162,16 +170,19 @@
       "04-knowledge/units/terms/iznik-ceramics.md",
       "04-knowledge/units/terms/katakana.md",
       "04-knowledge/units/terms/kharosthi-script.md",
+      "04-knowledge/units/terms/kufic.md",
       "04-knowledge/units/terms/longquan-celadon.md",
       "04-knowledge/units/terms/lustreware.md",
       "04-knowledge/units/terms/murano-glass.md",
       "04-knowledge/units/terms/qulliq.md",
+      "04-knowledge/units/terms/scriptorium.md",
       "04-knowledge/units/terms/tifinagh.md",
       "04-knowledge/units/terms/tughra.md",
       "04-knowledge/units/procedures/movable-type-printing.md",
       "04-knowledge/units/procedures/woodblock-printing.md"
     ],
     "tags": [
+      "04-knowledge/units/persons/adam-robert-lucas.md",
       "04-knowledge/units/persons/al-jazari.md",
       "04-knowledge/units/persons/albrecht-durer.md",
       "04-knowledge/units/persons/aldus-manutius.md",
@@ -188,9 +199,11 @@
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/erhard-ratdolt.md",
       "04-knowledge/units/persons/geoffroy-tory.md",
+      "04-knowledge/units/persons/henri-pirenne.md",
       "04-knowledge/units/persons/ibn-al-bawwab.md",
       "04-knowledge/units/persons/ibrahim-muteferrika.md",
       "04-knowledge/units/persons/jean-baptiste-colbert.md",
+      "04-knowledge/units/persons/jean-gimpel.md",
       "04-knowledge/units/persons/johann-froben.md",
       "04-knowledge/units/persons/johann-fust.md",
       "04-knowledge/units/persons/johannes-gutenberg.md",
@@ -201,6 +214,7 @@
       "04-knowledge/units/persons/mehmed-ii.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
       "04-knowledge/units/persons/peter-schoeffer.md",
+      "04-knowledge/units/persons/roger-bacon.md",
       "04-knowledge/units/persons/shen-kuo.md",
       "04-knowledge/units/persons/villard-de-honnecourt.md",
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
@@ -208,6 +222,8 @@
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/families/banu-musa.md",
       "04-knowledge/units/institutions/aldine-press.md",
+      "04-knowledge/units/institutions/benedictine-order.md",
+      "04-knowledge/units/institutions/cistercian-order.md",
       "04-knowledge/units/institutions/dutch-east-india-company.md",
       "04-knowledge/units/institutions/english-east-india-company.md",
       "04-knowledge/units/institutions/gobelins-manufactory.md",
@@ -256,7 +272,9 @@
       "04-knowledge/units/publications/al-jazari-book-of-knowledge.md",
       "04-knowledge/units/publications/alphabetum-arabicum.md",
       "04-knowledge/units/publications/book-of-ingenious-devices.md",
+      "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
+      "04-knowledge/units/publications/lucas-industrial-milling.md",
       "04-knowledge/units/publications/nuremberg-chronicle.md",
       "04-knowledge/units/publications/pillow-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
@@ -283,6 +301,7 @@
       "04-knowledge/units/terms/kamares-ware.md",
       "04-knowledge/units/terms/katakana.md",
       "04-knowledge/units/terms/kharosthi-script.md",
+      "04-knowledge/units/terms/kufic.md",
       "04-knowledge/units/terms/longquan-celadon.md",
       "04-knowledge/units/terms/lustreware.md",
       "04-knowledge/units/terms/murano-glass.md",
@@ -290,6 +309,7 @@
       "04-knowledge/units/terms/prehistoric.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/rock-art.md",
+      "04-knowledge/units/terms/scriptorium.md",
       "04-knowledge/units/terms/sickle.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/terms/tifinagh.md",
@@ -305,16 +325,16 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 30,
-      "tags": 34
+      "sub_type": 34,
+      "tags": 38
     },
     "families": {
       "sub_type": 1,
       "tags": 1
     },
     "institutions": {
-      "sub_type": 6,
-      "tags": 6
+      "sub_type": 8,
+      "tags": 8
     },
     "polities": {
       "sub_type": 5,
@@ -341,16 +361,16 @@
       "tags": 10
     },
     "publications": {
-      "sub_type": 7,
-      "tags": 7
+      "sub_type": 9,
+      "tags": 9
     },
     "archives": {
       "sub_type": 3,
       "tags": 3
     },
     "terms": {
-      "sub_type": 22,
-      "tags": 32
+      "sub_type": 24,
+      "tags": 34
     },
     "notions": {
       "sub_type": 0,
@@ -430,9 +450,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 129,
+    "sources_with_evidence_ref": 139,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 129,
+    "evidence_ref_resolvable": 139,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -544,12 +564,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 34,
+      "total": 38,
       "coverage": {
-        "name_original": "4/34",
-        "language_original": "4/34",
-        "name_zh": "4/34",
-        "translation_status": "0/34"
+        "name_original": "4/38",
+        "language_original": "4/38",
+        "name_zh": "4/38",
+        "translation_status": "0/38"
       }
     },
     "families": {
@@ -562,12 +582,12 @@
       }
     },
     "institutions": {
-      "total": 6,
+      "total": 8,
       "coverage": {
-        "name_original": "0/6",
-        "language_original": "0/6",
-        "name_zh": "0/6",
-        "translation_status": "0/6"
+        "name_original": "0/8",
+        "language_original": "0/8",
+        "name_zh": "0/8",
+        "translation_status": "0/8"
       }
     },
     "polities": {
@@ -615,11 +635,11 @@
       }
     },
     "publications": {
-      "total": 7,
+      "total": 9,
       "coverage": {
-        "title_original": "0/7",
-        "title_original_language": "0/7",
-        "title_zh": "7/7"
+        "title_original": "0/9",
+        "title_original_language": "0/9",
+        "title_zh": "9/9"
       }
     },
     "archives": {
@@ -631,11 +651,11 @@
       }
     },
     "terms": {
-      "total": 32,
+      "total": 34,
       "coverage": {
-        "term_original": "10/32",
-        "term_zh": "10/32",
-        "academic_translation_status": "0/32"
+        "term_original": "10/34",
+        "term_zh": "10/34",
+        "academic_translation_status": "0/34"
       }
     },
     "notions": {
@@ -650,9 +670,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 124,
-    "indexed": 124,
-    "declared_total": 124,
+    "expected": 134,
+    "indexed": 134,
+    "declared_total": 134,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -677,8 +697,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 143,
-    "r1_provenance": 143,
+    "files": 145,
+    "r1_provenance": 145,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -721,25 +741,25 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 129,
+    "total_units": 139,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 128
+      "single_source": 138
     },
     "confidence_distribution": {
-      "low": 106,
+      "low": 116,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 129
+      "tentative": 139
     },
     "evidence_status_distribution": {
-      "partially_verified": 100,
+      "partially_verified": 110,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 108,
+      "count": 118,
       "sample": [
         "archives/book-of-kells.md",
         "archives/tres-riches-heures.md",
@@ -762,25 +782,25 @@
         "cultures/zapotec-culture.md",
         "families/banu-musa.md",
         "institutions/aldine-press.md",
+        "institutions/benedictine-order.md",
+        "institutions/cistercian-order.md",
         "institutions/dutch-east-india-company.md",
-        "institutions/english-east-india-company.md",
-        "institutions/gobelins-manufactory.md",
-        "institutions/medici-oriental-press.md"
+        "institutions/english-east-india-company.md"
       ]
     },
     "candidate_debt": {
-      "total": 986,
+      "total": 976,
       "by_origin_type": {
-        "source": 986
+        "source": 976
       },
       "by_candidate_type": {
         "claim": 61,
-        "unit": 925
+        "unit": 915
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 931
+        "ready_for_review": 921
       }
     },
     "candidate_inventory": {
@@ -795,32 +815,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 110,
+        "applied": 120,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 931
+        "ready_for_review": 921
       },
       "by_lifecycle_class": {
-        "active": 986,
-        "terminal": 123
+        "active": 976,
+        "terminal": 133
       }
     },
     "research_debt": {
-      "single_source_units": 128,
-      "tentative_units": 129,
-      "low_confidence_units": 106,
+      "single_source_units": 138,
+      "tentative_units": 139,
+      "low_confidence_units": 116,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 129
+      "units_missing_hierarchy_assignment": 139
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 229,
+    "empty_frontmatter_values": 249,
     "missing_sections": 0,
-    "bilingual_description_unverified": 119,
+    "bilingual_description_unverified": 129,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -832,7 +852,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 129,
-    "total_findings": 348
+    "total_files": 139,
+    "total_findings": 378
   }
 }

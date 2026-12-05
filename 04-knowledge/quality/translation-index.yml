@@ -1,6 +1,12 @@
 generated: '2026-12-05'
-total: 124
+total: 134
 index:
+- slug: persons/adam-robert-lucas
+  type: persons
+  name_en: '"Adam Robert Lucas"'
+  title: '"亚当·罗伯特·卢卡斯（Adam Robert Lucas）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/al-jazari
   type: persons
   name_en: '"Al-Jazari"'
@@ -97,6 +103,12 @@ index:
   title: '"杰弗里·托里（Geoffroy Tory）"'
   name_original: ''
   language_original: ''
+- slug: persons/henri-pirenne
+  type: persons
+  name_en: '"Henri Pirenne"'
+  title: '"亨利·皮雷纳（Henri Pirenne）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/ibn-al-bawwab
   type: persons
   name_en: '"Ibn al-Bawwab"'
@@ -113,6 +125,12 @@ index:
   type: persons
   name_en: '"Jean-Baptiste Colbert"'
   title: '"让-巴蒂斯特·科尔贝尔（Jean-Baptiste Colbert）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/jean-gimpel
+  type: persons
+  name_en: '"Jean Gimpel"'
+  title: '"让·吉姆佩尔（Jean Gimpel）"'
   name_original: ''
   language_original: ''
 - slug: persons/johann-froben
@@ -173,6 +191,12 @@ index:
   type: persons
   name_en: '"Peter Schoeffer"'
   title: '"彼得·舍弗（Peter Schoeffer）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/roger-bacon
+  type: persons
+  name_en: '"Roger Bacon"'
+  title: '"罗吉尔·培根（Roger Bacon）"'
   name_original: ''
   language_original: ''
 - slug: persons/shen-kuo
@@ -331,6 +355,12 @@ index:
   title: '"佉卢文（Kharoshthi script）"'
   name_original: ''
   language_original: ''
+- slug: terms/kufic
+  type: terms
+  name_en: '"Kufic script"'
+  title: '"库法体（Kufic script）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/longquan-celadon
   type: terms
   name_en: '"Longquan celadon"'
@@ -371,6 +401,12 @@ index:
   type: terms
   name_en: rock art
   title: 岩画（rock art）
+  name_original: ''
+  language_original: ''
+- slug: terms/scriptorium
+  type: terms
+  name_en: '"Scriptorium"'
+  title: '"书写室（Scriptorium）"'
   name_original: ''
   language_original: ''
 - slug: terms/sickle
@@ -427,10 +463,22 @@ index:
   title: '"《精巧装置之书》（Book of Ingenious Devices）"'
   name_original: ''
   language_original: ''
+- slug: publications/cathedral-builders
+  type: publications
+  name_en: '"The Cathedral Builders"'
+  title: '"《大教堂建造者》（The Cathedral Builders）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/champ-fleury
   type: publications
   name_en: '"Champ fleury (1529 edition)"'
   title: '"《Champ fleury》1529 年版（Champ fleury (1529 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/lucas-industrial-milling
+  type: publications
+  name_en: '"Industrial Milling in the Ancient and Medieval Worlds"'
+  title: '"《古代和中世纪世界的工业磨坊》（Industrial Milling in the Ancient and Medieval Worlds）"'
   name_original: ''
   language_original: ''
 - slug: publications/nuremberg-chronicle
@@ -533,6 +581,18 @@ index:
   type: institutions
   name_en: '"Aldine Press"'
   title: '"阿尔丁印刷所（Aldine Press）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/benedictine-order
+  type: institutions
+  name_en: '"Benedictine Order"'
+  title: '"本笃会（Benedictine Order）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/cistercian-order
+  type: institutions
+  name_en: '"Cistercian Order"'
+  title: '"西多会（Cistercian Order）"'
   name_original: ''
   language_original: ''
 - slug: institutions/dutch-east-india-company
