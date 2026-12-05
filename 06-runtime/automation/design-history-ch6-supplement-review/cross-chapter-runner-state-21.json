@@ -1,0 +1,93 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T12:24:38+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-dutch-east-india-company"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-english-east-india-company"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-topkapi-palace"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-mehmed-ii"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-sultan-ahmed-mosque"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-daniel-bomberg"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-johann-froben"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-claude-garamond"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-fluyt"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-murano-glass"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ottoman-empire"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T12:24:38+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-dutch-east-india-company",
+    "ev-design-history-english-east-india-company",
+    "ev-design-history-topkapi-palace",
+    "ev-design-history-mehmed-ii",
+    "ev-design-history-sultan-ahmed-mosque",
+    "ev-design-history-daniel-bomberg",
+    "ev-design-history-johann-froben",
+    "ev-design-history-claude-garamond",
+    "ev-design-history-fluyt",
+    "ev-design-history-murano-glass",
+    "ev-design-history-ottoman-empire"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:c0f6d4a18689ecf810d2cf8e6c2e6981cdbfdbc3c66e743826b638ed0937036a"
+}

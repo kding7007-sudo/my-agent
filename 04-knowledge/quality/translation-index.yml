@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 113
+total: 124
 index:
 - slug: persons/al-jazari
   type: persons
@@ -67,6 +67,18 @@ index:
   title: 克里斯托弗·斯特林格（Christopher Stringer）
   name_original: Christopher Brian Stringer
   language_original: en
+- slug: persons/claude-garamond
+  type: persons
+  name_en: '"Claude Garamond"'
+  title: '"克洛德·加拉蒙（Claude Garamond）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/daniel-bomberg
+  type: persons
+  name_en: '"Daniel Bomberg"'
+  title: '"丹尼尔·鲍姆博格（Daniel Bomberg）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/daniel-wilson
   type: persons
   name_en: Daniel Wilson
@@ -101,6 +113,12 @@ index:
   type: persons
   name_en: '"Jean-Baptiste Colbert"'
   title: '"让-巴蒂斯特·科尔贝尔（Jean-Baptiste Colbert）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/johann-froben
+  type: persons
+  name_en: '"Johann Froben"'
+  title: '"约翰·弗罗本（Johann Froben）"'
   name_original: ''
   language_original: ''
 - slug: persons/johann-fust
@@ -139,6 +157,12 @@ index:
   title: 路易斯·利基（Louis Leakey）
   name_original: Louis Seymour Bazett Leakey
   language_original: en
+- slug: persons/mehmed-ii
+  type: persons
+  name_en: '"Mehmed II"'
+  title: '"穆罕默德二世（Mehmed II）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/nicolas-jenson
   type: persons
   name_en: '"Nicolas Jenson"'
@@ -259,6 +283,12 @@ index:
   title: '"铭文陶器（Epigraphic ware）"'
   name_original: ''
   language_original: ''
+- slug: terms/fluyt
+  type: terms
+  name_en: '"Fluyt"'
+  title: '"荷兰弗卢特货船（Fluyt）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/heian-period
   type: terms
   name_en: '"Heian period"'
@@ -311,6 +341,12 @@ index:
   type: terms
   name_en: '"Lustreware"'
   title: '"光泽彩陶（Lustreware）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/murano-glass
+  type: terms
+  name_en: '"Murano glass"'
+  title: '"穆拉诺玻璃（Murano glass）"'
   name_original: ''
   language_original: ''
 - slug: terms/phoenician-alphabet
@@ -499,6 +535,18 @@ index:
   title: '"阿尔丁印刷所（Aldine Press）"'
   name_original: ''
   language_original: ''
+- slug: institutions/dutch-east-india-company
+  type: institutions
+  name_en: '"Dutch East India Company"'
+  title: '"荷兰东印度公司（Dutch East India Company）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/english-east-india-company
+  type: institutions
+  name_en: '"English East India Company"'
+  title: '"英国东印度公司（English East India Company）"'
+  name_original: ''
+  language_original: ''
 - slug: institutions/gobelins-manufactory
   type: institutions
   name_en: '"Gobelins Manufactory"'
@@ -533,6 +581,12 @@ index:
   type: polities
   name_en: '"Kamakura shogunate"'
   title: '"镰仓幕府（Kamakura shogunate）"'
+  name_original: ''
+  language_original: ''
+- slug: polities/ottoman-empire
+  type: polities
+  name_en: '"Ottoman Empire"'
+  title: '"奥斯曼帝国（Ottoman Empire）"'
   name_original: ''
   language_original: ''
 - slug: polities/shang-dynasty
@@ -677,5 +731,17 @@ index:
   type: buildings
   name_en: '"Notre-Dame de Paris"'
   title: '"巴黎圣母院（Notre-Dame de Paris）"'
+  name_original: ''
+  language_original: ''
+- slug: buildings/sultan-ahmed-mosque
+  type: buildings
+  name_en: '"Sultan Ahmed Mosque"'
+  title: '"苏丹艾哈迈德清真寺（Sultan Ahmed Mosque）"'
+  name_original: ''
+  language_original: ''
+- slug: buildings/topkapi-palace
+  type: buildings
+  name_en: '"Topkapı Palace"'
+  title: '"托普卡帕宫（Topkapı Palace）"'
   name_original: ''
   language_original: ''
