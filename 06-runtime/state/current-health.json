@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T12:45:47",
+  "timestamp": "2026-12-05T12:54:09",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -211,12 +211,12 @@
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 34,
-    "claims_with_source": 34,
-    "claims_with_source_span": 34,
+    "total_claims": 36,
+    "claims_with_source": 36,
+    "claims_with_source_span": 36,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 26,
-    "claims_with_statement_en": 34
+    "claims_with_supported_by": 28,
+    "claims_with_statement_en": 36
   },
   "relation_traceability": {
     "relation_index_exists": true,
@@ -451,8 +451,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 13,
-    "r1_provenance": 13,
+    "files": 16,
+    "r1_provenance": 16,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -525,18 +525,17 @@
       ]
     },
     "candidate_debt": {
-      "total": 1089,
+      "total": 1088,
       "by_origin_type": {
-        "source": 1089
+        "source": 1088
       },
       "by_candidate_type": {
-        "claim": 63,
+        "claim": 62,
         "evidence": 1,
         "unit": 1025
       },
       "by_state": {
         "approved": 7,
-        "deferred": 1,
         "needs_evidence": 53,
         "ready_for_review": 1028
       }
@@ -552,16 +551,15 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 7,
+        "applied": 8,
         "approved": 7,
-        "deferred": 1,
         "needs_evidence": 53,
         "no_delta": 12,
         "ready_for_review": 1028
       },
       "by_lifecycle_class": {
-        "active": 1089,
-        "terminal": 19
+        "active": 1088,
+        "terminal": 20
       }
     },
     "research_debt": {
