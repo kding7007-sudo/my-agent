@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 48
+total: 51
 index:
 - slug: persons/bi-sheng
   type: persons
@@ -199,6 +199,12 @@ index:
   title: 图坦卡蒙王座（Throne of Tutankhamun）
   name_original: ''
   language_original: ''
+- slug: polities/chola-dynasty
+  type: polities
+  name_en: '"Chola dynasty"'
+  title: '"朱罗王朝（Chola dynasty）"'
+  name_original: ''
+  language_original: ''
 - slug: polities/shang-dynasty
   type: polities
   name_en: Shang dynasty
@@ -247,6 +253,12 @@ index:
   title: 绳文文化（Jomon culture）
   name_original: 縄文文化
   language_original: ja
+- slug: cultures/maya-culture
+  type: cultures
+  name_en: '"Maya culture"'
+  title: '"玛雅文化（Maya culture）"'
+  name_original: ''
+  language_original: ''
 - slug: cultures/moche-culture
   type: cultures
   name_en: '"Moche culture"'
@@ -275,6 +287,12 @@ index:
   type: cultures
   name_en: Phoenician culture
   title: 腓尼基文化（Phoenician culture）
+  name_original: ''
+  language_original: ''
+- slug: cultures/zapotec-culture
+  type: cultures
+  name_en: '"Zapotec culture"'
+  title: '"萨波特克文化（Zapotec culture）"'
   name_original: ''
   language_original: ''
 - slug: places/igbo-ukwu

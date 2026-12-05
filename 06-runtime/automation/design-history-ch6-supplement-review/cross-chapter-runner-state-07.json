@@ -1,0 +1,45 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T10:56:48+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T10:56:48+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T10:56:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-chola-dynasty"
+    },
+    {
+      "at": "2026-12-05T10:56:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-zapotec-culture"
+    },
+    {
+      "at": "2026-12-05T10:56:48+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-maya-culture"
+    },
+    {
+      "at": "2026-12-05T10:56:48+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T10:56:48+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-chola-dynasty",
+    "ev-design-history-zapotec-culture",
+    "ev-design-history-maya-culture"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:6298b82585c09b5bfd0caf02c15d3f5ee35e843ae78cbd4d7dc3457882b1655b"
+}
