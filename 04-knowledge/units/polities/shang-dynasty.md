@@ -1,6 +1,7 @@
 ---
 title: 商朝（Shang dynasty）
 name_en: Shang dynasty
+name_zh: 商朝
 type: polity
 sub_type: dynasty
 sources:

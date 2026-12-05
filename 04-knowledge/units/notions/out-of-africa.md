@@ -1,6 +1,7 @@
 ---
 title: 走出非洲理论（Out of Africa）
 name_en: Out of Africa
+notion_zh: 走出非洲理论
 type: notion
 sub_type: theory
 sources:

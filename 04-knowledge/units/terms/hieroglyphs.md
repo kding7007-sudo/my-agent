@@ -1,6 +1,7 @@
 ---
 title: 象形文字（hieroglyphs）
 name_en: hieroglyphs
+term_zh: 象形文字
 type: term
 sub_type: concept_name
 sources:

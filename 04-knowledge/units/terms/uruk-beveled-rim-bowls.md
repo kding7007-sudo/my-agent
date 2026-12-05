@@ -1,6 +1,7 @@
 ---
 title: 乌鲁克斜缘碗（Uruk beveled-rim bowls）
 name_en: Uruk beveled-rim bowls
+term_zh: 乌鲁克斜缘碗
 type: term
 sub_type: concept_name
 sources:

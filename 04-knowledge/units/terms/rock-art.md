@@ -1,6 +1,7 @@
 ---
 title: 岩画（rock art）
 name_en: rock art
+term_zh: 岩画
 type: term
 sub_type: concept_name
 sources:

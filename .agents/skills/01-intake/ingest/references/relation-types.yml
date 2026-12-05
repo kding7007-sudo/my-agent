@@ -24,6 +24,7 @@ types:
   - derived_from
   - disambiguates
   - exemplified_by
+  - has_participant
   - has_subject
   - host_of
   - hosted_by
@@ -46,6 +47,7 @@ types:
   - operationalized_by
   - operationalizes
   - part_of
+  - participant_in
   - popularized_by
   - popularizer_of
   - predecessor_of
@@ -95,6 +97,7 @@ inverse:
   creator_of: created_by
   derived_from: source_of
   exemplified_by: instantiates
+  has_participant: participant_in
   has_subject: subject_of
   host_of: hosted_by
   hosted_by: host_of
@@ -115,6 +118,7 @@ inverse:
   operationalized_by: operationalizes
   operationalizes: operationalized_by
   part_of: contains
+  participant_in: has_participant
   popularized_by: popularizer_of
   popularizer_of: popularized_by
   predecessor_of: successor_of

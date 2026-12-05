@@ -10,11 +10,11 @@ sources:
       doc_id: design-history-early-civilizations
       source_file: 02-sources/design-history-early-civilizations/ch2-early-civilizations.md
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
 evidence_status: source_backed
 last_verified: 2026-12-02
 ---
@@ -42,7 +42,7 @@ last_verified: 2026-12-02
 
 ## 关系
 
-无。
+- [埃及文明（Egyptian civilization）](../civilizations/egyptian-civilization.md)：原书记载埃及是交战方。
 
 ## 验证状态
 

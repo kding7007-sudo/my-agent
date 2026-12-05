@@ -1,6 +1,7 @@
 ---
 title: 路易斯·利基（Louis Leakey）
 name_en: Louis Leakey
+name_zh: 路易斯·利基
 type: person
 sub_type: scholar
 sources:

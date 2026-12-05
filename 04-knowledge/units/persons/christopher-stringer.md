@@ -1,6 +1,7 @@
 ---
 title: 克里斯托弗·斯特林格（Christopher Stringer）
 name_en: Christopher Stringer
+name_zh: 克里斯托弗·斯特林格
 type: person
 sub_type: scholar
 sources:

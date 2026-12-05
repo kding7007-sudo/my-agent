@@ -1,6 +1,7 @@
 ---
 title: 史前（prehistoric）
 name_en: prehistoric
+term_zh: 史前
 type: term
 sub_type: concept_name
 sources:

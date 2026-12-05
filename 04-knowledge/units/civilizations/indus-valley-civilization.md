@@ -1,6 +1,7 @@
 ---
 title: 印度河流域文明（Indus Valley civilization）
 name_en: Indus Valley civilization
+name_zh: 印度河流域文明
 type: civilization
 sub_type: ancient_civilization
 sources:

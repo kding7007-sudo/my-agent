@@ -1,6 +1,7 @@
 ---
 title: 丹尼尔·威尔逊（Daniel Wilson）
 name_en: Daniel Wilson
+name_zh: 丹尼尔·威尔逊
 type: person
 sub_type: scholar
 sources:

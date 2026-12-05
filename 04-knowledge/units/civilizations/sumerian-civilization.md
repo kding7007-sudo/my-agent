@@ -1,6 +1,7 @@
 ---
 title: 苏美尔文明（Sumerian civilization）
 name_en: Sumerian civilization
+name_zh: 苏美尔文明
 type: civilization
 sub_type: ancient_civilization
 sources:

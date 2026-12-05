@@ -1,6 +1,7 @@
 ---
 title: 镰刀（sickle）
 name_en: sickle
+term_zh: 镰刀
 type: term
 sub_type: concept_name
 sources:

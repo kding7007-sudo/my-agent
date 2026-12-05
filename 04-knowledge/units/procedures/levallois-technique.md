@@ -10,11 +10,11 @@ sources:
       doc_id: design-history-prehistory
       source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 1
+version: 2
 evidence_status: unverified
 ---
 ## 描述
@@ -27,7 +27,7 @@ evidence_status: unverified
 
 - **action_name**: 勒瓦卢瓦技术
 - **steps**: 将鳞片石石芯像龟甲一样通体磨光（系统方法）
-- **historical_context**: 由阿舍利石器演变而来；与穴居人（现代人或智人的亚种群）有关
+- **historical_context**: 原书将此技术列为莫斯特（Mode 3）类型的特征，并将其与穴居人关联
 
 ## 来源语境
 
@@ -39,4 +39,4 @@ evidence_status: unverified
 
 ## 关系
 
-- [莫斯特文化（Mousterian）](../cultures/mousterian-culture.md)：Mode 3 类型，由阿舍利石器演变而来。
+- [莫斯特文化（Mousterian）](../cultures/mousterian-culture.md)：原书将勒瓦卢瓦技术列为莫斯特（Mode 3）类型的特征。

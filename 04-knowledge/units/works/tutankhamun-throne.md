@@ -1,6 +1,7 @@
 ---
 title: 图坦卡蒙王座（Throne of Tutankhamun）
 name_en: Throne of Tutankhamun
+title_zh: 图坦卡蒙王座
 type: work
 sub_type: artifact
 sources:

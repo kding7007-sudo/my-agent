@@ -1,6 +1,7 @@
 ---
 title: 绳文文化（Jomon culture）
 name_en: Jomon culture
+name_zh: 绳文文化
 type: culture
 sub_type: material_culture
 sources:

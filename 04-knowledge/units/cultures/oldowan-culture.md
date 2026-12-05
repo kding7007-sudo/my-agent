@@ -1,6 +1,7 @@
 ---
 title: 奥杜韦文化（Oldowan）
 name_en: Oldowan
+name_zh: 奥杜韦文化
 type: culture
 sub_type: material_culture
 sources:

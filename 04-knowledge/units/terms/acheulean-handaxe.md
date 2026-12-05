@@ -1,6 +1,7 @@
 ---
 title: 阿舍利手斧（Acheulean handaxe）
 name_en: Acheulean handaxe
+term_zh: 阿舍利手斧
 type: term
 sub_type: concept_name
 sources:
@@ -10,11 +11,19 @@ sources:
       doc_id: design-history-prehistory
       source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 confidence: low
 consensus: tentative
 source_count: 1
-version: 2
+version: 3
+relations:
+  - target: ../cultures/acheulean-industry.md
+    relation_type: member_of
+    evidence: "原书第41–43行将手斧与切肉刀、刮刀和再加工石片工具列为阿舍利工具。"
+    evidence_ref:
+      doc_id: design-history-prehistory
+      source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
+    review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-04
 ---
@@ -45,7 +54,7 @@ last_verified: 2026-12-04
 
 ## 关系
 
-无正式关系。
+- [阿舍利石器工业（Acheulean industry）](../cultures/acheulean-industry.md)：手斧是该工业的一类器物。
 
 ## 验证状态
 

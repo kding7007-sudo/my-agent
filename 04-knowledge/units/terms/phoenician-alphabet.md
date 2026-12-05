@@ -1,6 +1,7 @@
 ---
 title: 腓尼基字母（Phoenician alphabet）
 name_en: Phoenician alphabet
+term_zh: 腓尼基字母
 type: term
 sub_type: concept_name
 sources:

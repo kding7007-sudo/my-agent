@@ -1,6 +1,7 @@
 ---
 title: 卡马瑞斯陶器（Kamares ware）
 name_en: Kamares ware
+term_zh: 卡马瑞斯陶器
 type: term
 sub_type: concept_name
 sources:

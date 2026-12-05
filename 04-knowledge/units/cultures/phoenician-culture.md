@@ -1,6 +1,7 @@
 ---
 title: 腓尼基文化（Phoenician culture）
 name_en: Phoenician culture
+name_zh: 腓尼基文化
 type: culture
 sub_type: cultural_sphere
 sources:

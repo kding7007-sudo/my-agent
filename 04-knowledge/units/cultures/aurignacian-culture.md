@@ -1,6 +1,7 @@
 ---
 title: 奥瑞纳文化（Aurignacian culture）
 name_en: Aurignacian culture
+name_zh: 奥瑞纳文化
 type: culture
 sub_type: material_culture
 sources:

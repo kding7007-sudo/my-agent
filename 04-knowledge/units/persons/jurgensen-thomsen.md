@@ -1,6 +1,7 @@
 ---
 title: 托姆森（Jurgensen Thomsen）
 name_en: Jurgensen Thomsen
+name_zh: 托姆森
 type: person
 sub_type: scholar
 sources:

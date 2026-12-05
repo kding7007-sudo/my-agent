@@ -31,6 +31,8 @@ relations:
 - `evidence_ref`、`claim_id` 或明确的 `needs_evidence` 状态至少存在一个。
 - 不得仅凭共享标签、年代、同章或正文链接提升为正式关系。
 
+事件参与关系从实际参与者指向事件，使用 `participant_in`。参与者可以是个人或集体，证据须明确记载其参与及角色。事件到参与者的反向关系由索引派生为 `has_participant`。
+
 ## 三、来源与审查状态
 
 `relation_source`：

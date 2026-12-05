@@ -1,6 +1,7 @@
 ---
 title: 楔形文字（cuneiform）
 name_en: cuneiform
+term_zh: 楔形文字
 type: term
 sub_type: concept_name
 sources:

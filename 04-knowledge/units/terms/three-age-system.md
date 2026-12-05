@@ -1,6 +1,7 @@
 ---
 title: 三时代体系（Three-age system）
 name_en: Three-age system
+term_zh: 三时代体系
 type: term
 sub_type: classification
 sources:
