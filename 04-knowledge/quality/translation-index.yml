@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 75
+total: 78
 index:
 - slug: persons/al-jazari
   type: persons
@@ -145,6 +145,12 @@ index:
   title: '"卡拉维尔帆船（Caravel）"'
   name_original: ''
   language_original: ''
+- slug: terms/chinese-junk
+  type: terms
+  name_en: '"Chinese junk"'
+  title: '"中式帆船（Chinese junk）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/cuneiform
   type: terms
   name_en: cuneiform
@@ -215,6 +221,12 @@ index:
   type: terms
   name_en: prehistoric
   title: 史前（prehistoric）
+  name_original: ''
+  language_original: ''
+- slug: terms/qulliq
+  type: terms
+  name_en: '"Qulliq"'
+  title: '"因纽特油灯（Qulliq）"'
   name_original: ''
   language_original: ''
 - slug: terms/rock-art
@@ -341,6 +353,12 @@ index:
   type: polities
   name_en: Shang dynasty
   title: 商朝（Shang dynasty）
+  name_original: ''
+  language_original: ''
+- slug: polities/song-dynasty
+  type: polities
+  name_en: '"Song dynasty"'
+  title: '"宋朝（Song dynasty）"'
   name_original: ''
   language_original: ''
 - slug: civilizations/egyptian-civilization

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:18:29",
+  "timestamp": "2026-12-05T19:20:57",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 80,
+    "total_units": 83,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -28,21 +28,21 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 80,
+    "total_units": 83,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 80,
+    "units_missing_any_assignment": 83,
     "field_coverage": {
-      "primary_domain": "0/80",
-      "primary_dimension": "0/80",
-      "primary_theme": "0/80",
-      "topic_memberships": "0/80"
+      "primary_domain": "0/83",
+      "primary_dimension": "0/83",
+      "primary_theme": "0/83",
+      "topic_memberships": "0/83"
     }
   },
   "counts_by_type": {
     "persons": 19,
     "families": 1,
     "institutions": 2,
-    "polities": 3,
+    "polities": 4,
     "civilizations": 3,
     "cultures": 12,
     "places": 2,
@@ -50,7 +50,7 @@
     "works": 5,
     "publications": 4,
     "archives": 1,
-    "terms": 21,
+    "terms": 23,
     "notions": 1,
     "events": 1,
     "procedures": 4
@@ -89,6 +89,7 @@
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
+      "04-knowledge/units/polities/song-dynasty.md",
       "04-knowledge/units/cultures/dorset-culture.md",
       "04-knowledge/units/cultures/maya-culture.md",
       "04-knowledge/units/cultures/moche-culture.md",
@@ -110,6 +111,7 @@
       "04-knowledge/units/terms/boulle-marquetry.md",
       "04-knowledge/units/terms/brahmi-script.md",
       "04-knowledge/units/terms/caravel.md",
+      "04-knowledge/units/terms/chinese-junk.md",
       "04-knowledge/units/terms/devanagari.md",
       "04-knowledge/units/terms/ding-ware.md",
       "04-knowledge/units/terms/heian-period.md",
@@ -117,6 +119,7 @@
       "04-knowledge/units/terms/katakana.md",
       "04-knowledge/units/terms/kharosthi-script.md",
       "04-knowledge/units/terms/longquan-celadon.md",
+      "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/tughra.md",
       "04-knowledge/units/procedures/movable-type-printing.md",
       "04-knowledge/units/procedures/woodblock-printing.md"
@@ -147,6 +150,7 @@
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
       "04-knowledge/units/polities/shang-dynasty.md",
+      "04-knowledge/units/polities/song-dynasty.md",
       "04-knowledge/units/civilizations/egyptian-civilization.md",
       "04-knowledge/units/civilizations/indus-valley-civilization.md",
       "04-knowledge/units/civilizations/sumerian-civilization.md",
@@ -179,6 +183,7 @@
       "04-knowledge/units/terms/boulle-marquetry.md",
       "04-knowledge/units/terms/brahmi-script.md",
       "04-knowledge/units/terms/caravel.md",
+      "04-knowledge/units/terms/chinese-junk.md",
       "04-knowledge/units/terms/cuneiform.md",
       "04-knowledge/units/terms/devanagari.md",
       "04-knowledge/units/terms/ding-ware.md",
@@ -191,6 +196,7 @@
       "04-knowledge/units/terms/longquan-celadon.md",
       "04-knowledge/units/terms/phoenician-alphabet.md",
       "04-knowledge/units/terms/prehistoric.md",
+      "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/rock-art.md",
       "04-knowledge/units/terms/sickle.md",
       "04-knowledge/units/terms/three-age-system.md",
@@ -218,8 +224,8 @@
       "tags": 2
     },
     "polities": {
-      "sub_type": 2,
-      "tags": 3
+      "sub_type": 3,
+      "tags": 4
     },
     "civilizations": {
       "sub_type": 0,
@@ -250,8 +256,8 @@
       "tags": 1
     },
     "terms": {
-      "sub_type": 11,
-      "tags": 21
+      "sub_type": 13,
+      "tags": 23
     },
     "notions": {
       "sub_type": 0,
@@ -331,9 +337,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 80,
+    "sources_with_evidence_ref": 83,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 80,
+    "evidence_ref_resolvable": 83,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -472,12 +478,12 @@
       }
     },
     "polities": {
-      "total": 3,
+      "total": 4,
       "coverage": {
-        "name_original": "0/3",
-        "language_original": "0/3",
-        "name_zh": "1/3",
-        "translation_status": "0/3"
+        "name_original": "0/4",
+        "language_original": "0/4",
+        "name_zh": "1/4",
+        "translation_status": "0/4"
       }
     },
     "civilizations": {
@@ -532,11 +538,11 @@
       }
     },
     "terms": {
-      "total": 21,
+      "total": 23,
       "coverage": {
-        "term_original": "10/21",
-        "term_zh": "10/21",
-        "academic_translation_status": "0/21"
+        "term_original": "10/23",
+        "term_zh": "10/23",
+        "academic_translation_status": "0/23"
       }
     },
     "notions": {
@@ -551,9 +557,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 75,
-    "indexed": 75,
-    "declared_total": 75,
+    "expected": 78,
+    "indexed": 78,
+    "declared_total": 78,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -578,8 +584,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 131,
-    "r1_provenance": 131,
+    "files": 133,
+    "r1_provenance": 133,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -622,25 +628,25 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 80,
+    "total_units": 83,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 79
+      "single_source": 82
     },
     "confidence_distribution": {
-      "low": 57,
+      "low": 60,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 80
+      "tentative": 83
     },
     "evidence_status_distribution": {
-      "partially_verified": 51,
+      "partially_verified": 54,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 59,
+      "count": 62,
       "sample": [
         "archives/book-of-kells.md",
         "buildings/khajuraho-temples.md",
@@ -670,18 +676,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 1035,
+      "total": 1032,
       "by_origin_type": {
-        "source": 1035
+        "source": 1032
       },
       "by_candidate_type": {
         "claim": 61,
-        "unit": 974
+        "unit": 971
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 980
+        "ready_for_review": 977
       }
     },
     "candidate_inventory": {
@@ -696,32 +702,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 61,
+        "applied": 64,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 980
+        "ready_for_review": 977
       },
       "by_lifecycle_class": {
-        "active": 1035,
-        "terminal": 74
+        "active": 1032,
+        "terminal": 77
       }
     },
     "research_debt": {
-      "single_source_units": 79,
-      "tentative_units": 80,
-      "low_confidence_units": 57,
+      "single_source_units": 82,
+      "tentative_units": 83,
+      "low_confidence_units": 60,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 80
+      "units_missing_hierarchy_assignment": 83
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 131,
+    "empty_frontmatter_values": 137,
     "missing_sections": 0,
-    "bilingual_description_unverified": 70,
+    "bilingual_description_unverified": 73,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -733,7 +739,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 80,
-    "total_findings": 201
+    "total_files": 83,
+    "total_findings": 210
   }
 }
