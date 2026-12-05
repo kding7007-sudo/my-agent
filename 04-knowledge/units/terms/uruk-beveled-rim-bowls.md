@@ -18,6 +18,10 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-05
+term_original: beveled rim bowl
+authority_sources:
+- https://www.metmuseum.org/art/collection/search/325431
+translation_note: 设计史第 2 章第 27 行记述乌鲁克陶碗的斜缘形态。大都会艺术博物馆将晚期乌鲁克藏品命名为 Beveled rim bowl，现有英文展示名加上 Uruk 以限定范畴。 核对范围为术语名称。
 ---
 
 ## 描述

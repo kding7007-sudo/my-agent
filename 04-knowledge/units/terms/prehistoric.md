@@ -25,6 +25,10 @@ relations:
       source_file: 02-sources/design-history-prehistory/ch1-prehistory.md
     review_status: evidence_backed_relation
 evidence_status: unverified
+term_original: prehistoric
+authority_sources:
+- https://humanorigins.si.edu/education/human-origins-glossary
+translation_note: 设计史第 1 章第 13 行并列「史前」与 prehistoric。史密森学会的人类起源术语表采用该词。 核对范围为术语名称。
 ---
 ## 描述
 

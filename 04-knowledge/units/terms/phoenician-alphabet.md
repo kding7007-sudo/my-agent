@@ -26,6 +26,10 @@ relations:
     review_status: evidence_backed_relation
 evidence_status: source_backed
 last_verified: 2026-12-02
+term_original: Phoenician alphabet
+authority_sources:
+- https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_at_the_Dawn_of_the_Classical_Age.pdf#page=36
+translation_note: 设计史第 2 章第 67 行使用中文名。大都会艺术博物馆展览图录载英语术语 Phoenician alphabet。 核对范围为术语名称。
 ---
 
 ## 描述
