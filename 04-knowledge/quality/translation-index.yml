@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 81
+total: 101
 index:
 - slug: persons/al-jazari
   type: persons
@@ -25,10 +25,28 @@ index:
   title: '"安德烈·夏尔·布勒（André-Charles Boulle）"'
   name_original: ''
   language_original: ''
+- slug: persons/andrea-del-verrocchio
+  type: persons
+  name_en: '"Andrea del Verrocchio"'
+  title: '"安德烈亚·德尔·韦罗基奥（Andrea del Verrocchio）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/anton-koberger
+  type: persons
+  name_en: '"Anton Koberger"'
+  title: '"安东·科贝格（Anton Koberger）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/bi-sheng
   type: persons
   name_en: '"Bi Sheng"'
   title: '"毕昇（Bi Sheng）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/charles-le-brun
+  type: persons
+  name_en: '"Charles Le Brun"'
+  title: '"夏尔·勒·布朗（Charles Le Brun）"'
   name_original: ''
   language_original: ''
 - slug: persons/christopher-stringer
@@ -67,12 +85,24 @@ index:
   title: '"易卜拉欣·穆特菲卡（İbrahim Müteferrika）"'
   name_original: ''
   language_original: ''
+- slug: persons/jean-baptiste-colbert
+  type: persons
+  name_en: '"Jean-Baptiste Colbert"'
+  title: '"让-巴蒂斯特·科尔贝尔（Jean-Baptiste Colbert）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/jurgensen-thomsen
   type: persons
   name_en: Jurgensen Thomsen
   title: 托姆森（Jurgensen Thomsen）
   name_original: Christian Jürgensen Thomsen
   language_original: da
+- slug: persons/kamal-al-din-behzad
+  type: persons
+  name_en: '"Kamal al-Din Behzad"'
+  title: '"卡马勒丁·比赫扎德（Kamal al-Din Behzad）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/leonardo-da-vinci
   type: persons
   name_en: '"Leonardo da Vinci"'
@@ -95,6 +125,12 @@ index:
   type: persons
   name_en: '"Shen Kuo"'
   title: '"沈括（Shen Kuo）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/villard-de-honnecourt
+  type: persons
+  name_en: '"Villard de Honnecourt"'
+  title: '"维拉尔·德·奥内库尔（Villard de Honnecourt）"'
   name_original: ''
   language_original: ''
 - slug: persons/wang-zhen-agronomist
@@ -127,6 +163,12 @@ index:
   title: 阿舍利手斧（Acheulean handaxe）
   name_original: ''
   language_original: ''
+- slug: terms/albarello
+  type: terms
+  name_en: '"Albarello"'
+  title: '"阿尔巴雷洛罐（Albarello）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/boulle-marquetry
   type: terms
   name_en: '"Boulle marquetry"'
@@ -143,6 +185,12 @@ index:
   type: terms
   name_en: '"Caravel"'
   title: '"卡拉维尔帆船（Caravel）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/carolingian-minuscule
+  type: terms
+  name_en: '"Carolingian minuscule"'
+  title: '"卡洛林小写体（Carolingian minuscule）"'
   name_original: ''
   language_original: ''
 - slug: terms/chinese-junk
@@ -169,6 +217,12 @@ index:
   title: '"定窑瓷器（Ding ware）"'
   name_original: ''
   language_original: ''
+- slug: terms/epigraphic-ware
+  type: terms
+  name_en: '"Epigraphic ware"'
+  title: '"铭文陶器（Epigraphic ware）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/heian-period
   type: terms
   name_en: '"Heian period"'
@@ -185,6 +239,12 @@ index:
   type: terms
   name_en: '"Hiragana"'
   title: '"平假名（Hiragana）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/iznik-ceramics
+  type: terms
+  name_en: '"Iznik ceramics"'
+  title: '"伊兹尼克陶瓷（Iznik ceramics）"'
   name_original: ''
   language_original: ''
 - slug: terms/kamares-ware
@@ -209,6 +269,12 @@ index:
   type: terms
   name_en: '"Longquan celadon"'
   title: '"龙泉青瓷（Longquan celadon）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/lustreware
+  type: terms
+  name_en: '"Lustreware"'
+  title: '"光泽彩陶（Lustreware）"'
   name_original: ''
   language_original: ''
 - slug: terms/phoenician-alphabet
@@ -277,6 +343,24 @@ index:
   title: '"《精巧机械装置的知识之书》（The Book of Knowledge of Ingenious Mechanical Devices）"'
   name_original: ''
   language_original: ''
+- slug: publications/alphabetum-arabicum
+  type: publications
+  name_en: '"Alphabetum arabicum (1592 edition)"'
+  title: '"《阿拉伯语字母表》1592 年版（Alphabetum arabicum (1592 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/book-of-ingenious-devices
+  type: publications
+  name_en: '"Book of Ingenious Devices"'
+  title: '"《精巧装置之书》（Book of Ingenious Devices）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/champ-fleury
+  type: publications
+  name_en: '"Champ fleury (1529 edition)"'
+  title: '"《Champ fleury》1529 年版（Champ fleury (1529 edition)）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/nuremberg-chronicle
   type: publications
   name_en: '"Nuremberg Chronicle (1493 Latin edition)"'
@@ -299,6 +383,18 @@ index:
   type: archives
   name_en: '"Book of Kells"'
   title: '"《凯尔经》（Book of Kells）"'
+  name_original: ''
+  language_original: ''
+- slug: archives/tres-riches-heures
+  type: archives
+  name_en: '"Très Riches Heures of the Duke of Berry"'
+  title: '"《贝里公爵的豪华时祷书》（Très Riches Heures of the Duke of Berry）"'
+  name_original: ''
+  language_original: ''
+- slug: archives/villard-portfolio
+  type: archives
+  name_en: '"Portfolio of Villard de Honnecourt"'
+  title: '"维拉尔·德·奥内库尔绘画笔记（Portfolio of Villard de Honnecourt）"'
   name_original: ''
   language_original: ''
 - slug: works/diamond-sutra-868
@@ -325,10 +421,22 @@ index:
   title: '"秦始皇兵马俑（Terracotta Army of the First Qin Emperor）"'
   name_original: ''
   language_original: ''
+- slug: works/throne-of-dagobert
+  type: works
+  name_en: '"Throne traditionally associated with Dagobert"'
+  title: '"传称达戈贝尔王座（Throne traditionally associated with Dagobert）"'
+  name_original: ''
+  language_original: ''
 - slug: works/tutankhamun-throne
   type: works
   name_en: Throne of Tutankhamun
   title: 图坦卡蒙王座（Throne of Tutankhamun）
+  name_original: ''
+  language_original: ''
+- slug: works/verrocchio-bronze-candelabrum
+  type: works
+  name_en: '"Verrocchio’s Bronze Candlestick"'
+  title: '"韦罗基奥青铜灯台（Verrocchio’s Bronze Candlestick）"'
   name_original: ''
   language_original: ''
 - slug: institutions/gobelins-manufactory
@@ -475,6 +583,12 @@ index:
   title: '"特奥蒂瓦坎（Teotihuacan）"'
   name_original: ''
   language_original: ''
+- slug: buildings/chartres-cathedral
+  type: buildings
+  name_en: '"Chartres Cathedral"'
+  title: '"沙特尔大教堂（Chartres Cathedral）"'
+  name_original: ''
+  language_original: ''
 - slug: buildings/great-mosque-of-kairouan
   type: buildings
   name_en: '"Great Mosque of Kairouan"'
@@ -485,5 +599,11 @@ index:
   type: buildings
   name_en: '"Khajuraho Group of Monuments"'
   title: '"克久拉霍寺庙群（Khajuraho Group of Monuments）"'
+  name_original: ''
+  language_original: ''
+- slug: buildings/notre-dame-de-paris
+  type: buildings
+  name_en: '"Notre-Dame de Paris"'
+  title: '"巴黎圣母院（Notre-Dame de Paris）"'
   name_original: ''
   language_original: ''

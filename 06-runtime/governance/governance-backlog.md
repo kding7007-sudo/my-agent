@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-05 19:22
+> Snapshot: 2026-12-05 19:28
 > Structural health: 119/130
-> Knowledge units: 86
+> Knowledge units: 106
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -14,10 +14,10 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P1-TRANSLATION-PERSONS-NAME_ORIGINAL | translation field coverage incomplete: persons.name_original | 15 missing | open |
-| P1-TRANSLATION-PERSONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: persons.language_original | 15 missing | open |
-| P1-TRANSLATION-PERSONS-NAME_ZH | translation field coverage incomplete: persons.name_zh | 15 missing | open |
-| P1-TRANSLATION-PERSONS-TRANSLATION_STATUS | translation field coverage incomplete: persons.translation_status | 19 missing | open |
+| P1-TRANSLATION-PERSONS-NAME_ORIGINAL | translation field coverage incomplete: persons.name_original | 21 missing | open |
+| P1-TRANSLATION-PERSONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: persons.language_original | 21 missing | open |
+| P1-TRANSLATION-PERSONS-NAME_ZH | translation field coverage incomplete: persons.name_zh | 21 missing | open |
+| P1-TRANSLATION-PERSONS-TRANSLATION_STATUS | translation field coverage incomplete: persons.translation_status | 25 missing | open |
 | P1-TRANSLATION-FAMILIES-NAME_ORIGINAL | translation field coverage incomplete: families.name_original | 1 missing | open |
 | P1-TRANSLATION-FAMILIES-LANGUAGE_ORIGINAL | translation field coverage incomplete: families.language_original | 1 missing | open |
 | P1-TRANSLATION-FAMILIES-NAME_ZH | translation field coverage incomplete: families.name_zh | 1 missing | open |
@@ -37,19 +37,19 @@ No active items.
 | P1-TRANSLATION-CULTURES-LANGUAGE_ORIGINAL | translation field coverage incomplete: cultures.language_original | 7 missing | open |
 | P1-TRANSLATION-CULTURES-NAME_ZH | translation field coverage incomplete: cultures.name_zh | 6 missing | open |
 | P1-TRANSLATION-CULTURES-TRANSLATION_STATUS | translation field coverage incomplete: cultures.translation_status | 12 missing | open |
-| P1-TRANSLATION-BUILDINGS-NAME_ORIGINAL | translation field coverage incomplete: buildings.name_original | 2 missing | open |
-| P1-TRANSLATION-BUILDINGS-LANGUAGE_ORIGINAL | translation field coverage incomplete: buildings.language_original | 2 missing | open |
-| P1-TRANSLATION-BUILDINGS-NAME_ZH | translation field coverage incomplete: buildings.name_zh | 2 missing | open |
-| P1-TRANSLATION-BUILDINGS-TRANSLATION_STATUS | translation field coverage incomplete: buildings.translation_status | 2 missing | open |
-| P1-TRANSLATION-WORKS-TITLE_ORIGINAL | translation field coverage incomplete: works.title_original | 5 missing | open |
-| P1-TRANSLATION-WORKS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: works.title_original_language | 5 missing | open |
-| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL | translation field coverage incomplete: publications.title_original | 4 missing | open |
-| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: publications.title_original_language | 4 missing | open |
-| P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL | translation field coverage incomplete: archives.title_original | 1 missing | open |
-| P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: archives.title_original_language | 1 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 14 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 14 missing | open |
-| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 24 missing | open |
+| P1-TRANSLATION-BUILDINGS-NAME_ORIGINAL | translation field coverage incomplete: buildings.name_original | 4 missing | open |
+| P1-TRANSLATION-BUILDINGS-LANGUAGE_ORIGINAL | translation field coverage incomplete: buildings.language_original | 4 missing | open |
+| P1-TRANSLATION-BUILDINGS-NAME_ZH | translation field coverage incomplete: buildings.name_zh | 4 missing | open |
+| P1-TRANSLATION-BUILDINGS-TRANSLATION_STATUS | translation field coverage incomplete: buildings.translation_status | 4 missing | open |
+| P1-TRANSLATION-WORKS-TITLE_ORIGINAL | translation field coverage incomplete: works.title_original | 7 missing | open |
+| P1-TRANSLATION-WORKS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: works.title_original_language | 7 missing | open |
+| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL | translation field coverage incomplete: publications.title_original | 7 missing | open |
+| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: publications.title_original_language | 7 missing | open |
+| P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL | translation field coverage incomplete: archives.title_original | 3 missing | open |
+| P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: archives.title_original_language | 3 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 19 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 19 missing | open |
+| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 29 missing | open |
 | P1-TRANSLATION-NOTIONS-TRANSLATION_STATUS | translation field coverage incomplete: notions.translation_status | 1 missing | open |
 | P1-DATAFLOW | source-to-processing dataflow is incomplete | 21 findings | open |
 
@@ -57,24 +57,24 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 76 findings | open |
+| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 96 findings | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 85 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 86 | research_debt |
-| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 63 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 105 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 106 | research_debt |
+| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 83 | research_debt |
 | RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 48 | research_debt |
-| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 86 | research_debt |
+| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 106 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 65 | candidate_opportunity |
-| OPP-CANDIDATES | active discovery candidates | 1029 | candidate_opportunity |
+| OPP-ISOLATED | isolated units may warrant relation review | 85 | candidate_opportunity |
+| OPP-CANDIDATES | active discovery candidates | 1009 | candidate_opportunity |
 
 ## Completed mechanical signals
 

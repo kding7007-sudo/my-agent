@@ -1,0 +1,117 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:27:20+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-throne-of-dagobert"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-villard-portfolio"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-tres-riches-heures"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-carolingian-minuscule"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-chartres-cathedral"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-notre-dame-de-paris"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-epigraphic-ware"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-lustreware"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-albarello"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-book-of-ingenious-devices"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-verrocchio-bronze-candelabrum"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-andrea-del-verrocchio"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-champ-fleury"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-anton-koberger"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-alphabetum-arabicum"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:27:20+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-throne-of-dagobert",
+    "ev-design-history-villard-portfolio",
+    "ev-design-history-tres-riches-heures",
+    "ev-design-history-carolingian-minuscule",
+    "ev-design-history-chartres-cathedral",
+    "ev-design-history-notre-dame-de-paris",
+    "ev-design-history-epigraphic-ware",
+    "ev-design-history-lustreware",
+    "ev-design-history-albarello",
+    "ev-design-history-book-of-ingenious-devices",
+    "ev-design-history-verrocchio-bronze-candelabrum",
+    "ev-design-history-andrea-del-verrocchio",
+    "ev-design-history-champ-fleury",
+    "ev-design-history-anton-koberger",
+    "ev-design-history-alphabetum-arabicum"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:babbd9951890fbd0fc77935ae20b01a209f93fc9fd61d4df1d5ea88dde8c6e43"
+}

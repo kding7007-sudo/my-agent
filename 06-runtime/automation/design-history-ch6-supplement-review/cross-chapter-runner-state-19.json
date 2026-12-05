@@ -1,0 +1,57 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:27:51+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-kamal-al-din-behzad"
+    },
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-villard-de-honnecourt"
+    },
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-iznik-ceramics"
+    },
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-charles-le-brun"
+    },
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-jean-baptiste-colbert"
+    },
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:27:51+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-kamal-al-din-behzad",
+    "ev-design-history-villard-de-honnecourt",
+    "ev-design-history-iznik-ceramics",
+    "ev-design-history-charles-le-brun",
+    "ev-design-history-jean-baptiste-colbert"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:f6e5468a09fdf94b6f80167c7ce892eb54c3ee4ada976c1658f15b3bfca44173"
+}
