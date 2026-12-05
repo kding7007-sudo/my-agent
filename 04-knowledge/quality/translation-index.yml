@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 55
+total: 59
 index:
 - slug: persons/al-jazari
   type: persons
@@ -7,10 +7,22 @@ index:
   title: '"加扎利（Al-Jazari）"'
   name_original: ''
   language_original: ''
+- slug: persons/albrecht-durer
+  type: persons
+  name_en: '"Albrecht Dürer"'
+  title: '"阿尔布雷特·丢勒（Albrecht Dürer）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/aldus-manutius
   type: persons
   name_en: '"Aldus Manutius"'
   title: '"阿尔都斯·马努蒂乌斯（Aldus Manutius）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/andre-charles-boulle
+  type: persons
+  name_en: '"André-Charles Boulle"'
+  title: '"安德烈·夏尔·布勒（André-Charles Boulle）"'
   name_original: ''
   language_original: ''
 - slug: persons/bi-sheng
@@ -49,6 +61,12 @@ index:
   title: '"伊本·巴瓦卜（Ibn al-Bawwab）"'
   name_original: ''
   language_original: ''
+- slug: persons/ibrahim-muteferrika
+  type: persons
+  name_en: '"İbrahim Müteferrika"'
+  title: '"易卜拉欣·穆特菲卡（İbrahim Müteferrika）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/jurgensen-thomsen
   type: persons
   name_en: Jurgensen Thomsen
@@ -77,6 +95,12 @@ index:
   type: persons
   name_en: '"William Caxton"'
   title: '"威廉·卡克斯顿（William Caxton）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/yaqut-al-mustasimi
+  type: persons
+  name_en: '"Yaqut al-Musta''simi"'
+  title: '"雅古特·穆斯泰阿绥米（Yaqut al-Musta''simi）"'
   name_original: ''
   language_original: ''
 - slug: families/banu-musa

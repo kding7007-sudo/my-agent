@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:00:43",
+  "timestamp": "2026-12-05T19:02:56",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 58,
+    "total_units": 62,
     "type_coverage": "14/15",
     "base_type_coverage": "14/15",
     "structure_node_coverage": "0/4",
@@ -28,18 +28,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 58,
+    "total_units": 62,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 58,
+    "units_missing_any_assignment": 62,
     "field_coverage": {
-      "primary_domain": "0/58",
-      "primary_dimension": "0/58",
-      "primary_theme": "0/58",
-      "topic_memberships": "0/58"
+      "primary_domain": "0/62",
+      "primary_dimension": "0/62",
+      "primary_theme": "0/62",
+      "topic_memberships": "0/62"
     }
   },
   "counts_by_type": {
-    "persons": 13,
+    "persons": 17,
     "families": 1,
     "institutions": 0,
     "polities": 2,
@@ -70,14 +70,18 @@
   "recommended_field_missing": {
     "sub_type": [
       "04-knowledge/units/persons/al-jazari.md",
+      "04-knowledge/units/persons/albrecht-durer.md",
       "04-knowledge/units/persons/aldus-manutius.md",
+      "04-knowledge/units/persons/andre-charles-boulle.md",
       "04-knowledge/units/persons/bi-sheng.md",
       "04-knowledge/units/persons/erhard-ratdolt.md",
       "04-knowledge/units/persons/geoffroy-tory.md",
       "04-knowledge/units/persons/ibn-al-bawwab.md",
+      "04-knowledge/units/persons/ibrahim-muteferrika.md",
       "04-knowledge/units/persons/leonardo-da-vinci.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
       "04-knowledge/units/persons/william-caxton.md",
+      "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/families/banu-musa.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/cultures/dorset-culture.md",
@@ -101,18 +105,22 @@
     ],
     "tags": [
       "04-knowledge/units/persons/al-jazari.md",
+      "04-knowledge/units/persons/albrecht-durer.md",
       "04-knowledge/units/persons/aldus-manutius.md",
+      "04-knowledge/units/persons/andre-charles-boulle.md",
       "04-knowledge/units/persons/bi-sheng.md",
       "04-knowledge/units/persons/christopher-stringer.md",
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/erhard-ratdolt.md",
       "04-knowledge/units/persons/geoffroy-tory.md",
       "04-knowledge/units/persons/ibn-al-bawwab.md",
+      "04-knowledge/units/persons/ibrahim-muteferrika.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
       "04-knowledge/units/persons/leonardo-da-vinci.md",
       "04-knowledge/units/persons/louis-leakey.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
       "04-knowledge/units/persons/william-caxton.md",
+      "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/families/banu-musa.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/shang-dynasty.md",
@@ -162,8 +170,8 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 9,
-      "tags": 13
+      "sub_type": 13,
+      "tags": 17
     },
     "families": {
       "sub_type": 1,
@@ -283,9 +291,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 58,
+    "sources_with_evidence_ref": 62,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 58,
+    "evidence_ref_resolvable": 62,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -397,12 +405,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 13,
+      "total": 17,
       "coverage": {
-        "name_original": "4/13",
-        "language_original": "4/13",
-        "name_zh": "4/13",
-        "translation_status": "0/13"
+        "name_original": "4/17",
+        "language_original": "4/17",
+        "name_zh": "4/17",
+        "translation_status": "0/17"
       }
     },
     "families": {
@@ -503,9 +511,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 55,
-    "indexed": 55,
-    "declared_total": 55,
+    "expected": 59,
+    "indexed": 59,
+    "declared_total": 59,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -530,8 +538,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 117,
-    "r1_provenance": 117,
+    "files": 119,
+    "r1_provenance": 119,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -574,25 +582,25 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 58,
+    "total_units": 62,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 57
+      "single_source": 61
     },
     "confidence_distribution": {
-      "low": 35,
+      "low": 39,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 58
+      "tentative": 62
     },
     "evidence_status_distribution": {
-      "partially_verified": 29,
+      "partially_verified": 33,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 37,
+      "count": 41,
       "sample": [
         "archives/book-of-kells.md",
         "buildings/khajuraho-temples.md",
@@ -606,34 +614,34 @@
         "cultures/zapotec-culture.md",
         "families/banu-musa.md",
         "persons/al-jazari.md",
+        "persons/albrecht-durer.md",
         "persons/aldus-manutius.md",
+        "persons/andre-charles-boulle.md",
         "persons/bi-sheng.md",
         "persons/erhard-ratdolt.md",
         "persons/geoffroy-tory.md",
         "persons/ibn-al-bawwab.md",
+        "persons/ibrahim-muteferrika.md",
         "persons/leonardo-da-vinci.md",
         "persons/nicolas-jenson.md",
         "persons/william-caxton.md",
-        "places/igbo-ukwu.md",
-        "polities/chola-dynasty.md",
-        "publications/al-jazari-book-of-knowledge.md",
-        "publications/nuremberg-chronicle.md",
-        "publications/pillow-book.md"
+        "persons/yaqut-al-mustasimi.md",
+        "places/igbo-ukwu.md"
       ]
     },
     "candidate_debt": {
-      "total": 1057,
+      "total": 1053,
       "by_origin_type": {
-        "source": 1057
+        "source": 1053
       },
       "by_candidate_type": {
         "claim": 61,
-        "unit": 996
+        "unit": 992
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 49,
-        "ready_for_review": 1001
+        "ready_for_review": 997
       }
     },
     "candidate_inventory": {
@@ -648,32 +656,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 39,
+        "applied": 43,
         "approved": 7,
         "needs_evidence": 49,
         "no_delta": 13,
-        "ready_for_review": 1001
+        "ready_for_review": 997
       },
       "by_lifecycle_class": {
-        "active": 1057,
-        "terminal": 52
+        "active": 1053,
+        "terminal": 56
       }
     },
     "research_debt": {
-      "single_source_units": 57,
-      "tentative_units": 58,
-      "low_confidence_units": 35,
+      "single_source_units": 61,
+      "tentative_units": 62,
+      "low_confidence_units": 39,
       "candidates_needing_evidence": 49,
-      "units_missing_hierarchy_assignment": 58
+      "units_missing_hierarchy_assignment": 62
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 87,
+    "empty_frontmatter_values": 95,
     "missing_sections": 0,
-    "bilingual_description_unverified": 48,
+    "bilingual_description_unverified": 52,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -685,7 +693,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 58,
-    "total_findings": 135
+    "total_files": 62,
+    "total_findings": 147
   }
 }

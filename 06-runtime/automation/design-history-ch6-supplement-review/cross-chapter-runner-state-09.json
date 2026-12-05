@@ -1,0 +1,51 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:02:47+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:02:47+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:02:47+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-yaqut-al-mustasimi"
+    },
+    {
+      "at": "2026-12-05T11:02:47+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-andre-charles-boulle"
+    },
+    {
+      "at": "2026-12-05T11:02:47+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-albrecht-durer"
+    },
+    {
+      "at": "2026-12-05T11:02:47+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ibrahim-muteferrika"
+    },
+    {
+      "at": "2026-12-05T11:02:47+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:02:47+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-yaqut-al-mustasimi",
+    "ev-design-history-andre-charles-boulle",
+    "ev-design-history-albrecht-durer",
+    "ev-design-history-ibrahim-muteferrika"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:d7285a19993dd353c5c1ff200f7b11ff61aa5f4ef5eb0ee08158cebfd414fa58"
+}
