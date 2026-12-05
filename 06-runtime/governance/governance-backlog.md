@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-05 21:19
+> Snapshot: 2026-12-05 21:42
 > Structural health: 119/130
-> Knowledge units: 178
+> Knowledge units: 192
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -14,18 +14,18 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P1-TRANSLATION-PERSONS-NAME_ORIGINAL | translation field coverage incomplete: persons.name_original | 52 missing | open |
-| P1-TRANSLATION-PERSONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: persons.language_original | 52 missing | open |
-| P1-TRANSLATION-PERSONS-NAME_ZH | translation field coverage incomplete: persons.name_zh | 52 missing | open |
-| P1-TRANSLATION-PERSONS-TRANSLATION_STATUS | translation field coverage incomplete: persons.translation_status | 56 missing | open |
-| P1-TRANSLATION-FAMILIES-NAME_ORIGINAL | translation field coverage incomplete: families.name_original | 2 missing | open |
-| P1-TRANSLATION-FAMILIES-LANGUAGE_ORIGINAL | translation field coverage incomplete: families.language_original | 2 missing | open |
-| P1-TRANSLATION-FAMILIES-NAME_ZH | translation field coverage incomplete: families.name_zh | 2 missing | open |
-| P1-TRANSLATION-FAMILIES-TRANSLATION_STATUS | translation field coverage incomplete: families.translation_status | 2 missing | open |
-| P1-TRANSLATION-INSTITUTIONS-NAME_ORIGINAL | translation field coverage incomplete: institutions.name_original | 11 missing | open |
-| P1-TRANSLATION-INSTITUTIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: institutions.language_original | 11 missing | open |
-| P1-TRANSLATION-INSTITUTIONS-NAME_ZH | translation field coverage incomplete: institutions.name_zh | 11 missing | open |
-| P1-TRANSLATION-INSTITUTIONS-TRANSLATION_STATUS | translation field coverage incomplete: institutions.translation_status | 11 missing | open |
+| P1-TRANSLATION-PERSONS-NAME_ORIGINAL | translation field coverage incomplete: persons.name_original | 54 missing | open |
+| P1-TRANSLATION-PERSONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: persons.language_original | 54 missing | open |
+| P1-TRANSLATION-PERSONS-NAME_ZH | translation field coverage incomplete: persons.name_zh | 54 missing | open |
+| P1-TRANSLATION-PERSONS-TRANSLATION_STATUS | translation field coverage incomplete: persons.translation_status | 58 missing | open |
+| P1-TRANSLATION-FAMILIES-NAME_ORIGINAL | translation field coverage incomplete: families.name_original | 3 missing | open |
+| P1-TRANSLATION-FAMILIES-LANGUAGE_ORIGINAL | translation field coverage incomplete: families.language_original | 3 missing | open |
+| P1-TRANSLATION-FAMILIES-NAME_ZH | translation field coverage incomplete: families.name_zh | 3 missing | open |
+| P1-TRANSLATION-FAMILIES-TRANSLATION_STATUS | translation field coverage incomplete: families.translation_status | 3 missing | open |
+| P1-TRANSLATION-INSTITUTIONS-NAME_ORIGINAL | translation field coverage incomplete: institutions.name_original | 12 missing | open |
+| P1-TRANSLATION-INSTITUTIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: institutions.language_original | 12 missing | open |
+| P1-TRANSLATION-INSTITUTIONS-NAME_ZH | translation field coverage incomplete: institutions.name_zh | 12 missing | open |
+| P1-TRANSLATION-INSTITUTIONS-TRANSLATION_STATUS | translation field coverage incomplete: institutions.translation_status | 12 missing | open |
 | P1-TRANSLATION-POLITIES-NAME_ORIGINAL | translation field coverage incomplete: polities.name_original | 6 missing | open |
 | P1-TRANSLATION-POLITIES-LANGUAGE_ORIGINAL | translation field coverage incomplete: polities.language_original | 6 missing | open |
 | P1-TRANSLATION-POLITIES-NAME_ZH | translation field coverage incomplete: polities.name_zh | 5 missing | open |
@@ -43,13 +43,13 @@ No active items.
 | P1-TRANSLATION-BUILDINGS-TRANSLATION_STATUS | translation field coverage incomplete: buildings.translation_status | 7 missing | open |
 | P1-TRANSLATION-WORKS-TITLE_ORIGINAL | translation field coverage incomplete: works.title_original | 10 missing | open |
 | P1-TRANSLATION-WORKS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: works.title_original_language | 10 missing | open |
-| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL | translation field coverage incomplete: publications.title_original | 14 missing | open |
-| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: publications.title_original_language | 14 missing | open |
+| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL | translation field coverage incomplete: publications.title_original | 15 missing | open |
+| P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: publications.title_original_language | 15 missing | open |
 | P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL | translation field coverage incomplete: archives.title_original | 3 missing | open |
 | P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: archives.title_original_language | 3 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 34 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 34 missing | open |
-| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 44 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 43 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 43 missing | open |
+| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 53 missing | open |
 | P1-TRANSLATION-NOTIONS-TRANSLATION_STATUS | translation field coverage incomplete: notions.translation_status | 1 missing | open |
 | P1-DATAFLOW | source-to-processing dataflow is incomplete | 21 findings | open |
 
@@ -57,24 +57,24 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 168 findings | open |
+| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 182 findings | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 177 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 178 | research_debt |
-| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 155 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 191 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 192 | research_debt |
+| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 169 | research_debt |
 | RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 48 | research_debt |
-| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 178 | research_debt |
+| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 192 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 157 | candidate_opportunity |
-| OPP-CANDIDATES | active discovery candidates | 937 | candidate_opportunity |
+| OPP-ISOLATED | isolated units may warrant relation review | 171 | candidate_opportunity |
+| OPP-CANDIDATES | active discovery candidates | 923 | candidate_opportunity |
 
 ## Completed mechanical signals
 

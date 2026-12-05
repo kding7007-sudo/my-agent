@@ -1,0 +1,81 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T13:41:41+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-horse-collar"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-heavy-wheeled-plough"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-heraldry"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-vishwakarma-artisans"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-carrack"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ehl-i-hiref"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-european-renaissance"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-great-instauration"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-medici-family"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T13:41:41+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-horse-collar",
+    "ev-design-history-heavy-wheeled-plough",
+    "ev-design-history-heraldry",
+    "ev-design-history-vishwakarma-artisans",
+    "ev-design-history-carrack",
+    "ev-design-history-ehl-i-hiref",
+    "ev-design-history-european-renaissance",
+    "ev-design-history-great-instauration",
+    "ev-design-history-medici-family"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:ba6381ae8eb4961882ee5296bac2bce38bd3db84ceeb429af5563f947ee3ecaf"
+}

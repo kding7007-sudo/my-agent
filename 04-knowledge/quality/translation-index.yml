@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 171
+total: 185
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -175,6 +175,12 @@ index:
   title: '"伊本·巴瓦卜（Ibn al-Bawwab）"'
   name_original: ''
   language_original: ''
+- slug: persons/ibn-muqla
+  type: persons
+  name_en: '"Ibn Muqla"'
+  title: '"伊本·穆格拉（Ibn Muqla）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/ibrahim-muteferrika
   type: persons
   name_en: '"İbrahim Müteferrika"'
@@ -265,6 +271,12 @@ index:
   title: '"穆罕默德二世（Mehmed II）"'
   name_original: ''
   language_original: ''
+- slug: persons/nakkas-osman
+  type: persons
+  name_en: '"Nakkaş Osman"'
+  title: '"纳卡什·奥斯曼（Nakkaş Osman）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/nicolas-jenson
   type: persons
   name_en: '"Nicolas Jenson"'
@@ -343,6 +355,12 @@ index:
   title: '"巴努·穆萨兄弟（Banū Mūsā）"'
   name_original: ''
   language_original: ''
+- slug: families/medici-family
+  type: families
+  name_en: '"Medici family"'
+  title: '"梅蒂奇家族（Medici family）"'
+  name_original: ''
+  language_original: ''
 - slug: families/soncino-printing-family
   type: families
   name_en: '"Soncino printing family"'
@@ -385,6 +403,12 @@ index:
   title: '"卡洛林小写体（Carolingian minuscule）"'
   name_original: ''
   language_original: ''
+- slug: terms/carrack
+  type: terms
+  name_en: '"Carrack"'
+  title: '"卡拉克大帆船（Carrack）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/cassone
   type: terms
   name_en: '"Cassone"'
@@ -395,6 +419,12 @@ index:
   type: terms
   name_en: '"Chinese junk"'
   title: '"中式帆船（Chinese junk）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/cizhou-kiln
+  type: terms
+  name_en: '"Cizhou ware tradition"'
+  title: '"磁州窑系（Cizhou ware tradition）"'
   name_original: ''
   language_original: ''
 - slug: terms/cuneiform
@@ -433,6 +463,12 @@ index:
   title: '"铭文陶器（Epigraphic ware）"'
   name_original: ''
   language_original: ''
+- slug: terms/european-renaissance
+  type: terms
+  name_en: '"European Renaissance"'
+  title: '"欧洲文艺复兴（European Renaissance）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/fell-types
   type: terms
   name_en: '"Fell types"'
@@ -445,10 +481,22 @@ index:
   title: '"荷兰弗卢特货船（Fluyt）"'
   name_original: ''
   language_original: ''
+- slug: terms/heavy-wheeled-plough
+  type: terms
+  name_en: '"Heavy wheeled plough"'
+  title: '"重型轮犁（Heavy wheeled plough）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/heian-period
   type: terms
   name_en: '"Heian period"'
   title: '"平安时代（Heian period）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/heraldry
+  type: terms
+  name_en: '"Heraldry"'
+  title: '"纹章学（Heraldry）"'
   name_original: ''
   language_original: ''
 - slug: terms/hieroglyphs
@@ -461,6 +509,12 @@ index:
   type: terms
   name_en: '"Hiragana"'
   title: '"平假名（Hiragana）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/horse-collar
+  type: terms
+  name_en: '"Horse collar"'
+  title: '"马颈圈（Horse collar）"'
   name_original: ''
   language_original: ''
 - slug: terms/iznik-ceramics
@@ -503,6 +557,12 @@ index:
   type: terms
   name_en: '"Lustreware"'
   title: '"光泽彩陶（Lustreware）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/medieval-craft-guild
+  type: terms
+  name_en: '"Medieval craft guild"'
+  title: '"中世纪手工业行会（Medieval craft guild）"'
   name_original: ''
   language_original: ''
 - slug: terms/modular-production
@@ -577,6 +637,12 @@ index:
   title: 镰刀（sickle）
   name_original: ''
   language_original: ''
+- slug: terms/suleymaniye-brazier
+  type: terms
+  name_en: '"Süleymaniye brazier"'
+  title: '"苏莱曼尼耶式火盆（Süleymaniye brazier）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/textura
   type: terms
   name_en: '"Textura"'
@@ -611,6 +677,12 @@ index:
   type: terms
   name_en: '"Vargueño"'
   title: '"瓦尔格尼奥立柜（Vargueño）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/vishwakarma-artisans
+  type: terms
+  name_en: '"Vishwakarma artisanal traditions"'
+  title: '"维什瓦卡玛工匠传统（Vishwakarma artisanal traditions）"'
   name_original: ''
   language_original: ''
 - slug: notions/out-of-africa
@@ -659,6 +731,12 @@ index:
   type: publications
   name_en: '"De re aedificatoria (1485 edition)"'
   title: '"《论建筑》1485 年版（De re aedificatoria (1485 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/great-instauration
+  type: publications
+  name_en: '"Instauratio magna"'
+  title: '"《伟大复兴》（Instauratio magna）"'
   name_original: ''
   language_original: ''
 - slug: publications/london-gazette
@@ -803,6 +881,12 @@ index:
   type: institutions
   name_en: '"Dutch East India Company"'
   title: '"荷兰东印度公司（Dutch East India Company）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/ehl-i-hiref
+  type: institutions
+  name_en: '"Ehl-i Hiref"'
+  title: '"奥斯曼宫廷工匠组织（Ehl-i Hiref）"'
   name_original: ''
   language_original: ''
 - slug: institutions/english-east-india-company
