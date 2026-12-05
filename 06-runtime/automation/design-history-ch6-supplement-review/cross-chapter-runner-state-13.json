@@ -1,0 +1,45 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:11:32+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:11:32+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:11:32+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-ding-ware"
+    },
+    {
+      "at": "2026-12-05T11:11:32+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-longquan-celadon"
+    },
+    {
+      "at": "2026-12-05T11:11:32+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-thule-culture"
+    },
+    {
+      "at": "2026-12-05T11:11:32+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:11:32+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-ding-ware",
+    "ev-design-history-longquan-celadon",
+    "ev-design-history-thule-culture"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:3cae5edc9371372ed5504f3e81dd37a508dabe6836f436d7d52870de1a30c127"
+}

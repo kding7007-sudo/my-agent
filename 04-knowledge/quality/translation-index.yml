@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 66
+total: 69
 index:
 - slug: persons/al-jazari
   type: persons
@@ -145,6 +145,12 @@ index:
   title: 楔形文字（cuneiform）
   name_original: ''
   language_original: ''
+- slug: terms/ding-ware
+  type: terms
+  name_en: '"Ding ware"'
+  title: '"定窑瓷器（Ding ware）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/hieroglyphs
   type: terms
   name_en: hieroglyphs
@@ -167,6 +173,12 @@ index:
   type: terms
   name_en: '"Katakana"'
   title: '"片假名（Katakana）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/longquan-celadon
+  type: terms
+  name_en: '"Longquan celadon"'
+  title: '"龙泉青瓷（Longquan celadon）"'
   name_original: ''
   language_original: ''
 - slug: terms/phoenician-alphabet
@@ -377,6 +389,12 @@ index:
   type: cultures
   name_en: Phoenician culture
   title: 腓尼基文化（Phoenician culture）
+  name_original: ''
+  language_original: ''
+- slug: cultures/thule-culture
+  type: cultures
+  name_en: '"Thule culture"'
+  title: '"图勒文化（Thule culture）"'
   name_original: ''
   language_original: ''
 - slug: cultures/zapotec-culture
