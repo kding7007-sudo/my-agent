@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 63
+total: 66
 index:
 - slug: persons/al-jazari
   type: persons
@@ -97,6 +97,12 @@ index:
   title: '"沈括（Shen Kuo）"'
   name_original: ''
   language_original: ''
+- slug: persons/wang-zhen-agronomist
+  type: persons
+  name_en: '"Wang Zhen"'
+  title: '"王祯（Wang Zhen）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/william-caxton
   type: persons
   name_en: '"William Caxton"'
@@ -145,10 +151,22 @@ index:
   title: 象形文字（hieroglyphs）
   name_original: ''
   language_original: ''
+- slug: terms/hiragana
+  type: terms
+  name_en: '"Hiragana"'
+  title: '"平假名（Hiragana）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/kamares-ware
   type: terms
   name_en: Kamares ware
   title: 卡马瑞斯陶器（Kamares ware）
+  name_original: ''
+  language_original: ''
+- slug: terms/katakana
+  type: terms
+  name_en: '"Katakana"'
+  title: '"片假名（Katakana）"'
   name_original: ''
   language_original: ''
 - slug: terms/phoenician-alphabet

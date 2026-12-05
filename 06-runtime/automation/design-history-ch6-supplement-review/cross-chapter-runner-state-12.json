@@ -1,0 +1,45 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:09:27+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:09:27+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:09:27+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-hiragana"
+    },
+    {
+      "at": "2026-12-05T11:09:27+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-katakana"
+    },
+    {
+      "at": "2026-12-05T11:09:27+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-wang-zhen-agronomist"
+    },
+    {
+      "at": "2026-12-05T11:09:27+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:09:27+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-hiragana",
+    "ev-design-history-katakana",
+    "ev-design-history-wang-zhen-agronomist"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:0fde57e932508b631ef8be93ab4db915993114bd60710ed8b501bfabe8e94cf9"
+}
