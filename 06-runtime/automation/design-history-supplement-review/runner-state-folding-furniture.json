@@ -1,0 +1,39 @@
+{
+  "batch_id": "egyptian-folding-furniture",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T04:53:39+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T04:53:39+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T04:53:39+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-027"
+    },
+    {
+      "at": "2026-12-05T04:53:39+00:00",
+      "event": "item_processed",
+      "item_id": "ev-2026-028"
+    },
+    {
+      "at": "2026-12-05T04:53:39+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T04:53:39+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-2026-027",
+    "ev-2026-028"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:b36d24fa8f21beb797f8ab27f6729967b35298cb75faf4962b22d85b726b664e"
+}

@@ -1,5 +1,5 @@
 # 断言表（claim-registry）
-# total: 34
+# total: 36
 - claim_id: claim-2026-001
   claim_type: factual
   statement_zh: 奥杜韦样品是现存最早可辨识的工具
@@ -474,5 +474,35 @@
   supports: []
   supported_by: []
   status: needs_evidence
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-035
+  claim_type: factual
+  statement_zh: 大都会艺术博物馆藏有一件出自埃及梅尔的中王国折叠凳（12.182.58），馆方断代约为公元前2030–1640年。
+  statement_en: The Metropolitan Museum of Art holds a Middle Kingdom folding stool from Meir, Egypt (12.182.58), which it dates to about 2030–1640 BCE.
+  subject_ku: 04-knowledge/units/civilizations/egyptian-civilization.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第93行为候选起点；外部来源：大都会艺术博物馆藏品记录 12.182.58，年代与出土地
+    url: https://www.metmuseum.org/art/collection/search/544252
+  supports: []
+  supported_by: [ev-2026-027]
+  status: source_backed
+  confidence: low
+  consensus: tentative
+- claim_id: claim-2026-036
+  claim_type: factual
+  statement_zh: 图坦卡蒙墓出土的折叠床为卡特发掘编号586、藏品号JE 62018，可折为三段。
+  statement_en: The folding bed from Tutankhamun’s tomb, Carter excavation no. 586 and inventory no. JE 62018, folds into three sections.
+  subject_ku: 04-knowledge/units/civilizations/egyptian-civilization.md
+  claim_scope: basic_fact
+  source:
+    doc_id: design-history-early-civilizations
+    source_span: 第2章·第93行为候选起点；外部来源：格里菲斯研究所，器物编号及 A Bed Designed to Travel 小节
+    url: https://tutankhamun.griffith.ox.ac.uk/stories/unfolding-tutankhamuns-folding-bed
+  supports: []
+  supported_by: [ev-2026-028]
+  status: source_backed
   confidence: low
   consensus: tentative

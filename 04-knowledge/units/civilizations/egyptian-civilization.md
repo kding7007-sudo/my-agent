@@ -15,7 +15,7 @@ updated: 2026-12-05
 confidence: medium
 consensus: tentative
 source_count: 1
-version: 2
+version: 4
 relations:
   - target: ../events/battle-of-kadesh.md
     relation_type: participant_in
@@ -26,6 +26,7 @@ relations:
       location: 美索不达米亚 · 赫梯人段（第49行）
     review_status: evidence_backed_relation
 evidence_status: unverified
+last_verified: 2026-12-05
 ---
 ## 描述
 
@@ -51,3 +52,14 @@ evidence_status: unverified
 
 - [象形文字（hieroglyphs）](../terms/hieroglyphs.md)：埃及设计的文字系统。
 - [卡迭石之战（Battle of Kadesh）](../events/battle-of-kadesh.md)：原书记载埃及是交战方。
+
+## 验证状态
+
+- **证据状态**: unverified
+- **验证层级**:
+- **验证平台**: 牛津大学格里菲斯研究所
+- **匹配质量**: strong
+- **验证日期**: 2026-12-05
+- **证据范围**: basic_fact
+- **来源URL**: https://tutankhamun.griffith.ox.ac.uk/stories/unfolding-tutankhamuns-folding-bed
+- **说明**: 本次核对两件家具：大都会艺术博物馆藏品 12.182.58 为梅尔中王国折叠凳；格里菲斯研究所档案确认卡特 586、JE 62018 为可折成三段的折叠床。证据范围限于这两条器物断言。
