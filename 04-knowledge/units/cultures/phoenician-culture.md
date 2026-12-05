@@ -18,6 +18,9 @@ source_count: 1
 version: 3
 evidence_status: source_backed
 last_verified: 2026-12-05
+authority_sources:
+- https://www.metmuseum.org/essays/the-phoenicians-1500-300-b-c
+translation_note: 大都会艺术博物馆以 Phoenicians 称东地中海相关人群，说明该名称源自希腊语，并保留对这一人群自称的不确定性。条目标题沿用现代文化名称。
 ---
 
 ## 描述

@@ -18,6 +18,10 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-04
+authority_sources:
+- https://www.dpm.org.cn/Uploads/File/2020/04/15/u5e96de8d95979.pdf#page=12
+- https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=2722#page=4
+translation_note: 设计史第 2 章采用「商朝」，故宫学刊使用「商王朝」。国立故宫博物院展览资料说明甲骨文「大邑商」在该处指殷都，不能凭这一用例把它登记为整个王朝的正式原名。
 ---
 
 ## 描述

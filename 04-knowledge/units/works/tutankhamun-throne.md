@@ -18,6 +18,10 @@ source_count: 1
 version: 2
 evidence_status: source_backed
 last_verified: 2026-12-05
+authority_sources:
+- https://tutankhamun.griffith.ox.ac.uk/object-records/91
+- https://www-griffith.ames.ox.ac.uk/gri/carter/091-c091-01.html
+translation_note: 牛津大学格里菲斯研究所所藏卡特发掘档案第 91 号编为 Throne (or ceremonial chair)。这是发掘编目名，现有材料未给出器物的古埃及语原题。
 ---
 
 ## 描述
