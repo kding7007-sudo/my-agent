@@ -1,0 +1,45 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:16:23+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:16:23+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:16:23+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-brahmi-script"
+    },
+    {
+      "at": "2026-12-05T11:16:23+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-kharosthi-script"
+    },
+    {
+      "at": "2026-12-05T11:16:23+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-devanagari"
+    },
+    {
+      "at": "2026-12-05T11:16:23+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:16:23+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-brahmi-script",
+    "ev-design-history-kharosthi-script",
+    "ev-design-history-devanagari"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:78a40ccac57daca014776c840de48a14e3c62d41d4d3990e8781b54d338e8cab"
+}

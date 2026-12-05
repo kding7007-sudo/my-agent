@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 69
+total: 72
 index:
 - slug: persons/al-jazari
   type: persons
@@ -133,6 +133,12 @@ index:
   title: '"布勒镶嵌（Boulle marquetry）"'
   name_original: ''
   language_original: ''
+- slug: terms/brahmi-script
+  type: terms
+  name_en: '"Brahmi script"'
+  title: '"婆罗米文（Brahmi script）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/caravel
   type: terms
   name_en: '"Caravel"'
@@ -143,6 +149,12 @@ index:
   type: terms
   name_en: cuneiform
   title: 楔形文字（cuneiform）
+  name_original: ''
+  language_original: ''
+- slug: terms/devanagari
+  type: terms
+  name_en: '"Devanagari script"'
+  title: '"天城文（Devanagari script）"'
   name_original: ''
   language_original: ''
 - slug: terms/ding-ware
@@ -173,6 +185,12 @@ index:
   type: terms
   name_en: '"Katakana"'
   title: '"片假名（Katakana）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/kharosthi-script
+  type: terms
+  name_en: '"Kharoshthi script"'
+  title: '"佉卢文（Kharoshthi script）"'
   name_original: ''
   language_original: ''
 - slug: terms/longquan-celadon

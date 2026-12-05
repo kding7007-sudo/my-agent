@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:11:43",
+  "timestamp": "2026-12-05T19:16:33",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 74,
+    "total_units": 77,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -28,14 +28,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 74,
+    "total_units": 77,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 74,
+    "units_missing_any_assignment": 77,
     "field_coverage": {
-      "primary_domain": "0/74",
-      "primary_dimension": "0/74",
-      "primary_theme": "0/74",
-      "topic_memberships": "0/74"
+      "primary_domain": "0/77",
+      "primary_dimension": "0/77",
+      "primary_theme": "0/77",
+      "topic_memberships": "0/77"
     }
   },
   "counts_by_type": {
@@ -50,7 +50,7 @@
     "works": 5,
     "publications": 4,
     "archives": 1,
-    "terms": 17,
+    "terms": 20,
     "notions": 1,
     "events": 1,
     "procedures": 4
@@ -106,10 +106,13 @@
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/terms/boulle-marquetry.md",
+      "04-knowledge/units/terms/brahmi-script.md",
       "04-knowledge/units/terms/caravel.md",
+      "04-knowledge/units/terms/devanagari.md",
       "04-knowledge/units/terms/ding-ware.md",
       "04-knowledge/units/terms/hiragana.md",
       "04-knowledge/units/terms/katakana.md",
+      "04-knowledge/units/terms/kharosthi-script.md",
       "04-knowledge/units/terms/longquan-celadon.md",
       "04-knowledge/units/terms/tughra.md",
       "04-knowledge/units/procedures/movable-type-printing.md",
@@ -169,13 +172,16 @@
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/terms/acheulean-handaxe.md",
       "04-knowledge/units/terms/boulle-marquetry.md",
+      "04-knowledge/units/terms/brahmi-script.md",
       "04-knowledge/units/terms/caravel.md",
       "04-knowledge/units/terms/cuneiform.md",
+      "04-knowledge/units/terms/devanagari.md",
       "04-knowledge/units/terms/ding-ware.md",
       "04-knowledge/units/terms/hieroglyphs.md",
       "04-knowledge/units/terms/hiragana.md",
       "04-knowledge/units/terms/kamares-ware.md",
       "04-knowledge/units/terms/katakana.md",
+      "04-knowledge/units/terms/kharosthi-script.md",
       "04-knowledge/units/terms/longquan-celadon.md",
       "04-knowledge/units/terms/phoenician-alphabet.md",
       "04-knowledge/units/terms/prehistoric.md",
@@ -238,8 +244,8 @@
       "tags": 1
     },
     "terms": {
-      "sub_type": 7,
-      "tags": 17
+      "sub_type": 10,
+      "tags": 20
     },
     "notions": {
       "sub_type": 0,
@@ -319,9 +325,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 74,
+    "sources_with_evidence_ref": 77,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 74,
+    "evidence_ref_resolvable": 77,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -520,11 +526,11 @@
       }
     },
     "terms": {
-      "total": 17,
+      "total": 20,
       "coverage": {
-        "term_original": "10/17",
-        "term_zh": "10/17",
-        "academic_translation_status": "0/17"
+        "term_original": "10/20",
+        "term_zh": "10/20",
+        "academic_translation_status": "0/20"
       }
     },
     "notions": {
@@ -539,9 +545,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 69,
-    "indexed": 69,
-    "declared_total": 69,
+    "expected": 72,
+    "indexed": 72,
+    "declared_total": 72,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -566,8 +572,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 127,
-    "r1_provenance": 127,
+    "files": 129,
+    "r1_provenance": 129,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -591,12 +597,12 @@
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 50,
+    "total": 49,
     "disambiguation": 15,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
-    "recommended_fields": 5,
+    "recommended_fields": 4,
     "hierarchy_assignment": 0
   },
   "evidence_quality": {
@@ -610,25 +616,25 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 74,
+    "total_units": 77,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 73
+      "single_source": 76
     },
     "confidence_distribution": {
-      "low": 51,
+      "low": 54,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 74
+      "tentative": 77
     },
     "evidence_status_distribution": {
-      "partially_verified": 45,
+      "partially_verified": 48,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 53,
+      "count": 56,
       "sample": [
         "archives/book-of-kells.md",
         "buildings/khajuraho-temples.md",
@@ -658,18 +664,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 1041,
+      "total": 1038,
       "by_origin_type": {
-        "source": 1041
+        "source": 1038
       },
       "by_candidate_type": {
         "claim": 61,
-        "unit": 980
+        "unit": 977
       },
       "by_state": {
         "approved": 7,
-        "needs_evidence": 49,
-        "ready_for_review": 985
+        "needs_evidence": 48,
+        "ready_for_review": 983
       }
     },
     "candidate_inventory": {
@@ -684,32 +690,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 55,
+        "applied": 58,
         "approved": 7,
-        "needs_evidence": 49,
+        "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 985
+        "ready_for_review": 983
       },
       "by_lifecycle_class": {
-        "active": 1041,
-        "terminal": 68
+        "active": 1038,
+        "terminal": 71
       }
     },
     "research_debt": {
-      "single_source_units": 73,
-      "tentative_units": 74,
-      "low_confidence_units": 51,
-      "candidates_needing_evidence": 49,
-      "units_missing_hierarchy_assignment": 74
+      "single_source_units": 76,
+      "tentative_units": 77,
+      "low_confidence_units": 54,
+      "candidates_needing_evidence": 48,
+      "units_missing_hierarchy_assignment": 77
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 119,
+    "empty_frontmatter_values": 125,
     "missing_sections": 0,
-    "bilingual_description_unverified": 64,
+    "bilingual_description_unverified": 67,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -721,7 +727,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 74,
-    "total_findings": 183
+    "total_files": 77,
+    "total_findings": 192
   }
 }
