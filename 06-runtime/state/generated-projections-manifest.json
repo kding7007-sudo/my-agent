@@ -156,7 +156,7 @@
           "06-runtime/automation/**/*"
         ],
         "files": 21,
-        "digest": "sha256:f664a76e33f55db534d02fe3209437408b432439d5c32ae35f2b39a8bcab31c8"
+        "digest": "sha256:7ed377012e5af35f48d31782a7a9d41e316713e9960ce88e9f9c9df9b360a254"
       },
       "outputs": {
         "06-runtime/automation/index.md": "sha256:9c66f2ee84aec0c02b535c923b190544c9fa5319b9ae8b27ae433fda54cec576"
