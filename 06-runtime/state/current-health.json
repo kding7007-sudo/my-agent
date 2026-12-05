@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T18:52:26",
+  "timestamp": "2026-12-05T18:54:32",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 48,
+    "total_units": 51,
     "type_coverage": "14/15",
     "base_type_coverage": "14/15",
     "structure_node_coverage": "0/4",
@@ -28,14 +28,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 48,
+    "total_units": 51,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 48,
+    "units_missing_any_assignment": 51,
     "field_coverage": {
-      "primary_domain": "0/48",
-      "primary_dimension": "0/48",
-      "primary_theme": "0/48",
-      "topic_memberships": "0/48"
+      "primary_domain": "0/51",
+      "primary_dimension": "0/51",
+      "primary_theme": "0/51",
+      "topic_memberships": "0/51"
     }
   },
   "counts_by_type": {
@@ -44,11 +44,11 @@
     "institutions": 0,
     "polities": 1,
     "civilizations": 3,
-    "cultures": 8,
+    "cultures": 9,
     "places": 1,
     "buildings": 1,
     "works": 4,
-    "publications": 2,
+    "publications": 4,
     "archives": 1,
     "terms": 12,
     "notions": 1,
@@ -77,6 +77,7 @@
       "04-knowledge/units/persons/nicolas-jenson.md",
       "04-knowledge/units/families/banu-musa.md",
       "04-knowledge/units/cultures/dorset-culture.md",
+      "04-knowledge/units/cultures/moche-culture.md",
       "04-knowledge/units/cultures/nok-culture.md",
       "04-knowledge/units/places/igbo-ukwu.md",
       "04-knowledge/units/buildings/khajuraho-temples.md",
@@ -85,6 +86,8 @@
       "04-knowledge/units/works/terracotta-army.md",
       "04-knowledge/units/publications/al-jazari-book-of-knowledge.md",
       "04-knowledge/units/publications/nuremberg-chronicle.md",
+      "04-knowledge/units/publications/pillow-book.md",
+      "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/terms/caravel.md",
       "04-knowledge/units/terms/tughra.md"
@@ -109,6 +112,7 @@
       "04-knowledge/units/cultures/aurignacian-culture.md",
       "04-knowledge/units/cultures/dorset-culture.md",
       "04-knowledge/units/cultures/jomon-culture.md",
+      "04-knowledge/units/cultures/moche-culture.md",
       "04-knowledge/units/cultures/mousterian-culture.md",
       "04-knowledge/units/cultures/nok-culture.md",
       "04-knowledge/units/cultures/oldowan-culture.md",
@@ -121,6 +125,8 @@
       "04-knowledge/units/works/tutankhamun-throne.md",
       "04-knowledge/units/publications/al-jazari-book-of-knowledge.md",
       "04-knowledge/units/publications/nuremberg-chronicle.md",
+      "04-knowledge/units/publications/pillow-book.md",
+      "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/terms/acheulean-handaxe.md",
       "04-knowledge/units/terms/caravel.md",
@@ -158,8 +164,8 @@
       "tags": 3
     },
     "cultures": {
-      "sub_type": 2,
-      "tags": 8
+      "sub_type": 3,
+      "tags": 9
     },
     "places": {
       "sub_type": 1,
@@ -174,8 +180,8 @@
       "tags": 4
     },
     "publications": {
-      "sub_type": 2,
-      "tags": 2
+      "sub_type": 4,
+      "tags": 4
     },
     "archives": {
       "sub_type": 1,
@@ -263,9 +269,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 48,
+    "sources_with_evidence_ref": 51,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 48,
+    "evidence_ref_resolvable": 51,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -422,12 +428,12 @@
       }
     },
     "cultures": {
-      "total": 8,
+      "total": 9,
       "coverage": {
-        "name_original": "5/8",
-        "language_original": "5/8",
-        "name_zh": "6/8",
-        "translation_status": "0/8"
+        "name_original": "5/9",
+        "language_original": "5/9",
+        "name_zh": "6/9",
+        "translation_status": "0/9"
       }
     },
     "buildings": {
@@ -448,11 +454,11 @@
       }
     },
     "publications": {
-      "total": 2,
+      "total": 4,
       "coverage": {
-        "title_original": "0/2",
-        "title_original_language": "0/2",
-        "title_zh": "2/2"
+        "title_original": "0/4",
+        "title_original_language": "0/4",
+        "title_zh": "4/4"
       }
     },
     "archives": {
@@ -483,9 +489,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 45,
-    "indexed": 45,
-    "declared_total": 45,
+    "expected": 48,
+    "indexed": 48,
+    "declared_total": 48,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -510,8 +516,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 111,
-    "r1_provenance": 111,
+    "files": 113,
+    "r1_provenance": 113,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -554,25 +560,25 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 48,
+    "total_units": 51,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 47
+      "single_source": 50
     },
     "confidence_distribution": {
-      "low": 25,
+      "low": 28,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 48
+      "tentative": 51
     },
     "evidence_status_distribution": {
-      "partially_verified": 19,
+      "partially_verified": 22,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 27,
+      "count": 30,
       "sample": [
         "archives/book-of-kells.md",
         "buildings/khajuraho-temples.md",
@@ -580,6 +586,7 @@
         "cultures/aurignacian-culture.md",
         "cultures/dorset-culture.md",
         "cultures/jomon-culture.md",
+        "cultures/moche-culture.md",
         "cultures/nok-culture.md",
         "families/banu-musa.md",
         "persons/bi-sheng.md",
@@ -591,29 +598,28 @@
         "places/igbo-ukwu.md",
         "publications/al-jazari-book-of-knowledge.md",
         "publications/nuremberg-chronicle.md",
+        "publications/pillow-book.md",
+        "publications/tale-of-genji.md",
         "terms/caravel.md",
         "terms/kamares-ware.md",
         "terms/rock-art.md",
         "terms/sickle.md",
-        "terms/tughra.md",
-        "terms/uruk-beveled-rim-bowls.md",
-        "works/diamond-sutra-868.md",
-        "works/hypnerotomachia-poliphili.md"
+        "terms/tughra.md"
       ]
     },
     "candidate_debt": {
-      "total": 1067,
+      "total": 1064,
       "by_origin_type": {
-        "source": 1067
+        "source": 1064
       },
       "by_candidate_type": {
         "claim": 61,
-        "unit": 1006
+        "unit": 1003
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 50,
-        "ready_for_review": 1010
+        "ready_for_review": 1007
       }
     },
     "candidate_inventory": {
@@ -628,32 +634,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 29,
+        "applied": 32,
         "approved": 7,
         "needs_evidence": 50,
         "no_delta": 13,
-        "ready_for_review": 1010
+        "ready_for_review": 1007
       },
       "by_lifecycle_class": {
-        "active": 1067,
-        "terminal": 42
+        "active": 1064,
+        "terminal": 45
       }
     },
     "research_debt": {
-      "single_source_units": 47,
-      "tentative_units": 48,
-      "low_confidence_units": 25,
+      "single_source_units": 50,
+      "tentative_units": 51,
+      "low_confidence_units": 28,
       "candidates_needing_evidence": 50,
-      "units_missing_hierarchy_assignment": 48
+      "units_missing_hierarchy_assignment": 51
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 67,
+    "empty_frontmatter_values": 73,
     "missing_sections": 0,
-    "bilingual_description_unverified": 38,
+    "bilingual_description_unverified": 41,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -665,7 +671,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 48,
-    "total_findings": 105
+    "total_files": 51,
+    "total_findings": 114
   }
 }

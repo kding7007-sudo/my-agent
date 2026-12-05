@@ -1,0 +1,51 @@
+{
+  "batch_id": "design-history-ch6-supplement-review",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T10:54:23+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T10:54:23+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T10:54:23+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-tale-of-genji"
+    },
+    {
+      "at": "2026-12-05T10:54:23+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-pillow-book"
+    },
+    {
+      "at": "2026-12-05T10:54:23+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-moche-culture"
+    },
+    {
+      "at": "2026-12-05T10:54:23+00:00",
+      "event": "item_processed",
+      "item_id": "ev-design-history-pillow-book-movable-type"
+    },
+    {
+      "at": "2026-12-05T10:54:23+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T10:54:23+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "ev-design-history-tale-of-genji",
+    "ev-design-history-pillow-book",
+    "ev-design-history-moche-culture",
+    "ev-design-history-pillow-book-movable-type"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:9da93764e796f5bb550bc60a09d56a1e92bd3d974f45056132c478fae85c5688"
+}

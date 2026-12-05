@@ -1,5 +1,5 @@
 generated: '2026-12-05'
-total: 45
+total: 48
 index:
 - slug: persons/bi-sheng
   type: persons
@@ -157,6 +157,18 @@ index:
   title: '"《纽伦堡编年史》1493 年拉丁文版（Nuremberg Chronicle (1493 Latin edition)）"'
   name_original: ''
   language_original: ''
+- slug: publications/pillow-book
+  type: publications
+  name_en: '"The Pillow Book"'
+  title: '"《枕草子》（The Pillow Book）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/tale-of-genji
+  type: publications
+  name_en: '"The Tale of Genji"'
+  title: '"《源氏物语》（The Tale of Genji）"'
+  name_original: ''
+  language_original: ''
 - slug: archives/book-of-kells
   type: archives
   name_en: '"Book of Kells"'
@@ -235,6 +247,12 @@ index:
   title: 绳文文化（Jomon culture）
   name_original: 縄文文化
   language_original: ja
+- slug: cultures/moche-culture
+  type: cultures
+  name_en: '"Moche culture"'
+  title: '"莫切文化（Moche culture）"'
+  name_original: ''
+  language_original: ''
 - slug: cultures/mousterian-culture
   type: cultures
   name_en: Mousterian
