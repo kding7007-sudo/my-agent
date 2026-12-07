@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:22:38",
+  "timestamp": "2026-12-08T00:24:54",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 315,
+    "total_units": 319,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,14 +29,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 315,
+    "total_units": 319,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 315,
+    "units_missing_any_assignment": 319,
     "field_coverage": {
-      "primary_domain": "0/315",
-      "primary_dimension": "0/315",
-      "primary_theme": "0/315",
-      "topic_memberships": "0/315"
+      "primary_domain": "0/319",
+      "primary_dimension": "0/319",
+      "primary_theme": "0/319",
+      "topic_memberships": "0/319"
     }
   },
   "counts_by_type": {
@@ -48,10 +48,10 @@
     "cultures": 13,
     "places": 5,
     "buildings": 9,
-    "works": 28,
-    "publications": 34,
+    "works": 29,
+    "publications": 36,
     "archives": 7,
-    "terms": 81,
+    "terms": 82,
     "notions": 1,
     "events": 1,
     "procedures": 8
@@ -230,6 +230,7 @@
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/rocket-locomotive.md",
       "04-knowledge/units/works/spinning-jenny.md",
+      "04-knowledge/units/works/stanhope-press.md",
       "04-knowledge/units/works/terracotta-army.md",
       "04-knowledge/units/works/throne-of-dagobert.md",
       "04-knowledge/units/works/verrocchio-bronze-candelabrum.md",
@@ -246,6 +247,7 @@
       "04-knowledge/units/publications/commercial-political-atlas.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
       "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
+      "04-knowledge/units/publications/dunlap-arts-of-design.md",
       "04-knowledge/units/publications/fournier-manuel-typographique.md",
       "04-knowledge/units/publications/great-instauration.md",
       "04-knowledge/units/publications/hepplewhite-guide.md",
@@ -263,6 +265,7 @@
       "04-knowledge/units/publications/sheraton-drawing-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
+      "04-knowledge/units/publications/us-patent-act-1790.md",
       "04-knowledge/units/publications/vedomosti.md",
       "04-knowledge/units/publications/wealth-of-nations.md",
       "04-knowledge/units/publications/william-caslon-specimen-1734.md",
@@ -283,6 +286,7 @@
       "04-knowledge/units/terms/blue-and-white-porcelain.md",
       "04-knowledge/units/terms/boulle-marquetry.md",
       "04-knowledge/units/terms/brahmi-script.md",
+      "04-knowledge/units/terms/braille.md",
       "04-knowledge/units/terms/calico.md",
       "04-knowledge/units/terms/caravel.md",
       "04-knowledge/units/terms/carolingian-minuscule.md",
@@ -532,6 +536,7 @@
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/rocket-locomotive.md",
       "04-knowledge/units/works/spinning-jenny.md",
+      "04-knowledge/units/works/stanhope-press.md",
       "04-knowledge/units/works/terracotta-army.md",
       "04-knowledge/units/works/throne-of-dagobert.md",
       "04-knowledge/units/works/tutankhamun-throne.md",
@@ -549,6 +554,7 @@
       "04-knowledge/units/publications/commercial-political-atlas.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
       "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
+      "04-knowledge/units/publications/dunlap-arts-of-design.md",
       "04-knowledge/units/publications/fournier-manuel-typographique.md",
       "04-knowledge/units/publications/great-instauration.md",
       "04-knowledge/units/publications/hepplewhite-guide.md",
@@ -566,6 +572,7 @@
       "04-knowledge/units/publications/sheraton-drawing-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
+      "04-knowledge/units/publications/us-patent-act-1790.md",
       "04-knowledge/units/publications/vedomosti.md",
       "04-knowledge/units/publications/wealth-of-nations.md",
       "04-knowledge/units/publications/william-caslon-specimen-1734.md",
@@ -587,6 +594,7 @@
       "04-knowledge/units/terms/blue-and-white-porcelain.md",
       "04-knowledge/units/terms/boulle-marquetry.md",
       "04-knowledge/units/terms/brahmi-script.md",
+      "04-knowledge/units/terms/braille.md",
       "04-knowledge/units/terms/calico.md",
       "04-knowledge/units/terms/caravel.md",
       "04-knowledge/units/terms/carolingian-minuscule.md",
@@ -704,20 +712,20 @@
       "tags": 9
     },
     "works": {
-      "sub_type": 27,
-      "tags": 28
+      "sub_type": 28,
+      "tags": 29
     },
     "publications": {
-      "sub_type": 34,
-      "tags": 34
+      "sub_type": 36,
+      "tags": 36
     },
     "archives": {
       "sub_type": 7,
       "tags": 7
     },
     "terms": {
-      "sub_type": 71,
-      "tags": 81
+      "sub_type": 72,
+      "tags": 82
     },
     "notions": {
       "sub_type": 0,
@@ -797,9 +805,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 315,
+    "sources_with_evidence_ref": 319,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 315,
+    "evidence_ref_resolvable": 319,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -828,7 +836,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 123,
+      "count": 127,
       "files": [
         "04-knowledge/units/persons/abraham-darby.md",
         "04-knowledge/units/persons/antonio-de-espinosa.md",
@@ -900,12 +908,14 @@
         "04-knowledge/units/works/mechanical-reaper.md",
         "04-knowledge/units/works/rocket-locomotive.md",
         "04-knowledge/units/works/spinning-jenny.md",
+        "04-knowledge/units/works/stanhope-press.md",
         "04-knowledge/units/publications/bodoni-manuale-tipografico.md",
         "04-knowledge/units/publications/book-in-japan-kornicki.md",
         "04-knowledge/units/publications/boston-news-letter.md",
         "04-knowledge/units/publications/cabinet-makers-director.md",
         "04-knowledge/units/publications/commercial-political-atlas.md",
         "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
+        "04-knowledge/units/publications/dunlap-arts-of-design.md",
         "04-knowledge/units/publications/fournier-manuel-typographique.md",
         "04-knowledge/units/publications/hepplewhite-guide.md",
         "04-knowledge/units/publications/history-of-british-birds.md",
@@ -915,6 +925,7 @@
         "04-knowledge/units/publications/pennsylvania-gazette.md",
         "04-knowledge/units/publications/printing-in-the-americas.md",
         "04-knowledge/units/publications/sheraton-drawing-book.md",
+        "04-knowledge/units/publications/us-patent-act-1790.md",
         "04-knowledge/units/publications/vedomosti.md",
         "04-knowledge/units/publications/wealth-of-nations.md",
         "04-knowledge/units/publications/william-caslon-specimen-1734.md",
@@ -929,6 +940,7 @@
         "04-knowledge/units/terms/biedermeier.md",
         "04-knowledge/units/terms/birchbark-canoe.md",
         "04-knowledge/units/terms/blue-and-white-porcelain.md",
+        "04-knowledge/units/terms/braille.md",
         "04-knowledge/units/terms/calico.md",
         "04-knowledge/units/terms/caslon-type.md",
         "04-knowledge/units/terms/hangul.md",
@@ -1098,19 +1110,19 @@
       }
     },
     "works": {
-      "total": 28,
+      "total": 29,
       "coverage": {
-        "title_original": "0/28",
-        "title_original_language": "0/28",
-        "title_zh": "28/28"
+        "title_original": "0/29",
+        "title_original_language": "0/29",
+        "title_zh": "29/29"
       }
     },
     "publications": {
-      "total": 34,
+      "total": 36,
       "coverage": {
-        "title_original": "0/34",
-        "title_original_language": "0/34",
-        "title_zh": "34/34"
+        "title_original": "0/36",
+        "title_original_language": "0/36",
+        "title_zh": "36/36"
       }
     },
     "archives": {
@@ -1122,11 +1134,11 @@
       }
     },
     "terms": {
-      "total": 81,
+      "total": 82,
       "coverage": {
-        "term_original": "10/81",
-        "term_zh": "10/81",
-        "academic_translation_status": "0/81"
+        "term_original": "10/82",
+        "term_zh": "10/82",
+        "academic_translation_status": "0/82"
       }
     },
     "notions": {
@@ -1141,9 +1153,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 306,
-    "indexed": 306,
-    "declared_total": 306,
+    "expected": 310,
+    "indexed": 310,
+    "declared_total": 310,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1212,26 +1224,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 315,
+    "total_units": 319,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 314
+      "single_source": 318
     },
     "confidence_distribution": {
-      "low": 292,
+      "low": 296,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 315
+      "tentative": 319
     },
     "evidence_status_distribution": {
-      "missing": 123,
+      "missing": 127,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 294,
+      "count": 298,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1261,19 +1273,19 @@
       ]
     },
     "candidate_debt": {
-      "total": 793,
+      "total": 789,
       "by_origin_type": {
-        "source": 793
+        "source": 789
       },
       "by_candidate_type": {
         "claim": 51,
-        "unit": 742
+        "unit": 738
       },
       "by_state": {
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
-        "ready_for_review": 738
+        "ready_for_review": 734
       }
     },
     "candidate_inventory": {
@@ -1289,33 +1301,33 @@
         "unit": 1030
       },
       "by_state": {
-        "applied": 305,
+        "applied": 309,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
         "no_delta": 16,
-        "ready_for_review": 738
+        "ready_for_review": 734
       },
       "by_lifecycle_class": {
-        "active": 793,
-        "terminal": 321
+        "active": 789,
+        "terminal": 325
       }
     },
     "research_debt": {
-      "single_source_units": 314,
-      "tentative_units": 315,
-      "low_confidence_units": 292,
+      "single_source_units": 318,
+      "tentative_units": 319,
+      "low_confidence_units": 296,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 315
+      "units_missing_hierarchy_assignment": 319
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 596,
+    "empty_frontmatter_values": 604,
     "missing_sections": 0,
-    "bilingual_description_unverified": 305,
+    "bilingual_description_unverified": 309,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1327,7 +1339,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 315,
-    "total_findings": 901
+    "total_files": 319,
+    "total_findings": 913
   }
 }

@@ -1,5 +1,5 @@
 generated: '2026-12-08'
-total: 306
+total: 310
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -625,6 +625,12 @@ index:
   title: '"婆罗米文（Brahmi script）"'
   name_original: ''
   language_original: ''
+- slug: terms/braille
+  type: terms
+  name_en: '"Braille"'
+  title: '"布莱叶盲文（Braille）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/calico
   type: terms
   name_en: '"Calico"'
@@ -1135,6 +1141,12 @@ index:
   title: '"《基督教教义与教理问答》（利马，1584 年）（Doctrina christiana y catecismo (Lima, 1584)）"'
   name_original: ''
   language_original: ''
+- slug: publications/dunlap-arts-of-design
+  type: publications
+  name_en: '"History of the Rise and Progress of the Arts of Design in the United States"'
+  title: '"《美国设计艺术的兴起与发展史》（History of the Rise and Progress of the Arts of Design in the United States）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/fournier-manuel-typographique
   type: publications
   name_en: '"Manuel typographique (Fournier)"'
@@ -1235,6 +1247,12 @@ index:
   type: publications
   name_en: '"Ten Thousand Things: Module and Mass Production in Chinese Art"'
   title: '"《万物：中国艺术中的模件化和规模化生产》（Ten Thousand Things: Module and Mass Production in Chinese Art）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/us-patent-act-1790
+  type: publications
+  name_en: '"United States Patent Act of 1790"'
+  title: '"美国 1790 年《专利法》（United States Patent Act of 1790）"'
   name_original: ''
   language_original: ''
 - slug: publications/vedomosti
@@ -1445,6 +1463,12 @@ index:
   type: works
   name_en: '"Spinning jenny"'
   title: '"珍妮纺纱机（Spinning jenny）"'
+  name_original: ''
+  language_original: ''
+- slug: works/stanhope-press
+  type: works
+  name_en: '"Stanhope press"'
+  title: '"斯坦霍普印刷机（Stanhope press）"'
   name_original: ''
   language_original: ''
 - slug: works/terracotta-army
