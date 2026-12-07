@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 198
+total: 202
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -379,6 +379,18 @@ index:
   title: '"阿尔巴雷洛罐（Albarello）"'
   name_original: ''
   language_original: ''
+- slug: terms/asante-goldweights
+  type: terms
+  name_en: '"Asante goldweights"'
+  title: '"阿桑特金尘砝码（Asante goldweights）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/asipim-chair
+  type: terms
+  name_en: '"Asipim chair"'
+  title: '"阿桑特 Asipim 座椅（Asipim chair）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/birchbark-canoe
   type: terms
   name_en: '"Birchbark canoe"'
@@ -593,6 +605,12 @@ index:
   type: terms
   name_en: '"Nonsuch chest"'
   title: '"无双式镶嵌箱（Nonsuch chest）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/official-hat-chair
+  type: terms
+  name_en: '"Official''s hat chair"'
+  title: '"官帽椅（Official''s hat chair）"'
   name_original: ''
   language_original: ''
 - slug: terms/phoenician-alphabet
@@ -893,6 +911,12 @@ index:
   type: works
   name_en: '"Jikji (1377 printing)"'
   title: '"1377 年《直指》印本（Jikji (1377 printing)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/join-or-die
+  type: works
+  name_en: '"Join or Die"'
+  title: '"《加入或灭亡》木刻（Join or Die）"'
   name_original: ''
   language_original: ''
 - slug: works/plantin-polyglot-bible
