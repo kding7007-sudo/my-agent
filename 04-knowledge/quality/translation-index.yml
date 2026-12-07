@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 229
+total: 232
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -721,6 +721,12 @@ index:
   title: '"乐烧茶碗（Raku tea ware）"'
   name_original: ''
   language_original: ''
+- slug: terms/red-seal-ships
+  type: terms
+  name_en: '"Red-seal ships"'
+  title: '"朱印船（Red-seal ships）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/rock-art
   type: terms
   name_en: rock art
@@ -749,6 +755,12 @@ index:
   type: terms
   name_en: '"Scriptorium"'
   title: '"书写室（Scriptorium）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/seto-ware
+  type: terms
+  name_en: '"Seto ware"'
+  title: '"濑户烧（Seto ware）"'
   name_original: ''
   language_original: ''
 - slug: terms/sickle
@@ -785,6 +797,12 @@ index:
   type: terms
   name_en: '"Tughra"'
   title: '"图格拉（Tughra）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/ukiyo-e
+  type: terms
+  name_en: '"Ukiyo-e"'
+  title: '"浮世绘（Ukiyo-e）"'
   name_original: ''
   language_original: ''
 - slug: terms/urpu

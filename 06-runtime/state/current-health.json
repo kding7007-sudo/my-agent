@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T22:12:16",
+  "timestamp": "2026-12-07T22:14:31",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 236,
+    "total_units": 239,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,14 +29,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 236,
+    "total_units": 239,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 236,
+    "units_missing_any_assignment": 239,
     "field_coverage": {
-      "primary_domain": "0/236",
-      "primary_dimension": "0/236",
-      "primary_theme": "0/236",
-      "topic_memberships": "0/236"
+      "primary_domain": "0/239",
+      "primary_dimension": "0/239",
+      "primary_theme": "0/239",
+      "topic_memberships": "0/239"
     }
   },
   "counts_by_type": {
@@ -51,7 +51,7 @@
     "works": 16,
     "publications": 20,
     "archives": 7,
-    "terms": 64,
+    "terms": 67,
     "notions": 1,
     "events": 1,
     "procedures": 6
@@ -259,14 +259,17 @@
       "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
+      "04-knowledge/units/terms/red-seal-ships.md",
       "04-knowledge/units/terms/romain-du-roi.md",
       "04-knowledge/units/terms/roman-printing-type.md",
       "04-knowledge/units/terms/saz-decoration.md",
       "04-knowledge/units/terms/scriptorium.md",
+      "04-knowledge/units/terms/seto-ware.md",
       "04-knowledge/units/terms/suleymaniye-brazier.md",
       "04-knowledge/units/terms/textura.md",
       "04-knowledge/units/terms/tifinagh.md",
       "04-knowledge/units/terms/tughra.md",
+      "04-knowledge/units/terms/ukiyo-e.md",
       "04-knowledge/units/terms/urpu.md",
       "04-knowledge/units/terms/vargueno.md",
       "04-knowledge/units/terms/vishwakarma-artisans.md",
@@ -489,17 +492,20 @@
       "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
+      "04-knowledge/units/terms/red-seal-ships.md",
       "04-knowledge/units/terms/rock-art.md",
       "04-knowledge/units/terms/romain-du-roi.md",
       "04-knowledge/units/terms/roman-printing-type.md",
       "04-knowledge/units/terms/saz-decoration.md",
       "04-knowledge/units/terms/scriptorium.md",
+      "04-knowledge/units/terms/seto-ware.md",
       "04-knowledge/units/terms/sickle.md",
       "04-knowledge/units/terms/suleymaniye-brazier.md",
       "04-knowledge/units/terms/textura.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/terms/tifinagh.md",
       "04-knowledge/units/terms/tughra.md",
+      "04-knowledge/units/terms/ukiyo-e.md",
       "04-knowledge/units/terms/urpu.md",
       "04-knowledge/units/terms/uruk-beveled-rim-bowls.md",
       "04-knowledge/units/terms/vargueno.md",
@@ -560,8 +566,8 @@
       "tags": 7
     },
     "terms": {
-      "sub_type": 54,
-      "tags": 64
+      "sub_type": 57,
+      "tags": 67
     },
     "notions": {
       "sub_type": 0,
@@ -641,9 +647,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 236,
+    "sources_with_evidence_ref": 239,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 236,
+    "evidence_ref_resolvable": 239,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -672,7 +678,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 44,
+      "count": 47,
       "files": [
         "04-knowledge/units/persons/antonio-de-espinosa.md",
         "04-knowledge/units/persons/antonio-ricardo.md",
@@ -717,6 +723,9 @@
         "04-knowledge/units/terms/official-hat-chair.md",
         "04-knowledge/units/terms/quipu.md",
         "04-knowledge/units/terms/raku-ware.md",
+        "04-knowledge/units/terms/red-seal-ships.md",
+        "04-knowledge/units/terms/seto-ware.md",
+        "04-knowledge/units/terms/ukiyo-e.md",
         "04-knowledge/units/terms/urpu.md"
       ]
     },
@@ -887,11 +896,11 @@
       }
     },
     "terms": {
-      "total": 64,
+      "total": 67,
       "coverage": {
-        "term_original": "10/64",
-        "term_zh": "10/64",
-        "academic_translation_status": "0/64"
+        "term_original": "10/67",
+        "term_zh": "10/67",
+        "academic_translation_status": "0/67"
       }
     },
     "notions": {
@@ -906,9 +915,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 229,
-    "indexed": 229,
-    "declared_total": 229,
+    "expected": 232,
+    "indexed": 232,
+    "declared_total": 232,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -977,26 +986,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 236,
+    "total_units": 239,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 235
+      "single_source": 238
     },
     "confidence_distribution": {
-      "low": 213,
+      "low": 216,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 236
+      "tentative": 239
     },
     "evidence_status_distribution": {
-      "missing": 44,
+      "missing": 47,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 215,
+      "count": 218,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1026,18 +1035,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 870,
+      "total": 867,
       "by_origin_type": {
-        "source": 870
+        "source": 867
       },
       "by_candidate_type": {
         "claim": 52,
-        "unit": 818
+        "unit": 815
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 815
+        "ready_for_review": 812
       }
     },
     "candidate_inventory": {
@@ -1052,32 +1061,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 226,
+        "applied": 229,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 815
+        "ready_for_review": 812
       },
       "by_lifecycle_class": {
-        "active": 870,
-        "terminal": 239
+        "active": 867,
+        "terminal": 242
       }
     },
     "research_debt": {
-      "single_source_units": 235,
-      "tentative_units": 236,
-      "low_confidence_units": 213,
+      "single_source_units": 238,
+      "tentative_units": 239,
+      "low_confidence_units": 216,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 236
+      "units_missing_hierarchy_assignment": 239
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 440,
+    "empty_frontmatter_values": 446,
     "missing_sections": 0,
-    "bilingual_description_unverified": 226,
+    "bilingual_description_unverified": 229,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1089,7 +1098,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 236,
-    "total_findings": 666
+    "total_files": 239,
+    "total_findings": 675
   }
 }
