@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 207
+total: 212
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -47,6 +47,12 @@ index:
   type: persons
   name_en: '"Anton Koberger"'
   title: '"安东·科贝格（Anton Koberger）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/antonio-ricardo
+  type: persons
+  name_en: '"Antonio Ricardo"'
+  title: '"安东尼奥·里卡多（Antonio Ricardo）"'
   name_original: ''
   language_original: ''
 - slug: persons/benvenuto-cellini
@@ -245,6 +251,12 @@ index:
   type: persons
   name_en: '"Leonardo da Vinci"'
   title: '"列奥纳多·达·芬奇（Leonardo da Vinci）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/li-yu
+  type: persons
+  name_en: '"Li Yu"'
+  title: '"李渔（Li Yu）"'
   name_original: ''
   language_original: ''
 - slug: persons/louis-leakey
@@ -853,6 +865,12 @@ index:
   title: '"《万物：中国艺术中的模件化和规模化生产》（Ten Thousand Things: Module and Mass Production in Chinese Art）"'
   name_original: ''
   language_original: ''
+- slug: publications/xianqing-ouji
+  type: publications
+  name_en: '"Xianqing ouji"'
+  title: '"《闲情偶寄》（Xianqing ouji）"'
+  name_original: ''
+  language_original: ''
 - slug: archives/book-of-kells
   type: archives
   name_en: '"Book of Kells"'
@@ -1069,6 +1087,12 @@ index:
   title: '"镰仓幕府（Kamakura shogunate）"'
   name_original: ''
   language_original: ''
+- slug: polities/kingdom-of-benin
+  type: polities
+  name_en: '"Kingdom of Benin"'
+  title: '"贝宁王国（Kingdom of Benin）"'
+  name_original: ''
+  language_original: ''
 - slug: polities/ottoman-empire
   type: polities
   name_en: '"Ottoman Empire"'
@@ -1181,6 +1205,12 @@ index:
   type: places
   name_en: '"Igbo-Ukwu"'
   title: '"伊博乌科渥（Igbo-Ukwu）"'
+  name_original: ''
+  language_original: ''
+- slug: places/jamestown
+  type: places
+  name_en: '"Jamestown"'
+  title: '"詹姆斯敦（Jamestown）"'
   name_original: ''
   language_original: ''
 - slug: places/jingdezhen

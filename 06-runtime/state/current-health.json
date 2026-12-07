@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T21:58:06",
+  "timestamp": "2026-12-07T22:01:33",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 214,
+    "total_units": 219,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,27 +29,27 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 214,
+    "total_units": 219,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 214,
+    "units_missing_any_assignment": 219,
     "field_coverage": {
-      "primary_domain": "0/214",
-      "primary_dimension": "0/214",
-      "primary_theme": "0/214",
-      "topic_memberships": "0/214"
+      "primary_domain": "0/219",
+      "primary_dimension": "0/219",
+      "primary_theme": "0/219",
+      "topic_memberships": "0/219"
     }
   },
   "counts_by_type": {
-    "persons": 59,
+    "persons": 61,
     "families": 3,
     "institutions": 12,
-    "polities": 6,
+    "polities": 7,
     "civilizations": 3,
     "cultures": 12,
-    "places": 3,
+    "places": 4,
     "buildings": 8,
     "works": 15,
-    "publications": 17,
+    "publications": 18,
     "archives": 6,
     "terms": 62,
     "notions": 1,
@@ -78,6 +78,7 @@
       "04-knowledge/units/persons/andre-charles-boulle.md",
       "04-knowledge/units/persons/andrea-del-verrocchio.md",
       "04-knowledge/units/persons/anton-koberger.md",
+      "04-knowledge/units/persons/antonio-ricardo.md",
       "04-knowledge/units/persons/benvenuto-cellini.md",
       "04-knowledge/units/persons/bi-sheng.md",
       "04-knowledge/units/persons/charles-le-brun.md",
@@ -108,6 +109,7 @@
       "04-knowledge/units/persons/kara-memi.md",
       "04-knowledge/units/persons/leon-battista-alberti.md",
       "04-knowledge/units/persons/leonardo-da-vinci.md",
+      "04-knowledge/units/persons/li-yu.md",
       "04-knowledge/units/persons/lucas-cranach-elder.md",
       "04-knowledge/units/persons/ludovico-sforza.md",
       "04-knowledge/units/persons/mehmed-ii.md",
@@ -143,6 +145,7 @@
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/ghana-empire.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
+      "04-knowledge/units/polities/kingdom-of-benin.md",
       "04-knowledge/units/polities/ottoman-empire.md",
       "04-knowledge/units/polities/song-dynasty.md",
       "04-knowledge/units/cultures/dorset-culture.md",
@@ -152,6 +155,7 @@
       "04-knowledge/units/cultures/thule-culture.md",
       "04-knowledge/units/cultures/zapotec-culture.md",
       "04-knowledge/units/places/igbo-ukwu.md",
+      "04-knowledge/units/places/jamestown.md",
       "04-knowledge/units/places/jingdezhen.md",
       "04-knowledge/units/places/teotihuacan.md",
       "04-knowledge/units/buildings/chartres-cathedral.md",
@@ -193,6 +197,7 @@
       "04-knowledge/units/publications/printing-types-updike.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
+      "04-knowledge/units/publications/xianqing-ouji.md",
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/archives/florentine-codex.md",
       "04-knowledge/units/archives/hamzanama.md",
@@ -265,6 +270,7 @@
       "04-knowledge/units/persons/andre-charles-boulle.md",
       "04-knowledge/units/persons/andrea-del-verrocchio.md",
       "04-knowledge/units/persons/anton-koberger.md",
+      "04-knowledge/units/persons/antonio-ricardo.md",
       "04-knowledge/units/persons/benvenuto-cellini.md",
       "04-knowledge/units/persons/bi-sheng.md",
       "04-knowledge/units/persons/charles-le-brun.md",
@@ -298,6 +304,7 @@
       "04-knowledge/units/persons/kara-memi.md",
       "04-knowledge/units/persons/leon-battista-alberti.md",
       "04-knowledge/units/persons/leonardo-da-vinci.md",
+      "04-knowledge/units/persons/li-yu.md",
       "04-knowledge/units/persons/louis-leakey.md",
       "04-knowledge/units/persons/lucas-cranach-elder.md",
       "04-knowledge/units/persons/ludovico-sforza.md",
@@ -334,6 +341,7 @@
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/ghana-empire.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
+      "04-knowledge/units/polities/kingdom-of-benin.md",
       "04-knowledge/units/polities/ottoman-empire.md",
       "04-knowledge/units/polities/shang-dynasty.md",
       "04-knowledge/units/polities/song-dynasty.md",
@@ -353,6 +361,7 @@
       "04-knowledge/units/cultures/thule-culture.md",
       "04-knowledge/units/cultures/zapotec-culture.md",
       "04-knowledge/units/places/igbo-ukwu.md",
+      "04-knowledge/units/places/jamestown.md",
       "04-knowledge/units/places/jingdezhen.md",
       "04-knowledge/units/places/teotihuacan.md",
       "04-knowledge/units/buildings/chartres-cathedral.md",
@@ -395,6 +404,7 @@
       "04-knowledge/units/publications/printing-types-updike.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
+      "04-knowledge/units/publications/xianqing-ouji.md",
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/archives/florentine-codex.md",
       "04-knowledge/units/archives/hamzanama.md",
@@ -475,8 +485,8 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 55,
-      "tags": 59
+      "sub_type": 57,
+      "tags": 61
     },
     "families": {
       "sub_type": 3,
@@ -487,8 +497,8 @@
       "tags": 12
     },
     "polities": {
-      "sub_type": 5,
-      "tags": 6
+      "sub_type": 6,
+      "tags": 7
     },
     "civilizations": {
       "sub_type": 0,
@@ -499,8 +509,8 @@
       "tags": 12
     },
     "places": {
-      "sub_type": 3,
-      "tags": 3
+      "sub_type": 4,
+      "tags": 4
     },
     "buildings": {
       "sub_type": 8,
@@ -511,8 +521,8 @@
       "tags": 15
     },
     "publications": {
-      "sub_type": 17,
-      "tags": 17
+      "sub_type": 18,
+      "tags": 18
     },
     "archives": {
       "sub_type": 6,
@@ -600,9 +610,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 214,
+    "sources_with_evidence_ref": 219,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 214,
+    "evidence_ref_resolvable": 219,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -631,9 +641,13 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 22,
+      "count": 27,
       "files": [
+        "04-knowledge/units/persons/antonio-ricardo.md",
+        "04-knowledge/units/persons/li-yu.md",
         "04-knowledge/units/persons/sen-no-rikyu.md",
+        "04-knowledge/units/polities/kingdom-of-benin.md",
+        "04-knowledge/units/places/jamestown.md",
         "04-knowledge/units/places/jingdezhen.md",
         "04-knowledge/units/buildings/taj-mahal.md",
         "04-knowledge/units/works/aztec-sun-stone.md",
@@ -643,6 +657,7 @@
         "04-knowledge/units/works/join-or-die.md",
         "04-knowledge/units/publications/boston-news-letter.md",
         "04-knowledge/units/publications/molina-vocabulario.md",
+        "04-knowledge/units/publications/xianqing-ouji.md",
         "04-knowledge/units/archives/florentine-codex.md",
         "04-knowledge/units/archives/hamzanama.md",
         "04-knowledge/units/archives/nueva-coronica.md",
@@ -737,12 +752,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 59,
+      "total": 61,
       "coverage": {
-        "name_original": "4/59",
-        "language_original": "4/59",
-        "name_zh": "4/59",
-        "translation_status": "0/59"
+        "name_original": "4/61",
+        "language_original": "4/61",
+        "name_zh": "4/61",
+        "translation_status": "0/61"
       }
     },
     "families": {
@@ -764,12 +779,12 @@
       }
     },
     "polities": {
-      "total": 6,
+      "total": 7,
       "coverage": {
-        "name_original": "0/6",
-        "language_original": "0/6",
-        "name_zh": "1/6",
-        "translation_status": "0/6"
+        "name_original": "0/7",
+        "language_original": "0/7",
+        "name_zh": "1/7",
+        "translation_status": "0/7"
       }
     },
     "civilizations": {
@@ -808,11 +823,11 @@
       }
     },
     "publications": {
-      "total": 17,
+      "total": 18,
       "coverage": {
-        "title_original": "0/17",
-        "title_original_language": "0/17",
-        "title_zh": "17/17"
+        "title_original": "0/18",
+        "title_original_language": "0/18",
+        "title_zh": "18/18"
       }
     },
     "archives": {
@@ -843,9 +858,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 207,
-    "indexed": 207,
-    "declared_total": 207,
+    "expected": 212,
+    "indexed": 212,
+    "declared_total": 212,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -906,34 +921,34 @@
   "evidence_quality": {
     "score_kind": "evidence_chain_integrity",
     "max_score": 55,
-    "total": 50,
+    "total": 49,
     "evidence_ref_coverage": 20,
     "chunk_meta_completeness": 15,
     "source_hash_completeness": 10,
-    "verification_schema_coverage": 5
+    "verification_schema_coverage": 4
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 214,
+    "total_units": 219,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 213
+      "single_source": 218
     },
     "confidence_distribution": {
-      "low": 191,
+      "low": 196,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 214
+      "tentative": 219
     },
     "evidence_status_distribution": {
-      "missing": 22,
+      "missing": 27,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 193,
+      "count": 198,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -963,18 +978,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 892,
+      "total": 887,
       "by_origin_type": {
-        "source": 892
+        "source": 887
       },
       "by_candidate_type": {
         "claim": 52,
-        "unit": 840
+        "unit": 835
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 837
+        "ready_for_review": 832
       }
     },
     "candidate_inventory": {
@@ -989,32 +1004,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 204,
+        "applied": 209,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 837
+        "ready_for_review": 832
       },
       "by_lifecycle_class": {
-        "active": 892,
-        "terminal": 217
+        "active": 887,
+        "terminal": 222
       }
     },
     "research_debt": {
-      "single_source_units": 213,
-      "tentative_units": 214,
-      "low_confidence_units": 191,
+      "single_source_units": 218,
+      "tentative_units": 219,
+      "low_confidence_units": 196,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 214
+      "units_missing_hierarchy_assignment": 219
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 399,
+    "empty_frontmatter_values": 409,
     "missing_sections": 0,
-    "bilingual_description_unverified": 204,
+    "bilingual_description_unverified": 209,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1026,7 +1041,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 214,
-    "total_findings": 603
+    "total_files": 219,
+    "total_findings": 618
   }
 }
