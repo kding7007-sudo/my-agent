@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 192
+total: 195
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -721,6 +721,12 @@ index:
   title: '"《精巧装置之书》（Book of Ingenious Devices）"'
   name_original: ''
   language_original: ''
+- slug: publications/boston-news-letter
+  type: publications
+  name_en: '"The Boston News-Letter"'
+  title: '"《波士顿新闻通报》（The Boston News-Letter）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/cathedral-builders
   type: publications
   name_en: '"The Cathedral Builders"'
@@ -811,6 +817,12 @@ index:
   title: '"《哈姆扎历险记》手抄本（Hamzanama (Akbar''s manuscript)）"'
   name_original: ''
   language_original: ''
+- slug: archives/nueva-coronica
+  type: archives
+  name_en: '"El primer nueva corónica y buen gobierno"'
+  title: '"《新历史与好政府》（El primer nueva corónica y buen gobierno）"'
+  name_original: ''
+  language_original: ''
 - slug: archives/tres-riches-heures
   type: archives
   name_en: '"Très Riches Heures of the Duke of Berry"'
@@ -839,6 +851,12 @@ index:
   type: works
   name_en: '"Diamond Sutra (868 printed scroll)"'
   title: '"868 年雕版印本《金刚经》（Diamond Sutra (868 printed scroll)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/dunlap-broadside
+  type: works
+  name_en: '"Dunlap Broadside of the Declaration of Independence"'
+  title: '"《独立宣言》邓拉普单页印本（Dunlap Broadside of the Declaration of Independence）"'
   name_original: ''
   language_original: ''
 - slug: works/gutenberg-bible
