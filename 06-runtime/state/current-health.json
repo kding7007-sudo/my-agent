@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T21:47:24",
+  "timestamp": "2026-12-07T21:44:42",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 192,
+    "total_units": 199,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,14 +29,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 192,
+    "total_units": 199,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 192,
+    "units_missing_any_assignment": 199,
     "field_coverage": {
-      "primary_domain": "0/192",
-      "primary_dimension": "0/192",
-      "primary_theme": "0/192",
-      "topic_memberships": "0/192"
+      "primary_domain": "0/199",
+      "primary_dimension": "0/199",
+      "primary_theme": "0/199",
+      "topic_memberships": "0/199"
     }
   },
   "counts_by_type": {
@@ -47,11 +47,11 @@
     "civilizations": 3,
     "cultures": 12,
     "places": 2,
-    "buildings": 7,
-    "works": 10,
-    "publications": 15,
-    "archives": 3,
-    "terms": 53,
+    "buildings": 8,
+    "works": 12,
+    "publications": 16,
+    "archives": 5,
+    "terms": 54,
     "notions": 1,
     "events": 1,
     "procedures": 6
@@ -158,11 +158,14 @@
       "04-knowledge/units/buildings/khajuraho-temples.md",
       "04-knowledge/units/buildings/notre-dame-de-paris.md",
       "04-knowledge/units/buildings/sultan-ahmed-mosque.md",
+      "04-knowledge/units/buildings/taj-mahal.md",
       "04-knowledge/units/buildings/topkapi-palace.md",
+      "04-knowledge/units/works/bay-psalm-book.md",
       "04-knowledge/units/works/cellini-salt-cellar.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
       "04-knowledge/units/works/gutenberg-bible.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
+      "04-knowledge/units/works/jikji-1377.md",
       "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/terracotta-army.md",
@@ -178,12 +181,15 @@
       "04-knowledge/units/publications/great-instauration.md",
       "04-knowledge/units/publications/london-gazette.md",
       "04-knowledge/units/publications/lucas-industrial-milling.md",
+      "04-knowledge/units/publications/molina-vocabulario.md",
       "04-knowledge/units/publications/nuremberg-chronicle.md",
       "04-knowledge/units/publications/pillow-book.md",
       "04-knowledge/units/publications/printing-types-updike.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
       "04-knowledge/units/archives/book-of-kells.md",
+      "04-knowledge/units/archives/florentine-codex.md",
+      "04-knowledge/units/archives/hamzanama.md",
       "04-knowledge/units/archives/tres-riches-heures.md",
       "04-knowledge/units/archives/villard-portfolio.md",
       "04-knowledge/units/terms/albarello.md",
@@ -203,6 +209,7 @@
       "04-knowledge/units/terms/european-renaissance.md",
       "04-knowledge/units/terms/fell-types.md",
       "04-knowledge/units/terms/fluyt.md",
+      "04-knowledge/units/terms/hangul.md",
       "04-knowledge/units/terms/heavy-wheeled-plough.md",
       "04-knowledge/units/terms/heian-period.md",
       "04-knowledge/units/terms/heraldry.md",
@@ -337,11 +344,14 @@
       "04-knowledge/units/buildings/khajuraho-temples.md",
       "04-knowledge/units/buildings/notre-dame-de-paris.md",
       "04-knowledge/units/buildings/sultan-ahmed-mosque.md",
+      "04-knowledge/units/buildings/taj-mahal.md",
       "04-knowledge/units/buildings/topkapi-palace.md",
+      "04-knowledge/units/works/bay-psalm-book.md",
       "04-knowledge/units/works/cellini-salt-cellar.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
       "04-knowledge/units/works/gutenberg-bible.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
+      "04-knowledge/units/works/jikji-1377.md",
       "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/terracotta-army.md",
@@ -358,12 +368,15 @@
       "04-knowledge/units/publications/great-instauration.md",
       "04-knowledge/units/publications/london-gazette.md",
       "04-knowledge/units/publications/lucas-industrial-milling.md",
+      "04-knowledge/units/publications/molina-vocabulario.md",
       "04-knowledge/units/publications/nuremberg-chronicle.md",
       "04-knowledge/units/publications/pillow-book.md",
       "04-knowledge/units/publications/printing-types-updike.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
       "04-knowledge/units/archives/book-of-kells.md",
+      "04-knowledge/units/archives/florentine-codex.md",
+      "04-knowledge/units/archives/hamzanama.md",
       "04-knowledge/units/archives/tres-riches-heures.md",
       "04-knowledge/units/archives/villard-portfolio.md",
       "04-knowledge/units/terms/acheulean-handaxe.md",
@@ -385,6 +398,7 @@
       "04-knowledge/units/terms/european-renaissance.md",
       "04-knowledge/units/terms/fell-types.md",
       "04-knowledge/units/terms/fluyt.md",
+      "04-knowledge/units/terms/hangul.md",
       "04-knowledge/units/terms/heavy-wheeled-plough.md",
       "04-knowledge/units/terms/heian-period.md",
       "04-knowledge/units/terms/heraldry.md",
@@ -459,24 +473,24 @@
       "tags": 2
     },
     "buildings": {
-      "sub_type": 7,
-      "tags": 7
+      "sub_type": 8,
+      "tags": 8
     },
     "works": {
-      "sub_type": 9,
-      "tags": 10
+      "sub_type": 11,
+      "tags": 12
     },
     "publications": {
-      "sub_type": 15,
-      "tags": 15
+      "sub_type": 16,
+      "tags": 16
     },
     "archives": {
-      "sub_type": 3,
-      "tags": 3
+      "sub_type": 5,
+      "tags": 5
     },
     "terms": {
-      "sub_type": 43,
-      "tags": 53
+      "sub_type": 44,
+      "tags": 54
     },
     "notions": {
       "sub_type": 0,
@@ -556,9 +570,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 192,
+    "sources_with_evidence_ref": 199,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 192,
+    "evidence_ref_resolvable": 199,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -587,8 +601,16 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 0,
-      "files": []
+      "count": 7,
+      "files": [
+        "04-knowledge/units/buildings/taj-mahal.md",
+        "04-knowledge/units/works/bay-psalm-book.md",
+        "04-knowledge/units/works/jikji-1377.md",
+        "04-knowledge/units/publications/molina-vocabulario.md",
+        "04-knowledge/units/archives/florentine-codex.md",
+        "04-knowledge/units/archives/hamzanama.md",
+        "04-knowledge/units/terms/hangul.md"
+      ]
     },
     "missing_verification_level_when_not_tentative": {
       "count": 0,
@@ -724,44 +746,44 @@
       }
     },
     "buildings": {
-      "total": 7,
+      "total": 8,
       "coverage": {
-        "name_original": "0/7",
-        "language_original": "0/7",
-        "name_zh": "0/7",
-        "translation_status": "0/7"
+        "name_original": "0/8",
+        "language_original": "0/8",
+        "name_zh": "0/8",
+        "translation_status": "0/8"
       }
     },
     "works": {
-      "total": 10,
+      "total": 12,
       "coverage": {
-        "title_original": "0/10",
-        "title_original_language": "0/10",
-        "title_zh": "10/10"
+        "title_original": "0/12",
+        "title_original_language": "0/12",
+        "title_zh": "12/12"
       }
     },
     "publications": {
-      "total": 15,
+      "total": 16,
       "coverage": {
-        "title_original": "0/15",
-        "title_original_language": "0/15",
-        "title_zh": "15/15"
+        "title_original": "0/16",
+        "title_original_language": "0/16",
+        "title_zh": "16/16"
       }
     },
     "archives": {
-      "total": 3,
+      "total": 5,
       "coverage": {
-        "title_original": "0/3",
-        "title_original_language": "0/3",
-        "title_zh": "3/3"
+        "title_original": "0/5",
+        "title_original_language": "0/5",
+        "title_zh": "5/5"
       }
     },
     "terms": {
-      "total": 53,
+      "total": 54,
       "coverage": {
-        "term_original": "10/53",
-        "term_zh": "10/53",
-        "academic_translation_status": "0/53"
+        "term_original": "10/54",
+        "term_zh": "10/54",
+        "academic_translation_status": "0/54"
       }
     },
     "notions": {
@@ -776,9 +798,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 185,
-    "indexed": 185,
-    "declared_total": 185,
+    "expected": 192,
+    "indexed": 192,
+    "declared_total": 192,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -803,8 +825,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 159,
-    "r1_provenance": 159,
+    "files": 161,
+    "r1_provenance": 161,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -839,35 +861,38 @@
   "evidence_quality": {
     "score_kind": "evidence_chain_integrity",
     "max_score": 55,
-    "total": 55,
+    "total": 54,
     "evidence_ref_coverage": 20,
     "chunk_meta_completeness": 15,
     "source_hash_completeness": 10,
-    "verification_schema_coverage": 10
+    "verification_schema_coverage": 9
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 192,
+    "total_units": 199,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 191
+      "single_source": 198
     },
     "confidence_distribution": {
-      "low": 169,
+      "low": 176,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 192
+      "tentative": 199
     },
     "evidence_status_distribution": {
+      "missing": 7,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 171,
+      "count": 178,
       "sample": [
         "archives/book-of-kells.md",
+        "archives/florentine-codex.md",
+        "archives/hamzanama.md",
         "archives/tres-riches-heures.md",
         "archives/villard-portfolio.md",
         "buildings/chartres-cathedral.md",
@@ -876,6 +901,7 @@
         "buildings/khajuraho-temples.md",
         "buildings/notre-dame-de-paris.md",
         "buildings/sultan-ahmed-mosque.md",
+        "buildings/taj-mahal.md",
         "buildings/topkapi-palace.md",
         "civilizations/indus-valley-civilization.md",
         "cultures/aurignacian-culture.md",
@@ -888,25 +914,22 @@
         "cultures/zapotec-culture.md",
         "families/banu-musa.md",
         "families/medici-family.md",
-        "families/soncino-printing-family.md",
-        "institutions/aldine-press.md",
-        "institutions/benedictine-order.md",
-        "institutions/cistercian-order.md"
+        "families/soncino-printing-family.md"
       ]
     },
     "candidate_debt": {
-      "total": 914,
+      "total": 907,
       "by_origin_type": {
-        "source": 914
+        "source": 907
       },
       "by_candidate_type": {
         "claim": 52,
-        "unit": 862
+        "unit": 855
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 859
+        "ready_for_review": 852
       }
     },
     "candidate_inventory": {
@@ -921,32 +944,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 182,
+        "applied": 189,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 859
+        "ready_for_review": 852
       },
       "by_lifecycle_class": {
-        "active": 914,
-        "terminal": 195
+        "active": 907,
+        "terminal": 202
       }
     },
     "research_debt": {
-      "single_source_units": 191,
-      "tentative_units": 192,
-      "low_confidence_units": 169,
+      "single_source_units": 198,
+      "tentative_units": 199,
+      "low_confidence_units": 176,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 192
+      "units_missing_hierarchy_assignment": 199
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 355,
+    "empty_frontmatter_values": 369,
     "missing_sections": 0,
-    "bilingual_description_unverified": 182,
+    "bilingual_description_unverified": 189,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -958,7 +981,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 192,
-    "total_findings": 537
+    "total_files": 199,
+    "total_findings": 558
   }
 }

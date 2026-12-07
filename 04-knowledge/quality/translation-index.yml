@@ -1,5 +1,5 @@
-generated: '2026-12-05'
-total: 185
+generated: '2026-12-07'
+total: 192
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -481,6 +481,12 @@ index:
   title: '"荷兰弗卢特货船（Fluyt）"'
   name_original: ''
   language_original: ''
+- slug: terms/hangul
+  type: terms
+  name_en: '"Hangul"'
+  title: '"朝鲜文字（Hangul）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/heavy-wheeled-plough
   type: terms
   name_en: '"Heavy wheeled plough"'
@@ -751,6 +757,12 @@ index:
   title: '"《古代和中世纪世界的工业磨坊》（Industrial Milling in the Ancient and Medieval Worlds）"'
   name_original: ''
   language_original: ''
+- slug: publications/molina-vocabulario
+  type: publications
+  name_en: '"Vocabulario en lengua castellana y mexicana (1571)"'
+  title: '"莫利纳西班牙语—纳瓦特尔语词典（1571 年版）（Vocabulario en lengua castellana y mexicana (1571)）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/nuremberg-chronicle
   type: publications
   name_en: '"Nuremberg Chronicle (1493 Latin edition)"'
@@ -787,6 +799,18 @@ index:
   title: '"《凯尔经》（Book of Kells）"'
   name_original: ''
   language_original: ''
+- slug: archives/florentine-codex
+  type: archives
+  name_en: '"Florentine Codex"'
+  title: '"佛罗伦萨手抄本（Florentine Codex）"'
+  name_original: ''
+  language_original: ''
+- slug: archives/hamzanama
+  type: archives
+  name_en: '"Hamzanama (Akbar''s manuscript)"'
+  title: '"《哈姆扎历险记》手抄本（Hamzanama (Akbar''s manuscript)）"'
+  name_original: ''
+  language_original: ''
 - slug: archives/tres-riches-heures
   type: archives
   name_en: '"Très Riches Heures of the Duke of Berry"'
@@ -797,6 +821,12 @@ index:
   type: archives
   name_en: '"Portfolio of Villard de Honnecourt"'
   title: '"维拉尔·德·奥内库尔绘画笔记（Portfolio of Villard de Honnecourt）"'
+  name_original: ''
+  language_original: ''
+- slug: works/bay-psalm-book
+  type: works
+  name_en: '"Bay Psalm Book (1640 edition)"'
+  title: '"《海湾圣诗》（1640 年版）（Bay Psalm Book (1640 edition)）"'
   name_original: ''
   language_original: ''
 - slug: works/cellini-salt-cellar
@@ -821,6 +851,12 @@ index:
   type: works
   name_en: '"Hypnerotomachia Poliphili (1499 edition)"'
   title: '"《寻爱绮梦》1499 年印本（Hypnerotomachia Poliphili (1499 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/jikji-1377
+  type: works
+  name_en: '"Jikji (1377 printing)"'
+  title: '"1377 年《直指》印本（Jikji (1377 printing)）"'
   name_original: ''
   language_original: ''
 - slug: works/plantin-polyglot-bible
@@ -1103,6 +1139,12 @@ index:
   type: buildings
   name_en: '"Sultan Ahmed Mosque"'
   title: '"苏丹艾哈迈德清真寺（Sultan Ahmed Mosque）"'
+  name_original: ''
+  language_original: ''
+- slug: buildings/taj-mahal
+  type: buildings
+  name_en: '"Taj Mahal"'
+  title: '"泰姬陵（Taj Mahal）"'
   name_original: ''
   language_original: ''
 - slug: buildings/topkapi-palace
