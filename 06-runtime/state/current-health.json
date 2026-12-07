@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T22:05:46",
+  "timestamp": "2026-12-07T22:08:12",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 226,
+    "total_units": 229,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,18 +29,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 226,
+    "total_units": 229,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 226,
+    "units_missing_any_assignment": 229,
     "field_coverage": {
-      "primary_domain": "0/226",
-      "primary_dimension": "0/226",
-      "primary_theme": "0/226",
-      "topic_memberships": "0/226"
+      "primary_domain": "0/229",
+      "primary_dimension": "0/229",
+      "primary_theme": "0/229",
+      "topic_memberships": "0/229"
     }
   },
   "counts_by_type": {
-    "persons": 64,
+    "persons": 65,
     "families": 3,
     "institutions": 13,
     "polities": 10,
@@ -50,8 +50,8 @@
     "buildings": 8,
     "works": 15,
     "publications": 18,
-    "archives": 6,
-    "terms": 62,
+    "archives": 7,
+    "terms": 63,
     "notions": 1,
     "events": 1,
     "procedures": 6
@@ -94,6 +94,7 @@
       "04-knowledge/units/persons/geoffroy-tory.md",
       "04-knowledge/units/persons/gerrit-jensen.md",
       "04-knowledge/units/persons/giorgio-vasari.md",
+      "04-knowledge/units/persons/guaman-poma.md",
       "04-knowledge/units/persons/hans-holbein-younger.md",
       "04-knowledge/units/persons/henri-pirenne.md",
       "04-knowledge/units/persons/huai-su.md",
@@ -205,6 +206,7 @@
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/archives/florentine-codex.md",
       "04-knowledge/units/archives/hamzanama.md",
+      "04-knowledge/units/archives/mesoamerican-codices.md",
       "04-knowledge/units/archives/nueva-coronica.md",
       "04-knowledge/units/archives/tres-riches-heures.md",
       "04-knowledge/units/archives/villard-portfolio.md",
@@ -247,6 +249,7 @@
       "04-knowledge/units/terms/murano-glass.md",
       "04-knowledge/units/terms/nonesuch-chest.md",
       "04-knowledge/units/terms/official-hat-chair.md",
+      "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
       "04-knowledge/units/terms/romain-du-roi.md",
@@ -292,6 +295,7 @@
       "04-knowledge/units/persons/geoffroy-tory.md",
       "04-knowledge/units/persons/gerrit-jensen.md",
       "04-knowledge/units/persons/giorgio-vasari.md",
+      "04-knowledge/units/persons/guaman-poma.md",
       "04-knowledge/units/persons/hans-holbein-younger.md",
       "04-knowledge/units/persons/henri-pirenne.md",
       "04-knowledge/units/persons/huai-su.md",
@@ -419,6 +423,7 @@
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/archives/florentine-codex.md",
       "04-knowledge/units/archives/hamzanama.md",
+      "04-knowledge/units/archives/mesoamerican-codices.md",
       "04-knowledge/units/archives/nueva-coronica.md",
       "04-knowledge/units/archives/tres-riches-heures.md",
       "04-knowledge/units/archives/villard-portfolio.md",
@@ -467,6 +472,7 @@
       "04-knowledge/units/terms/official-hat-chair.md",
       "04-knowledge/units/terms/phoenician-alphabet.md",
       "04-knowledge/units/terms/prehistoric.md",
+      "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
       "04-knowledge/units/terms/rock-art.md",
@@ -496,8 +502,8 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 60,
-      "tags": 64
+      "sub_type": 61,
+      "tags": 65
     },
     "families": {
       "sub_type": 3,
@@ -536,12 +542,12 @@
       "tags": 18
     },
     "archives": {
-      "sub_type": 6,
-      "tags": 6
+      "sub_type": 7,
+      "tags": 7
     },
     "terms": {
-      "sub_type": 52,
-      "tags": 62
+      "sub_type": 53,
+      "tags": 63
     },
     "notions": {
       "sub_type": 0,
@@ -621,9 +627,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 226,
+    "sources_with_evidence_ref": 229,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 226,
+    "evidence_ref_resolvable": 229,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -652,10 +658,11 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 34,
+      "count": 37,
       "files": [
         "04-knowledge/units/persons/antonio-de-espinosa.md",
         "04-knowledge/units/persons/antonio-ricardo.md",
+        "04-knowledge/units/persons/guaman-poma.md",
         "04-knowledge/units/persons/juan-pablos.md",
         "04-knowledge/units/persons/li-yu.md",
         "04-knowledge/units/persons/sejong-the-great.md",
@@ -678,6 +685,7 @@
         "04-knowledge/units/publications/xianqing-ouji.md",
         "04-knowledge/units/archives/florentine-codex.md",
         "04-knowledge/units/archives/hamzanama.md",
+        "04-knowledge/units/archives/mesoamerican-codices.md",
         "04-knowledge/units/archives/nueva-coronica.md",
         "04-knowledge/units/terms/asante-goldweights.md",
         "04-knowledge/units/terms/asipim-chair.md",
@@ -686,6 +694,7 @@
         "04-knowledge/units/terms/hangul.md",
         "04-knowledge/units/terms/jamdani.md",
         "04-knowledge/units/terms/official-hat-chair.md",
+        "04-knowledge/units/terms/quipu.md",
         "04-knowledge/units/terms/raku-ware.md",
         "04-knowledge/units/terms/urpu.md"
       ]
@@ -770,12 +779,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 64,
+      "total": 65,
       "coverage": {
-        "name_original": "4/64",
-        "language_original": "4/64",
-        "name_zh": "4/64",
-        "translation_status": "0/64"
+        "name_original": "4/65",
+        "language_original": "4/65",
+        "name_zh": "4/65",
+        "translation_status": "0/65"
       }
     },
     "families": {
@@ -849,19 +858,19 @@
       }
     },
     "archives": {
-      "total": 6,
+      "total": 7,
       "coverage": {
-        "title_original": "0/6",
-        "title_original_language": "0/6",
-        "title_zh": "6/6"
+        "title_original": "0/7",
+        "title_original_language": "0/7",
+        "title_zh": "7/7"
       }
     },
     "terms": {
-      "total": 62,
+      "total": 63,
       "coverage": {
-        "term_original": "10/62",
-        "term_zh": "10/62",
-        "academic_translation_status": "0/62"
+        "term_original": "10/63",
+        "term_zh": "10/63",
+        "academic_translation_status": "0/63"
       }
     },
     "notions": {
@@ -876,9 +885,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 219,
-    "indexed": 219,
-    "declared_total": 219,
+    "expected": 222,
+    "indexed": 222,
+    "declared_total": 222,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -939,38 +948,39 @@
   "evidence_quality": {
     "score_kind": "evidence_chain_integrity",
     "max_score": 55,
-    "total": 48,
+    "total": 47,
     "evidence_ref_coverage": 20,
     "chunk_meta_completeness": 15,
     "source_hash_completeness": 10,
-    "verification_schema_coverage": 3
+    "verification_schema_coverage": 2
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 226,
+    "total_units": 229,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 225
+      "single_source": 228
     },
     "confidence_distribution": {
-      "low": 203,
+      "low": 206,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 226
+      "tentative": 229
     },
     "evidence_status_distribution": {
-      "missing": 34,
+      "missing": 37,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 205,
+      "count": 208,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
         "archives/hamzanama.md",
+        "archives/mesoamerican-codices.md",
         "archives/nueva-coronica.md",
         "archives/tres-riches-heures.md",
         "archives/villard-portfolio.md",
@@ -991,23 +1001,22 @@
         "cultures/nok-culture.md",
         "cultures/thule-culture.md",
         "cultures/zapotec-culture.md",
-        "families/banu-musa.md",
-        "families/medici-family.md"
+        "families/banu-musa.md"
       ]
     },
     "candidate_debt": {
-      "total": 880,
+      "total": 877,
       "by_origin_type": {
-        "source": 880
+        "source": 877
       },
       "by_candidate_type": {
         "claim": 52,
-        "unit": 828
+        "unit": 825
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 825
+        "ready_for_review": 822
       }
     },
     "candidate_inventory": {
@@ -1022,32 +1031,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 216,
+        "applied": 219,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 825
+        "ready_for_review": 822
       },
       "by_lifecycle_class": {
-        "active": 880,
-        "terminal": 229
+        "active": 877,
+        "terminal": 232
       }
     },
     "research_debt": {
-      "single_source_units": 225,
-      "tentative_units": 226,
-      "low_confidence_units": 203,
+      "single_source_units": 228,
+      "tentative_units": 229,
+      "low_confidence_units": 206,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 226
+      "units_missing_hierarchy_assignment": 229
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 420,
+    "empty_frontmatter_values": 426,
     "missing_sections": 0,
-    "bilingual_description_unverified": 216,
+    "bilingual_description_unverified": 219,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1059,7 +1068,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 226,
-    "total_findings": 636
+    "total_files": 229,
+    "total_findings": 645
   }
 }

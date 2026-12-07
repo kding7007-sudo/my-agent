@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 219
+total: 222
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -155,6 +155,12 @@ index:
   type: persons
   name_en: '"Giorgio Vasari"'
   title: '"乔尔乔·瓦萨里（Giorgio Vasari）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/guaman-poma
+  type: persons
+  name_en: '"Felipe Guaman Poma de Ayala"'
+  title: '"费利佩·古阿曼·波马·德·阿亚拉（Felipe Guaman Poma de Ayala）"'
   name_original: ''
   language_original: ''
 - slug: persons/hans-holbein-younger
@@ -673,6 +679,12 @@ index:
   title: 史前（prehistoric）
   name_original: ''
   language_original: ''
+- slug: terms/quipu
+  type: terms
+  name_en: '"Khipu (quipu)"'
+  title: '"安第斯结绳记事（Khipu (quipu)）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/qulliq
   type: terms
   name_en: '"Qulliq"'
@@ -905,6 +917,12 @@ index:
   type: archives
   name_en: '"Hamzanama (Akbar''s manuscript)"'
   title: '"《哈姆扎历险记》手抄本（Hamzanama (Akbar''s manuscript)）"'
+  name_original: ''
+  language_original: ''
+- slug: archives/mesoamerican-codices
+  type: archives
+  name_en: '"Indigenous Mesoamerican codices"'
+  title: '"中美洲原住民手抄本（Indigenous Mesoamerican codices）"'
   name_original: ''
   language_original: ''
 - slug: archives/nueva-coronica
