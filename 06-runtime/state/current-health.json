@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T23:48:38",
+  "timestamp": "2026-12-07T23:52:18",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 271,
+    "total_units": 275,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,18 +29,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 271,
+    "total_units": 275,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 271,
+    "units_missing_any_assignment": 275,
     "field_coverage": {
-      "primary_domain": "0/271",
-      "primary_dimension": "0/271",
-      "primary_theme": "0/271",
-      "topic_memberships": "0/271"
+      "primary_domain": "0/275",
+      "primary_dimension": "0/275",
+      "primary_theme": "0/275",
+      "topic_memberships": "0/275"
     }
   },
   "counts_by_type": {
-    "persons": 73,
+    "persons": 74,
     "families": 3,
     "institutions": 15,
     "polities": 12,
@@ -49,7 +49,7 @@
     "places": 5,
     "buildings": 9,
     "works": 20,
-    "publications": 25,
+    "publications": 28,
     "archives": 7,
     "terms": 77,
     "notions": 1,
@@ -124,6 +124,7 @@
       "04-knowledge/units/persons/nakkas-osman.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
       "04-knowledge/units/persons/peter-schoeffer.md",
+      "04-knowledge/units/persons/richard-arkwright.md",
       "04-knowledge/units/persons/richard-trevithick.md",
       "04-knowledge/units/persons/roger-bacon.md",
       "04-knowledge/units/persons/sah-kulu.md",
@@ -209,11 +210,13 @@
       "04-knowledge/units/publications/book-of-hebrew-script-yardeni.md",
       "04-knowledge/units/publications/book-of-ingenious-devices.md",
       "04-knowledge/units/publications/boston-news-letter.md",
+      "04-knowledge/units/publications/cabinet-makers-director.md",
       "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
       "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
       "04-knowledge/units/publications/great-instauration.md",
+      "04-knowledge/units/publications/hepplewhite-guide.md",
       "04-knowledge/units/publications/kanagawa-treaty.md",
       "04-knowledge/units/publications/lima-calendar-pragmatica-1584.md",
       "04-knowledge/units/publications/london-gazette.md",
@@ -224,6 +227,7 @@
       "04-knowledge/units/publications/pillow-book.md",
       "04-knowledge/units/publications/printing-in-the-americas.md",
       "04-knowledge/units/publications/printing-types-updike.md",
+      "04-knowledge/units/publications/sheraton-drawing-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
       "04-knowledge/units/publications/wealth-of-nations.md",
@@ -367,6 +371,7 @@
       "04-knowledge/units/persons/nakkas-osman.md",
       "04-knowledge/units/persons/nicolas-jenson.md",
       "04-knowledge/units/persons/peter-schoeffer.md",
+      "04-knowledge/units/persons/richard-arkwright.md",
       "04-knowledge/units/persons/richard-trevithick.md",
       "04-knowledge/units/persons/roger-bacon.md",
       "04-knowledge/units/persons/sah-kulu.md",
@@ -468,11 +473,13 @@
       "04-knowledge/units/publications/book-of-hebrew-script-yardeni.md",
       "04-knowledge/units/publications/book-of-ingenious-devices.md",
       "04-knowledge/units/publications/boston-news-letter.md",
+      "04-knowledge/units/publications/cabinet-makers-director.md",
       "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
       "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
       "04-knowledge/units/publications/great-instauration.md",
+      "04-knowledge/units/publications/hepplewhite-guide.md",
       "04-knowledge/units/publications/kanagawa-treaty.md",
       "04-knowledge/units/publications/lima-calendar-pragmatica-1584.md",
       "04-knowledge/units/publications/london-gazette.md",
@@ -483,6 +490,7 @@
       "04-knowledge/units/publications/pillow-book.md",
       "04-knowledge/units/publications/printing-in-the-americas.md",
       "04-knowledge/units/publications/printing-types-updike.md",
+      "04-knowledge/units/publications/sheraton-drawing-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
       "04-knowledge/units/publications/wealth-of-nations.md",
@@ -584,8 +592,8 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 69,
-      "tags": 73
+      "sub_type": 70,
+      "tags": 74
     },
     "families": {
       "sub_type": 3,
@@ -620,8 +628,8 @@
       "tags": 20
     },
     "publications": {
-      "sub_type": 25,
-      "tags": 25
+      "sub_type": 28,
+      "tags": 28
     },
     "archives": {
       "sub_type": 7,
@@ -709,9 +717,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 271,
+    "sources_with_evidence_ref": 275,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 271,
+    "evidence_ref_resolvable": 275,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -740,7 +748,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 79,
+      "count": 83,
       "files": [
         "04-knowledge/units/persons/abraham-darby.md",
         "04-knowledge/units/persons/antonio-de-espinosa.md",
@@ -752,6 +760,7 @@
         "04-knowledge/units/persons/james-watt.md",
         "04-knowledge/units/persons/juan-pablos.md",
         "04-knowledge/units/persons/li-yu.md",
+        "04-knowledge/units/persons/richard-arkwright.md",
         "04-knowledge/units/persons/richard-trevithick.md",
         "04-knowledge/units/persons/sejong-the-great.md",
         "04-knowledge/units/persons/sen-no-rikyu.md",
@@ -784,12 +793,15 @@
         "04-knowledge/units/works/spinning-jenny.md",
         "04-knowledge/units/publications/book-in-japan-kornicki.md",
         "04-knowledge/units/publications/boston-news-letter.md",
+        "04-knowledge/units/publications/cabinet-makers-director.md",
         "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
+        "04-knowledge/units/publications/hepplewhite-guide.md",
         "04-knowledge/units/publications/kanagawa-treaty.md",
         "04-knowledge/units/publications/lima-calendar-pragmatica-1584.md",
         "04-knowledge/units/publications/molina-vocabulario.md",
         "04-knowledge/units/publications/pennsylvania-gazette.md",
         "04-knowledge/units/publications/printing-in-the-americas.md",
+        "04-knowledge/units/publications/sheraton-drawing-book.md",
         "04-knowledge/units/publications/wealth-of-nations.md",
         "04-knowledge/units/publications/xianqing-ouji.md",
         "04-knowledge/units/archives/florentine-codex.md",
@@ -903,12 +915,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 73,
+      "total": 74,
       "coverage": {
-        "name_original": "4/73",
-        "language_original": "4/73",
-        "name_zh": "4/73",
-        "translation_status": "0/73"
+        "name_original": "4/74",
+        "language_original": "4/74",
+        "name_zh": "4/74",
+        "translation_status": "0/74"
       }
     },
     "families": {
@@ -974,11 +986,11 @@
       }
     },
     "publications": {
-      "total": 25,
+      "total": 28,
       "coverage": {
-        "title_original": "0/25",
-        "title_original_language": "0/25",
-        "title_zh": "25/25"
+        "title_original": "0/28",
+        "title_original_language": "0/28",
+        "title_zh": "28/28"
       }
     },
     "archives": {
@@ -1009,9 +1021,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 263,
-    "indexed": 263,
-    "declared_total": 263,
+    "expected": 267,
+    "indexed": 267,
+    "declared_total": 267,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1080,26 +1092,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 271,
+    "total_units": 275,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 270
+      "single_source": 274
     },
     "confidence_distribution": {
-      "low": 248,
+      "low": 252,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 271
+      "tentative": 275
     },
     "evidence_status_distribution": {
-      "missing": 79,
+      "missing": 83,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 250,
+      "count": 254,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1129,19 +1141,19 @@
       ]
     },
     "candidate_debt": {
-      "total": 835,
+      "total": 831,
       "by_origin_type": {
-        "source": 835
+        "source": 831
       },
       "by_candidate_type": {
         "claim": 51,
-        "unit": 784
+        "unit": 780
       },
       "by_state": {
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
-        "ready_for_review": 780
+        "ready_for_review": 776
       }
     },
     "candidate_inventory": {
@@ -1157,33 +1169,33 @@
         "unit": 1028
       },
       "by_state": {
-        "applied": 261,
+        "applied": 265,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
         "no_delta": 16,
-        "ready_for_review": 780
+        "ready_for_review": 776
       },
       "by_lifecycle_class": {
-        "active": 835,
-        "terminal": 277
+        "active": 831,
+        "terminal": 281
       }
     },
     "research_debt": {
-      "single_source_units": 270,
-      "tentative_units": 271,
-      "low_confidence_units": 248,
+      "single_source_units": 274,
+      "tentative_units": 275,
+      "low_confidence_units": 252,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 271
+      "units_missing_hierarchy_assignment": 275
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 508,
+    "empty_frontmatter_values": 516,
     "missing_sections": 0,
-    "bilingual_description_unverified": 261,
+    "bilingual_description_unverified": 265,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1195,7 +1207,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 271,
-    "total_findings": 769
+    "total_files": 275,
+    "total_findings": 781
   }
 }

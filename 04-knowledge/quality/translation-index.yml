@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 263
+total: 267
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -347,6 +347,12 @@ index:
   type: persons
   name_en: '"Peter Schoeffer"'
   title: '"彼得·舍弗（Peter Schoeffer）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/richard-arkwright
+  type: persons
+  name_en: '"Richard Arkwright"'
+  title: '"理查德·阿克莱特（Richard Arkwright）"'
   name_original: ''
   language_original: ''
 - slug: persons/richard-trevithick
@@ -961,6 +967,12 @@ index:
   title: '"《波士顿新闻通报》（The Boston News-Letter）"'
   name_original: ''
   language_original: ''
+- slug: publications/cabinet-makers-director
+  type: publications
+  name_en: '"The Gentleman and Cabinet-Maker’s Director"'
+  title: '"《绅士与家具木工指南》（The Gentleman and Cabinet-Maker’s Director）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/cathedral-builders
   type: publications
   name_en: '"The Cathedral Builders"'
@@ -989,6 +1001,12 @@ index:
   type: publications
   name_en: '"Instauratio magna"'
   title: '"《伟大复兴》（Instauratio magna）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/hepplewhite-guide
+  type: publications
+  name_en: '"The Cabinet-Maker and Upholsterer’s Guide"'
+  title: '"赫波怀特《家具木工与室内装潢师指南》（The Cabinet-Maker and Upholsterer’s Guide）"'
   name_original: ''
   language_original: ''
 - slug: publications/kanagawa-treaty
@@ -1049,6 +1067,12 @@ index:
   type: publications
   name_en: '"Printing Types: Their History, Forms, and Use"'
   title: '"《印刷字体：历史、形式与用途》（Printing Types: Their History, Forms, and Use）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/sheraton-drawing-book
+  type: publications
+  name_en: '"The Cabinet-Maker and Upholsterer’s Drawing-Book"'
+  title: '"谢拉顿《家具木工与室内装潢师绘图册》（The Cabinet-Maker and Upholsterer’s Drawing-Book）"'
   name_original: ''
   language_original: ''
 - slug: publications/tale-of-genji
