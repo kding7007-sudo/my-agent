@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T23:56:48",
+  "timestamp": "2026-12-07T23:59:14",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 283,
+    "total_units": 286,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,18 +29,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 283,
+    "total_units": 286,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 283,
+    "units_missing_any_assignment": 286,
     "field_coverage": {
-      "primary_domain": "0/283",
-      "primary_dimension": "0/283",
-      "primary_theme": "0/283",
-      "topic_memberships": "0/283"
+      "primary_domain": "0/286",
+      "primary_dimension": "0/286",
+      "primary_theme": "0/286",
+      "topic_memberships": "0/286"
     }
   },
   "counts_by_type": {
-    "persons": 78,
+    "persons": 79,
     "families": 3,
     "institutions": 17,
     "polities": 12,
@@ -48,13 +48,13 @@
     "cultures": 13,
     "places": 5,
     "buildings": 9,
-    "works": 21,
+    "works": 22,
     "publications": 29,
     "archives": 7,
     "terms": 77,
     "notions": 1,
     "events": 1,
-    "procedures": 7
+    "procedures": 8
   },
   "required_field_missing": {
     "title": [],
@@ -142,6 +142,7 @@
       "04-knowledge/units/persons/william-caslon.md",
       "04-knowledge/units/persons/william-caxton.md",
       "04-knowledge/units/persons/william-petty.md",
+      "04-knowledge/units/persons/william-playfair.md",
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/persons/zhang-xu.md",
       "04-knowledge/units/families/banu-musa.md",
@@ -204,6 +205,7 @@
       "04-knowledge/units/works/ise-monogatari-1608.md",
       "04-knowledge/units/works/jikji-1377.md",
       "04-knowledge/units/works/join-or-die.md",
+      "04-knowledge/units/works/koenig-steam-press.md",
       "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/rocket-locomotive.md",
@@ -317,6 +319,7 @@
       "04-knowledge/units/procedures/coke-smelting.md",
       "04-knowledge/units/procedures/hebrew-printing.md",
       "04-knowledge/units/procedures/intaglio-printing.md",
+      "04-knowledge/units/procedures/lithography.md",
       "04-knowledge/units/procedures/movable-type-printing.md",
       "04-knowledge/units/procedures/woodblock-printing.md"
     ],
@@ -397,6 +400,7 @@
       "04-knowledge/units/persons/william-caslon.md",
       "04-knowledge/units/persons/william-caxton.md",
       "04-knowledge/units/persons/william-petty.md",
+      "04-knowledge/units/persons/william-playfair.md",
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
       "04-knowledge/units/persons/zhang-xu.md",
       "04-knowledge/units/families/banu-musa.md",
@@ -474,6 +478,7 @@
       "04-knowledge/units/works/ise-monogatari-1608.md",
       "04-knowledge/units/works/jikji-1377.md",
       "04-knowledge/units/works/join-or-die.md",
+      "04-knowledge/units/works/koenig-steam-press.md",
       "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/rocket-locomotive.md",
@@ -601,6 +606,7 @@
       "04-knowledge/units/procedures/hebrew-printing.md",
       "04-knowledge/units/procedures/intaglio-printing.md",
       "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/lithography.md",
       "04-knowledge/units/procedures/movable-type-printing.md",
       "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/procedures/woodblock-printing.md"
@@ -608,8 +614,8 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 74,
-      "tags": 78
+      "sub_type": 75,
+      "tags": 79
     },
     "families": {
       "sub_type": 3,
@@ -640,8 +646,8 @@
       "tags": 9
     },
     "works": {
-      "sub_type": 20,
-      "tags": 21
+      "sub_type": 21,
+      "tags": 22
     },
     "publications": {
       "sub_type": 29,
@@ -664,8 +670,8 @@
       "tags": 1
     },
     "procedures": {
-      "sub_type": 5,
-      "tags": 7
+      "sub_type": 6,
+      "tags": 8
     }
   },
   "frontmatter_missing": [],
@@ -733,9 +739,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 283,
+    "sources_with_evidence_ref": 286,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 283,
+    "evidence_ref_resolvable": 286,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -764,7 +770,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 91,
+      "count": 94,
       "files": [
         "04-knowledge/units/persons/abraham-darby.md",
         "04-knowledge/units/persons/antonio-de-espinosa.md",
@@ -786,6 +792,7 @@
         "04-knowledge/units/persons/suminokura-soan.md",
         "04-knowledge/units/persons/thomas-bewick.md",
         "04-knowledge/units/persons/william-caslon.md",
+        "04-knowledge/units/persons/william-playfair.md",
         "04-knowledge/units/institutions/boulton-fothergill-partnership.md",
         "04-knowledge/units/institutions/etruria-works.md",
         "04-knowledge/units/institutions/goa-printing-press.md",
@@ -812,6 +819,7 @@
         "04-knowledge/units/works/ise-monogatari-1608.md",
         "04-knowledge/units/works/jikji-1377.md",
         "04-knowledge/units/works/join-or-die.md",
+        "04-knowledge/units/works/koenig-steam-press.md",
         "04-knowledge/units/works/rocket-locomotive.md",
         "04-knowledge/units/works/spinning-jenny.md",
         "04-knowledge/units/publications/book-in-japan-kornicki.md",
@@ -856,7 +864,8 @@
         "04-knowledge/units/terms/william-and-mary-furniture.md",
         "04-knowledge/units/terms/windsor-chair.md",
         "04-knowledge/units/terms/za-guild-japan.md",
-        "04-knowledge/units/procedures/coke-smelting.md"
+        "04-knowledge/units/procedures/coke-smelting.md",
+        "04-knowledge/units/procedures/lithography.md"
       ]
     },
     "missing_verification_level_when_not_tentative": {
@@ -939,12 +948,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 78,
+      "total": 79,
       "coverage": {
-        "name_original": "4/78",
-        "language_original": "4/78",
-        "name_zh": "4/78",
-        "translation_status": "0/78"
+        "name_original": "4/79",
+        "language_original": "4/79",
+        "name_zh": "4/79",
+        "translation_status": "0/79"
       }
     },
     "families": {
@@ -1002,11 +1011,11 @@
       }
     },
     "works": {
-      "total": 21,
+      "total": 22,
       "coverage": {
-        "title_original": "0/21",
-        "title_original_language": "0/21",
-        "title_zh": "21/21"
+        "title_original": "0/22",
+        "title_original_language": "0/22",
+        "title_zh": "22/22"
       }
     },
     "publications": {
@@ -1045,9 +1054,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 275,
-    "indexed": 275,
-    "declared_total": 275,
+    "expected": 277,
+    "indexed": 277,
+    "declared_total": 277,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1116,26 +1125,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 283,
+    "total_units": 286,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 282
+      "single_source": 285
     },
     "confidence_distribution": {
-      "low": 260,
+      "low": 263,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 283
+      "tentative": 286
     },
     "evidence_status_distribution": {
-      "missing": 91,
+      "missing": 94,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 262,
+      "count": 265,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1165,19 +1174,19 @@
       ]
     },
     "candidate_debt": {
-      "total": 823,
+      "total": 820,
       "by_origin_type": {
-        "source": 823
+        "source": 820
       },
       "by_candidate_type": {
         "claim": 51,
-        "unit": 772
+        "unit": 769
       },
       "by_state": {
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
-        "ready_for_review": 768
+        "ready_for_review": 765
       }
     },
     "candidate_inventory": {
@@ -1193,33 +1202,33 @@
         "unit": 1028
       },
       "by_state": {
-        "applied": 273,
+        "applied": 276,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
         "no_delta": 16,
-        "ready_for_review": 768
+        "ready_for_review": 765
       },
       "by_lifecycle_class": {
-        "active": 823,
-        "terminal": 289
+        "active": 820,
+        "terminal": 292
       }
     },
     "research_debt": {
-      "single_source_units": 282,
-      "tentative_units": 283,
-      "low_confidence_units": 260,
+      "single_source_units": 285,
+      "tentative_units": 286,
+      "low_confidence_units": 263,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 283
+      "units_missing_hierarchy_assignment": 286
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 532,
+    "empty_frontmatter_values": 538,
     "missing_sections": 0,
-    "bilingual_description_unverified": 273,
+    "bilingual_description_unverified": 276,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1231,7 +1240,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 283,
-    "total_findings": 805
+    "total_files": 286,
+    "total_findings": 814
   }
 }

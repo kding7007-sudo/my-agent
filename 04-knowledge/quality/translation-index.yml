@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 275
+total: 277
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -455,6 +455,12 @@ index:
   type: persons
   name_en: '"William Petty"'
   title: '"威廉·佩蒂（William Petty）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/william-playfair
+  type: persons
+  name_en: '"William Playfair"'
+  title: '"威廉·普莱费尔（William Playfair）"'
   name_original: ''
   language_original: ''
 - slug: persons/yaqut-al-mustasimi
@@ -1247,6 +1253,12 @@ index:
   type: works
   name_en: '"Join or Die"'
   title: '"《加入或灭亡》木刻（Join or Die）"'
+  name_original: ''
+  language_original: ''
+- slug: works/koenig-steam-press
+  type: works
+  name_en: '"Koenig and Bauer cylinder printing press"'
+  title: '"康尼格与鲍尔滚筒印刷机（Koenig and Bauer cylinder printing press）"'
   name_original: ''
   language_original: ''
 - slug: works/plantin-polyglot-bible
