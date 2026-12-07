@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T22:03:33",
+  "timestamp": "2026-12-07T22:05:46",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 223,
+    "total_units": 226,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,21 +29,21 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 223,
+    "total_units": 226,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 223,
+    "units_missing_any_assignment": 226,
     "field_coverage": {
-      "primary_domain": "0/223",
-      "primary_dimension": "0/223",
-      "primary_theme": "0/223",
-      "topic_memberships": "0/223"
+      "primary_domain": "0/226",
+      "primary_dimension": "0/226",
+      "primary_theme": "0/226",
+      "topic_memberships": "0/226"
     }
   },
   "counts_by_type": {
     "persons": 64,
     "families": 3,
     "institutions": 13,
-    "polities": 7,
+    "polities": 10,
     "civilizations": 3,
     "cultures": 12,
     "places": 4,
@@ -346,10 +346,13 @@
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/institutions/ottoman-naval-engineering-school.md",
       "04-knowledge/units/institutions/venetian-arsenal.md",
+      "04-knowledge/units/polities/asante-kingdom.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/ghana-empire.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
       "04-knowledge/units/polities/kingdom-of-benin.md",
+      "04-knowledge/units/polities/kingdom-of-kongo.md",
+      "04-knowledge/units/polities/mughal-empire.md",
       "04-knowledge/units/polities/ottoman-empire.md",
       "04-knowledge/units/polities/shang-dynasty.md",
       "04-knowledge/units/polities/song-dynasty.md",
@@ -506,7 +509,7 @@
     },
     "polities": {
       "sub_type": 6,
-      "tags": 7
+      "tags": 10
     },
     "civilizations": {
       "sub_type": 0,
@@ -618,9 +621,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 223,
+    "sources_with_evidence_ref": 226,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 223,
+    "evidence_ref_resolvable": 226,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -649,7 +652,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 31,
+      "count": 34,
       "files": [
         "04-knowledge/units/persons/antonio-de-espinosa.md",
         "04-knowledge/units/persons/antonio-ricardo.md",
@@ -658,7 +661,10 @@
         "04-knowledge/units/persons/sejong-the-great.md",
         "04-knowledge/units/persons/sen-no-rikyu.md",
         "04-knowledge/units/institutions/goa-printing-press.md",
+        "04-knowledge/units/polities/asante-kingdom.md",
         "04-knowledge/units/polities/kingdom-of-benin.md",
+        "04-knowledge/units/polities/kingdom-of-kongo.md",
+        "04-knowledge/units/polities/mughal-empire.md",
         "04-knowledge/units/places/jamestown.md",
         "04-knowledge/units/places/jingdezhen.md",
         "04-knowledge/units/buildings/taj-mahal.md",
@@ -791,12 +797,12 @@
       }
     },
     "polities": {
-      "total": 7,
+      "total": 10,
       "coverage": {
-        "name_original": "0/7",
-        "language_original": "0/7",
-        "name_zh": "1/7",
-        "translation_status": "0/7"
+        "name_original": "0/10",
+        "language_original": "0/10",
+        "name_zh": "1/10",
+        "translation_status": "0/10"
       }
     },
     "civilizations": {
@@ -870,9 +876,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 216,
-    "indexed": 216,
-    "declared_total": 216,
+    "expected": 219,
+    "indexed": 219,
+    "declared_total": 219,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -933,34 +939,34 @@
   "evidence_quality": {
     "score_kind": "evidence_chain_integrity",
     "max_score": 55,
-    "total": 49,
+    "total": 48,
     "evidence_ref_coverage": 20,
     "chunk_meta_completeness": 15,
     "source_hash_completeness": 10,
-    "verification_schema_coverage": 4
+    "verification_schema_coverage": 3
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 223,
+    "total_units": 226,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 222
+      "single_source": 225
     },
     "confidence_distribution": {
-      "low": 200,
+      "low": 203,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 223
+      "tentative": 226
     },
     "evidence_status_distribution": {
-      "missing": 31,
+      "missing": 34,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 202,
+      "count": 205,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -990,18 +996,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 883,
+      "total": 880,
       "by_origin_type": {
-        "source": 883
+        "source": 880
       },
       "by_candidate_type": {
         "claim": 52,
-        "unit": 831
+        "unit": 828
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 828
+        "ready_for_review": 825
       }
     },
     "candidate_inventory": {
@@ -1016,32 +1022,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 213,
+        "applied": 216,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 828
+        "ready_for_review": 825
       },
       "by_lifecycle_class": {
-        "active": 883,
-        "terminal": 226
+        "active": 880,
+        "terminal": 229
       }
     },
     "research_debt": {
-      "single_source_units": 222,
-      "tentative_units": 223,
-      "low_confidence_units": 200,
+      "single_source_units": 225,
+      "tentative_units": 226,
+      "low_confidence_units": 203,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 223
+      "units_missing_hierarchy_assignment": 226
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 417,
+    "empty_frontmatter_values": 420,
     "missing_sections": 0,
-    "bilingual_description_unverified": 213,
+    "bilingual_description_unverified": 216,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1053,7 +1059,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 223,
-    "total_findings": 630
+    "total_files": 226,
+    "total_findings": 636
   }
 }

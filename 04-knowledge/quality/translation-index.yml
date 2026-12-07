@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 216
+total: 219
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -1093,6 +1093,12 @@ index:
   title: '"威尼斯军械厂（Venetian Arsenal）"'
   name_original: ''
   language_original: ''
+- slug: polities/asante-kingdom
+  type: polities
+  name_en: '"Asante Kingdom"'
+  title: '"阿桑特王国（Asante Kingdom）"'
+  name_original: ''
+  language_original: ''
 - slug: polities/chola-dynasty
   type: polities
   name_en: '"Chola dynasty"'
@@ -1115,6 +1121,18 @@ index:
   type: polities
   name_en: '"Kingdom of Benin"'
   title: '"贝宁王国（Kingdom of Benin）"'
+  name_original: ''
+  language_original: ''
+- slug: polities/kingdom-of-kongo
+  type: polities
+  name_en: '"Kingdom of Kongo"'
+  title: '"刚果王国（Kingdom of Kongo）"'
+  name_original: ''
+  language_original: ''
+- slug: polities/mughal-empire
+  type: polities
+  name_en: '"Mughal Empire"'
+  title: '"莫卧儿帝国（Mughal Empire）"'
   name_original: ''
   language_original: ''
 - slug: polities/ottoman-empire
