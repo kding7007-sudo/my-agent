@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 256
+total: 259
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -155,6 +155,12 @@ index:
   type: persons
   name_en: '"Geoffroy Tory"'
   title: '"杰弗里·托里（Geoffroy Tory）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/george-stephenson
+  type: persons
+  name_en: '"George Stephenson"'
+  title: '"乔治·史蒂芬孙（George Stephenson）"'
   name_original: ''
   language_original: ''
 - slug: persons/gerrit-jensen
@@ -341,6 +347,12 @@ index:
   type: persons
   name_en: '"Peter Schoeffer"'
   title: '"彼得·舍弗（Peter Schoeffer）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/richard-trevithick
+  type: persons
+  name_en: '"Richard Trevithick"'
+  title: '"理查德·特里维西克（Richard Trevithick）"'
   name_original: ''
   language_original: ''
 - slug: persons/roger-bacon
@@ -1181,6 +1193,12 @@ index:
   type: works
   name_en: '"Ratdolt’s Edition of Euclid’s Elements (1482)"'
   title: '"拉特多特《几何原本》1482 年版（Ratdolt’s Edition of Euclid’s Elements (1482)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/rocket-locomotive
+  type: works
+  name_en: '"Rocket locomotive"'
+  title: '"火箭号机车（Rocket locomotive）"'
   name_original: ''
   language_original: ''
 - slug: works/spinning-jenny
