@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 240
+total: 243
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -721,6 +721,12 @@ index:
   title: 史前（prehistoric）
   name_original: ''
   language_original: ''
+- slug: terms/queen-anne-furniture
+  type: terms
+  name_en: '"Queen Anne furniture"'
+  title: '"安妮女王式家具（Queen Anne furniture）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/quipu
   type: terms
   name_en: '"Khipu (quipu)"'
@@ -851,6 +857,18 @@ index:
   type: terms
   name_en: '"Vishwakarma artisanal traditions"'
   title: '"维什瓦卡玛工匠传统（Vishwakarma artisanal traditions）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/william-and-mary-furniture
+  type: terms
+  name_en: '"William and Mary furniture"'
+  title: '"威廉与玛丽式家具（William and Mary furniture）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/windsor-chair
+  type: terms
+  name_en: '"Windsor chair"'
+  title: '"温莎椅（Windsor chair）"'
   name_original: ''
   language_original: ''
 - slug: notions/out-of-africa

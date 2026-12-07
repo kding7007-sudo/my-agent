@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T22:19:51",
+  "timestamp": "2026-12-07T22:23:12",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 247,
+    "total_units": 250,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,14 +29,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 247,
+    "total_units": 250,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 247,
+    "units_missing_any_assignment": 250,
     "field_coverage": {
-      "primary_domain": "0/247",
-      "primary_dimension": "0/247",
-      "primary_theme": "0/247",
-      "topic_memberships": "0/247"
+      "primary_domain": "0/250",
+      "primary_dimension": "0/250",
+      "primary_theme": "0/250",
+      "topic_memberships": "0/250"
     }
   },
   "counts_by_type": {
@@ -51,7 +51,7 @@
     "works": 16,
     "publications": 22,
     "archives": 7,
-    "terms": 70,
+    "terms": 73,
     "notions": 1,
     "events": 1,
     "procedures": 6
@@ -261,6 +261,7 @@
       "04-knowledge/units/terms/nonesuch-chest.md",
       "04-knowledge/units/terms/official-hat-chair.md",
       "04-knowledge/units/terms/paccha.md",
+      "04-knowledge/units/terms/queen-anne-furniture.md",
       "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
@@ -279,6 +280,8 @@
       "04-knowledge/units/terms/urpu.md",
       "04-knowledge/units/terms/vargueno.md",
       "04-knowledge/units/terms/vishwakarma-artisans.md",
+      "04-knowledge/units/terms/william-and-mary-furniture.md",
+      "04-knowledge/units/terms/windsor-chair.md",
       "04-knowledge/units/procedures/hebrew-printing.md",
       "04-knowledge/units/procedures/intaglio-printing.md",
       "04-knowledge/units/procedures/movable-type-printing.md",
@@ -502,6 +505,7 @@
       "04-knowledge/units/terms/paccha.md",
       "04-knowledge/units/terms/phoenician-alphabet.md",
       "04-knowledge/units/terms/prehistoric.md",
+      "04-knowledge/units/terms/queen-anne-furniture.md",
       "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
@@ -524,6 +528,8 @@
       "04-knowledge/units/terms/uruk-beveled-rim-bowls.md",
       "04-knowledge/units/terms/vargueno.md",
       "04-knowledge/units/terms/vishwakarma-artisans.md",
+      "04-knowledge/units/terms/william-and-mary-furniture.md",
+      "04-knowledge/units/terms/windsor-chair.md",
       "04-knowledge/units/notions/out-of-africa.md",
       "04-knowledge/units/events/battle-of-kadesh.md",
       "04-knowledge/units/procedures/hebrew-printing.md",
@@ -580,8 +586,8 @@
       "tags": 7
     },
     "terms": {
-      "sub_type": 60,
-      "tags": 70
+      "sub_type": 63,
+      "tags": 73
     },
     "notions": {
       "sub_type": 0,
@@ -661,9 +667,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 247,
+    "sources_with_evidence_ref": 250,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 247,
+    "evidence_ref_resolvable": 250,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -692,7 +698,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 55,
+      "count": 58,
       "files": [
         "04-knowledge/units/persons/antonio-de-espinosa.md",
         "04-knowledge/units/persons/antonio-ricardo.md",
@@ -742,13 +748,16 @@
         "04-knowledge/units/terms/nastaliq.md",
         "04-knowledge/units/terms/official-hat-chair.md",
         "04-knowledge/units/terms/paccha.md",
+        "04-knowledge/units/terms/queen-anne-furniture.md",
         "04-knowledge/units/terms/quipu.md",
         "04-knowledge/units/terms/raku-ware.md",
         "04-knowledge/units/terms/red-seal-ships.md",
         "04-knowledge/units/terms/seto-ware.md",
         "04-knowledge/units/terms/tipi.md",
         "04-knowledge/units/terms/ukiyo-e.md",
-        "04-knowledge/units/terms/urpu.md"
+        "04-knowledge/units/terms/urpu.md",
+        "04-knowledge/units/terms/william-and-mary-furniture.md",
+        "04-knowledge/units/terms/windsor-chair.md"
       ]
     },
     "missing_verification_level_when_not_tentative": {
@@ -918,11 +927,11 @@
       }
     },
     "terms": {
-      "total": 70,
+      "total": 73,
       "coverage": {
-        "term_original": "10/70",
-        "term_zh": "10/70",
-        "academic_translation_status": "0/70"
+        "term_original": "10/73",
+        "term_zh": "10/73",
+        "academic_translation_status": "0/73"
       }
     },
     "notions": {
@@ -937,9 +946,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 240,
-    "indexed": 240,
-    "declared_total": 240,
+    "expected": 243,
+    "indexed": 243,
+    "declared_total": 243,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1008,26 +1017,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 247,
+    "total_units": 250,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 246
+      "single_source": 249
     },
     "confidence_distribution": {
-      "low": 224,
+      "low": 227,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 247
+      "tentative": 250
     },
     "evidence_status_distribution": {
-      "missing": 55,
+      "missing": 58,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 226,
+      "count": 229,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1057,18 +1066,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 859,
+      "total": 855,
       "by_origin_type": {
-        "source": 859
+        "source": 855
       },
       "by_candidate_type": {
         "claim": 52,
-        "unit": 807
+        "unit": 803
       },
       "by_state": {
         "approved": 7,
-        "needs_evidence": 48,
-        "ready_for_review": 804
+        "needs_evidence": 47,
+        "ready_for_review": 801
       }
     },
     "candidate_inventory": {
@@ -1083,32 +1092,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 237,
+        "applied": 240,
         "approved": 7,
-        "needs_evidence": 48,
-        "no_delta": 13,
-        "ready_for_review": 804
+        "needs_evidence": 47,
+        "no_delta": 14,
+        "ready_for_review": 801
       },
       "by_lifecycle_class": {
-        "active": 859,
-        "terminal": 250
+        "active": 855,
+        "terminal": 254
       }
     },
     "research_debt": {
-      "single_source_units": 246,
-      "tentative_units": 247,
-      "low_confidence_units": 224,
-      "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 247
+      "single_source_units": 249,
+      "tentative_units": 250,
+      "low_confidence_units": 227,
+      "candidates_needing_evidence": 47,
+      "units_missing_hierarchy_assignment": 250
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 460,
+    "empty_frontmatter_values": 466,
     "missing_sections": 0,
-    "bilingual_description_unverified": 237,
+    "bilingual_description_unverified": 240,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1120,7 +1129,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 247,
-    "total_findings": 697
+    "total_files": 250,
+    "total_findings": 706
   }
 }

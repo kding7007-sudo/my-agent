@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-07 22:19
+> Snapshot: 2026-12-07 22:23
 > Structural health: 115/130
-> Knowledge units: 247
+> Knowledge units: 250
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -47,35 +47,35 @@ No active items.
 | P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: publications.title_original_language | 22 missing | open |
 | P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL | translation field coverage incomplete: archives.title_original | 7 missing | open |
 | P1-TRANSLATION-ARCHIVES-TITLE_ORIGINAL_LANGUAGE | translation field coverage incomplete: archives.title_original_language | 7 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 60 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 60 missing | open |
-| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 70 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 63 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 63 missing | open |
+| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 73 missing | open |
 | P1-TRANSLATION-NOTIONS-TRANSLATION_STATUS | translation field coverage incomplete: notions.translation_status | 1 missing | open |
-| P1-EVIDENCE-STATUS | evidence_status missing | 55 files | open |
+| P1-EVIDENCE-STATUS | evidence_status missing | 58 files | open |
 | P1-DATAFLOW | source-to-processing dataflow is incomplete | 21 findings | open |
 
 ## System defects - P2
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 237 findings | open |
+| P2-BILINGUAL-SOURCE | English descriptions are Agent translations, not source-verified | 240 findings | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 246 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 247 | research_debt |
-| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 224 | research_debt |
-| RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 48 | research_debt |
-| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 247 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 249 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 250 | research_debt |
+| RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 227 | research_debt |
+| RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 47 | research_debt |
+| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 250 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 226 | candidate_opportunity |
-| OPP-CANDIDATES | active discovery candidates | 859 | candidate_opportunity |
+| OPP-ISOLATED | isolated units may warrant relation review | 229 | candidate_opportunity |
+| OPP-CANDIDATES | active discovery candidates | 855 | candidate_opportunity |
 
 ## Completed mechanical signals
 
