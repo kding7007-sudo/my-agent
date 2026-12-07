@@ -1,5 +1,5 @@
 generated: '2026-12-08'
-total: 282
+total: 286
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -283,6 +283,12 @@ index:
   title: '"约翰·巴斯克维尔（John Baskerville）"'
   name_original: ''
   language_original: ''
+- slug: persons/joseph-danhauser
+  type: persons
+  name_en: '"Joseph Ulrich Danhauser"'
+  title: '"约瑟夫·乌尔里希·丹豪瑟（Joseph Ulrich Danhauser）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/josiah-wedgwood
   type: persons
   name_en: '"Josiah Wedgwood"'
@@ -527,6 +533,12 @@ index:
   type: terms
   name_en: '"Asipim chair"'
   title: '"阿桑特 Asipim 座椅（Asipim chair）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/biedermeier
+  type: terms
+  name_en: '"Biedermeier furniture"'
+  title: '"比德迈厄家具风格（Biedermeier furniture）"'
   name_original: ''
   language_original: ''
 - slug: terms/birchbark-canoe
@@ -1217,6 +1229,18 @@ index:
   type: works
   name_en: '"Cellini Salt Cellar"'
   title: '"塞里尼盐罐（Cellini Salt Cellar）"'
+  name_original: ''
+  language_original: ''
+- slug: works/cressent-commode-1982-60-56
+  type: works
+  name_en: '"Charles Cressent’s commode (1982.60.56)"'
+  title: '"夏尔·克里桑斗柜（1982.60.56）（Charles Cressent’s commode (1982.60.56)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/cugnot-steam-fardier
+  type: works
+  name_en: '"Cugnot steam fardier"'
+  title: '"古诺蒸汽牵引车（Cugnot steam fardier）"'
   name_original: ''
   language_original: ''
 - slug: works/dancing-hours
