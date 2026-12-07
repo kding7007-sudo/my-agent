@@ -1,5 +1,5 @@
 generated: '2026-12-08'
-total: 310
+total: 316
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -499,6 +499,12 @@ index:
   title: '"维拉尔·德·奥内库尔（Villard de Honnecourt）"'
   name_original: ''
   language_original: ''
+- slug: persons/vincent-figgins
+  type: persons
+  name_en: '"Vincent Figgins"'
+  title: '"文森特·费金斯（Vincent Figgins）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/wang-zhen-agronomist
   type: persons
   name_en: '"Wang Zhen"'
@@ -709,6 +715,12 @@ index:
   title: '"迪瓦尼体（Diwani script）"'
   name_original: ''
   language_original: ''
+- slug: terms/egyptian-slab-serif
+  type: terms
+  name_en: '"Egyptian slab-serif type"'
+  title: '"埃及体（粗衬线展示体）（Egyptian slab-serif type）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/epigraphic-ware
   type: terms
   name_en: '"Epigraphic ware"'
@@ -719,6 +731,12 @@ index:
   type: terms
   name_en: '"European Renaissance"'
   title: '"欧洲文艺复兴（European Renaissance）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/fat-face-type
+  type: terms
+  name_en: '"Fat face type"'
+  title: '"粗重高反差展示体（Fat face type）"'
   name_original: ''
   language_original: ''
 - slug: terms/fell-types
@@ -949,6 +967,12 @@ index:
   title: '"俄国民用西里尔字体（Russian civil script）"'
   name_original: ''
   language_original: ''
+- slug: terms/sans-serif-display-type
+  type: terms
+  name_en: '"Sans-serif display type"'
+  title: '"无衬线展示体（Sans-serif display type）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/saz-decoration
   type: terms
   name_en: '"Saz decoration"'
@@ -1009,6 +1033,12 @@ index:
   title: '"图格拉（Tughra）"'
   name_original: ''
   language_original: ''
+- slug: terms/tuscan-type
+  type: terms
+  name_en: '"Tuscan display type"'
+  title: '"托斯卡纳展示体（Tuscan display type）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/ukiyo-e
   type: terms
   name_en: '"Ukiyo-e"'
@@ -1037,6 +1067,12 @@ index:
   type: terms
   name_en: '"Vishwakarma artisanal traditions"'
   title: '"维什瓦卡玛工匠传统（Vishwakarma artisanal traditions）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/walbaum-type
+  type: terms
+  name_en: '"Walbaum type"'
+  title: '"瓦尔鲍姆字体（Walbaum type）"'
   name_original: ''
   language_original: ''
 - slug: terms/william-and-mary-furniture

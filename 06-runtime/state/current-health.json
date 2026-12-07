@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:24:54",
+  "timestamp": "2026-12-08T00:29:03",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 319,
+    "total_units": 325,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,18 +29,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 319,
+    "total_units": 325,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 319,
+    "units_missing_any_assignment": 325,
     "field_coverage": {
-      "primary_domain": "0/319",
-      "primary_dimension": "0/319",
-      "primary_theme": "0/319",
-      "topic_memberships": "0/319"
+      "primary_domain": "0/325",
+      "primary_dimension": "0/325",
+      "primary_theme": "0/325",
+      "topic_memberships": "0/325"
     }
   },
   "counts_by_type": {
-    "persons": 91,
+    "persons": 92,
     "families": 3,
     "institutions": 19,
     "polities": 12,
@@ -51,7 +51,7 @@
     "works": 29,
     "publications": 36,
     "archives": 7,
-    "terms": 82,
+    "terms": 87,
     "notions": 1,
     "events": 1,
     "procedures": 8
@@ -149,6 +149,7 @@
       "04-knowledge/units/persons/suminokura-soan.md",
       "04-knowledge/units/persons/thomas-bewick.md",
       "04-knowledge/units/persons/villard-de-honnecourt.md",
+      "04-knowledge/units/persons/vincent-figgins.md",
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
       "04-knowledge/units/persons/william-caslon.md",
       "04-knowledge/units/persons/william-caxton.md",
@@ -299,8 +300,10 @@
       "04-knowledge/units/terms/ding-ware.md",
       "04-knowledge/units/terms/disegno.md",
       "04-knowledge/units/terms/diwani.md",
+      "04-knowledge/units/terms/egyptian-slab-serif.md",
       "04-knowledge/units/terms/epigraphic-ware.md",
       "04-knowledge/units/terms/european-renaissance.md",
+      "04-knowledge/units/terms/fat-face-type.md",
       "04-knowledge/units/terms/fell-types.md",
       "04-knowledge/units/terms/fluyt.md",
       "04-knowledge/units/terms/hangul.md",
@@ -334,6 +337,7 @@
       "04-knowledge/units/terms/romain-du-roi.md",
       "04-knowledge/units/terms/roman-printing-type.md",
       "04-knowledge/units/terms/russian-civil-script.md",
+      "04-knowledge/units/terms/sans-serif-display-type.md",
       "04-knowledge/units/terms/saz-decoration.md",
       "04-knowledge/units/terms/scriptorium.md",
       "04-knowledge/units/terms/seto-ware.md",
@@ -342,10 +346,12 @@
       "04-knowledge/units/terms/tifinagh.md",
       "04-knowledge/units/terms/tipi.md",
       "04-knowledge/units/terms/tughra.md",
+      "04-knowledge/units/terms/tuscan-type.md",
       "04-knowledge/units/terms/ukiyo-e.md",
       "04-knowledge/units/terms/urpu.md",
       "04-knowledge/units/terms/vargueno.md",
       "04-knowledge/units/terms/vishwakarma-artisans.md",
+      "04-knowledge/units/terms/walbaum-type.md",
       "04-knowledge/units/terms/william-and-mary-furniture.md",
       "04-knowledge/units/terms/windsor-chair.md",
       "04-knowledge/units/terms/za-guild-japan.md",
@@ -440,6 +446,7 @@
       "04-knowledge/units/persons/suminokura-soan.md",
       "04-knowledge/units/persons/thomas-bewick.md",
       "04-knowledge/units/persons/villard-de-honnecourt.md",
+      "04-knowledge/units/persons/vincent-figgins.md",
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
       "04-knowledge/units/persons/william-caslon.md",
       "04-knowledge/units/persons/william-caxton.md",
@@ -608,8 +615,10 @@
       "04-knowledge/units/terms/ding-ware.md",
       "04-knowledge/units/terms/disegno.md",
       "04-knowledge/units/terms/diwani.md",
+      "04-knowledge/units/terms/egyptian-slab-serif.md",
       "04-knowledge/units/terms/epigraphic-ware.md",
       "04-knowledge/units/terms/european-renaissance.md",
+      "04-knowledge/units/terms/fat-face-type.md",
       "04-knowledge/units/terms/fell-types.md",
       "04-knowledge/units/terms/fluyt.md",
       "04-knowledge/units/terms/hangul.md",
@@ -648,6 +657,7 @@
       "04-knowledge/units/terms/romain-du-roi.md",
       "04-knowledge/units/terms/roman-printing-type.md",
       "04-knowledge/units/terms/russian-civil-script.md",
+      "04-knowledge/units/terms/sans-serif-display-type.md",
       "04-knowledge/units/terms/saz-decoration.md",
       "04-knowledge/units/terms/scriptorium.md",
       "04-knowledge/units/terms/seto-ware.md",
@@ -658,11 +668,13 @@
       "04-knowledge/units/terms/tifinagh.md",
       "04-knowledge/units/terms/tipi.md",
       "04-knowledge/units/terms/tughra.md",
+      "04-knowledge/units/terms/tuscan-type.md",
       "04-knowledge/units/terms/ukiyo-e.md",
       "04-knowledge/units/terms/urpu.md",
       "04-knowledge/units/terms/uruk-beveled-rim-bowls.md",
       "04-knowledge/units/terms/vargueno.md",
       "04-knowledge/units/terms/vishwakarma-artisans.md",
+      "04-knowledge/units/terms/walbaum-type.md",
       "04-knowledge/units/terms/william-and-mary-furniture.md",
       "04-knowledge/units/terms/windsor-chair.md",
       "04-knowledge/units/terms/za-guild-japan.md",
@@ -680,8 +692,8 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 87,
-      "tags": 91
+      "sub_type": 88,
+      "tags": 92
     },
     "families": {
       "sub_type": 3,
@@ -724,8 +736,8 @@
       "tags": 7
     },
     "terms": {
-      "sub_type": 72,
-      "tags": 82
+      "sub_type": 77,
+      "tags": 87
     },
     "notions": {
       "sub_type": 0,
@@ -805,9 +817,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 319,
+    "sources_with_evidence_ref": 325,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 319,
+    "evidence_ref_resolvable": 325,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -836,7 +848,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 127,
+      "count": 133,
       "files": [
         "04-knowledge/units/persons/abraham-darby.md",
         "04-knowledge/units/persons/antonio-de-espinosa.md",
@@ -868,6 +880,7 @@
         "04-knowledge/units/persons/sen-no-rikyu.md",
         "04-knowledge/units/persons/suminokura-soan.md",
         "04-knowledge/units/persons/thomas-bewick.md",
+        "04-knowledge/units/persons/vincent-figgins.md",
         "04-knowledge/units/persons/william-caslon.md",
         "04-knowledge/units/persons/william-hogarth.md",
         "04-knowledge/units/persons/william-playfair.md",
@@ -943,6 +956,8 @@
         "04-knowledge/units/terms/braille.md",
         "04-knowledge/units/terms/calico.md",
         "04-knowledge/units/terms/caslon-type.md",
+        "04-knowledge/units/terms/egyptian-slab-serif.md",
+        "04-knowledge/units/terms/fat-face-type.md",
         "04-knowledge/units/terms/hangul.md",
         "04-knowledge/units/terms/indo-european-furniture.md",
         "04-knowledge/units/terms/jamdani.md",
@@ -956,10 +971,13 @@
         "04-knowledge/units/terms/raku-ware.md",
         "04-knowledge/units/terms/red-seal-ships.md",
         "04-knowledge/units/terms/russian-civil-script.md",
+        "04-knowledge/units/terms/sans-serif-display-type.md",
         "04-knowledge/units/terms/seto-ware.md",
         "04-knowledge/units/terms/tipi.md",
+        "04-knowledge/units/terms/tuscan-type.md",
         "04-knowledge/units/terms/ukiyo-e.md",
         "04-knowledge/units/terms/urpu.md",
+        "04-knowledge/units/terms/walbaum-type.md",
         "04-knowledge/units/terms/william-and-mary-furniture.md",
         "04-knowledge/units/terms/windsor-chair.md",
         "04-knowledge/units/terms/za-guild-japan.md",
@@ -1047,12 +1065,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 91,
+      "total": 92,
       "coverage": {
-        "name_original": "4/91",
-        "language_original": "4/91",
-        "name_zh": "4/91",
-        "translation_status": "0/91"
+        "name_original": "4/92",
+        "language_original": "4/92",
+        "name_zh": "4/92",
+        "translation_status": "0/92"
       }
     },
     "families": {
@@ -1134,11 +1152,11 @@
       }
     },
     "terms": {
-      "total": 82,
+      "total": 87,
       "coverage": {
-        "term_original": "10/82",
-        "term_zh": "10/82",
-        "academic_translation_status": "0/82"
+        "term_original": "10/87",
+        "term_zh": "10/87",
+        "academic_translation_status": "0/87"
       }
     },
     "notions": {
@@ -1153,9 +1171,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 310,
-    "indexed": 310,
-    "declared_total": 310,
+    "expected": 316,
+    "indexed": 316,
+    "declared_total": 316,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1224,26 +1242,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 319,
+    "total_units": 325,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 318
+      "single_source": 324
     },
     "confidence_distribution": {
-      "low": 296,
+      "low": 302,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 319
+      "tentative": 325
     },
     "evidence_status_distribution": {
-      "missing": 127,
+      "missing": 133,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 298,
+      "count": 304,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1273,19 +1291,19 @@
       ]
     },
     "candidate_debt": {
-      "total": 789,
+      "total": 783,
       "by_origin_type": {
-        "source": 789
+        "source": 783
       },
       "by_candidate_type": {
         "claim": 51,
-        "unit": 738
+        "unit": 732
       },
       "by_state": {
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
-        "ready_for_review": 734
+        "ready_for_review": 728
       }
     },
     "candidate_inventory": {
@@ -1301,33 +1319,33 @@
         "unit": 1030
       },
       "by_state": {
-        "applied": 309,
+        "applied": 315,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
         "no_delta": 16,
-        "ready_for_review": 734
+        "ready_for_review": 728
       },
       "by_lifecycle_class": {
-        "active": 789,
-        "terminal": 325
+        "active": 783,
+        "terminal": 331
       }
     },
     "research_debt": {
-      "single_source_units": 318,
-      "tentative_units": 319,
-      "low_confidence_units": 296,
+      "single_source_units": 324,
+      "tentative_units": 325,
+      "low_confidence_units": 302,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 319
+      "units_missing_hierarchy_assignment": 325
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 604,
+    "empty_frontmatter_values": 616,
     "missing_sections": 0,
-    "bilingual_description_unverified": 309,
+    "bilingual_description_unverified": 315,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1339,7 +1357,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 319,
-    "total_findings": 913
+    "total_files": 325,
+    "total_findings": 931
   }
 }
