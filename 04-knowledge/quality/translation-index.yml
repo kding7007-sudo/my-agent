@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 272
+total: 275
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -265,6 +265,12 @@ index:
   title: '"约翰内斯·古腾堡（Johannes Gutenberg）"'
   name_original: ''
   language_original: ''
+- slug: persons/john-baskerville
+  type: persons
+  name_en: '"John Baskerville"'
+  title: '"约翰·巴斯克维尔（John Baskerville）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/josiah-wedgwood
   type: persons
   name_en: '"Josiah Wedgwood"'
@@ -413,6 +419,12 @@ index:
   type: persons
   name_en: '"Suminokura Sōan"'
   title: '"角仓素庵（Suminokura Sōan）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/thomas-bewick
+  type: persons
+  name_en: '"Thomas Bewick"'
+  title: '"托马斯·比威克（Thomas Bewick）"'
   name_original: ''
   language_original: ''
 - slug: persons/villard-de-honnecourt
@@ -1019,6 +1031,12 @@ index:
   type: publications
   name_en: '"The Cabinet-Maker and Upholsterer’s Guide"'
   title: '"赫波怀特《家具木工与室内装潢师指南》（The Cabinet-Maker and Upholsterer’s Guide）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/history-of-british-birds
+  type: publications
+  name_en: '"A History of British Birds"'
+  title: '"《英国鸟类史》（A History of British Birds）"'
   name_original: ''
   language_original: ''
 - slug: publications/kanagawa-treaty
