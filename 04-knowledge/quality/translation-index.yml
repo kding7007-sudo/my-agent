@@ -1,6 +1,12 @@
 generated: '2026-12-07'
-total: 252
+total: 256
 index:
+- slug: persons/abraham-darby
+  type: persons
+  name_en: '"Abraham Darby I"'
+  title: '"亚伯拉罕·达比一世（Abraham Darby I）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/adam-robert-lucas
   type: persons
   name_en: '"Adam Robert Lucas"'
@@ -215,6 +221,12 @@ index:
   type: persons
   name_en: '"İbrahim Müteferrika"'
   title: '"易卜拉欣·穆特菲卡（İbrahim Müteferrika）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/james-watt
+  type: persons
+  name_en: '"James Watt"'
+  title: '"詹姆斯·瓦特（James Watt）"'
   name_original: ''
   language_original: ''
 - slug: persons/jean-baptiste-colbert
@@ -1039,6 +1051,12 @@ index:
   title: '"《万物：中国艺术中的模件化和规模化生产》（Ten Thousand Things: Module and Mass Production in Chinese Art）"'
   name_original: ''
   language_original: ''
+- slug: publications/wealth-of-nations
+  type: publications
+  name_en: '"An Inquiry into the Nature and Causes of the Wealth of Nations"'
+  title: '"《国富论》（An Inquiry into the Nature and Causes of the Wealth of Nations）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/xianqing-ouji
   type: publications
   name_en: '"Xianqing ouji"'
@@ -1163,6 +1181,12 @@ index:
   type: works
   name_en: '"Ratdolt’s Edition of Euclid’s Elements (1482)"'
   title: '"拉特多特《几何原本》1482 年版（Ratdolt’s Edition of Euclid’s Elements (1482)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/spinning-jenny
+  type: works
+  name_en: '"Spinning jenny"'
+  title: '"珍妮纺纱机（Spinning jenny）"'
   name_original: ''
   language_original: ''
 - slug: works/terracotta-army
