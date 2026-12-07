@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 243
+total: 247
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -481,6 +481,12 @@ index:
   title: '"婆罗米文（Brahmi script）"'
   name_original: ''
   language_original: ''
+- slug: terms/calico
+  type: terms
+  name_en: '"Calico"'
+  title: '"卡利科棉布（Calico）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/caravel
   type: terms
   name_en: '"Caravel"'
@@ -617,6 +623,12 @@ index:
   type: terms
   name_en: '"Horse collar"'
   title: '"马颈圈（Horse collar）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/indo-european-furniture
+  type: terms
+  name_en: '"Indo-European furniture"'
+  title: '"印欧家具（Indo-European furniture）"'
   name_original: ''
   language_original: ''
 - slug: terms/iznik-ceramics
@@ -1381,6 +1393,12 @@ index:
   title: '"图勒文化（Thule culture）"'
   name_original: ''
   language_original: ''
+- slug: cultures/tlingit-culture
+  type: cultures
+  name_en: '"Tlingit culture"'
+  title: '"特林吉特文化（Tlingit culture）"'
+  name_original: ''
+  language_original: ''
 - slug: cultures/zapotec-culture
   type: cultures
   name_en: '"Zapotec culture"'
@@ -1403,6 +1421,12 @@ index:
   type: places
   name_en: '"Jingdezhen"'
   title: '"景德镇（Jingdezhen）"'
+  name_original: ''
+  language_original: ''
+- slug: places/surat
+  type: places
+  name_en: '"Surat"'
+  title: '"苏拉特（Surat）"'
   name_original: ''
   language_original: ''
 - slug: places/teotihuacan
