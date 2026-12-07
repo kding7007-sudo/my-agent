@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:19:03",
+  "timestamp": "2026-12-08T00:22:38",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 310,
+    "total_units": 315,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,18 +29,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 310,
+    "total_units": 315,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 310,
+    "units_missing_any_assignment": 315,
     "field_coverage": {
-      "primary_domain": "0/310",
-      "primary_dimension": "0/310",
-      "primary_theme": "0/310",
-      "topic_memberships": "0/310"
+      "primary_domain": "0/315",
+      "primary_dimension": "0/315",
+      "primary_theme": "0/315",
+      "topic_memberships": "0/315"
     }
   },
   "counts_by_type": {
-    "persons": 86,
+    "persons": 91,
     "families": 3,
     "institutions": 19,
     "polities": 12,
@@ -111,6 +111,7 @@
       "04-knowledge/units/persons/ibn-al-bawwab.md",
       "04-knowledge/units/persons/ibn-muqla.md",
       "04-knowledge/units/persons/ibrahim-muteferrika.md",
+      "04-knowledge/units/persons/isambard-kingdom-brunel.md",
       "04-knowledge/units/persons/james-watt.md",
       "04-knowledge/units/persons/jean-baptiste-colbert.md",
       "04-knowledge/units/persons/jean-gimpel.md",
@@ -118,7 +119,9 @@
       "04-knowledge/units/persons/johann-fust.md",
       "04-knowledge/units/persons/johannes-gutenberg.md",
       "04-knowledge/units/persons/john-baskerville.md",
+      "04-knowledge/units/persons/john-flaxman.md",
       "04-knowledge/units/persons/joseph-danhauser.md",
+      "04-knowledge/units/persons/joseph-priestley.md",
       "04-knowledge/units/persons/josiah-wedgwood.md",
       "04-knowledge/units/persons/juan-pablos.md",
       "04-knowledge/units/persons/kamal-al-din-behzad.md",
@@ -135,6 +138,7 @@
       "04-knowledge/units/persons/peter-schoeffer.md",
       "04-knowledge/units/persons/richard-arkwright.md",
       "04-knowledge/units/persons/richard-trevithick.md",
+      "04-knowledge/units/persons/robert-adam.md",
       "04-knowledge/units/persons/robert-fulton.md",
       "04-knowledge/units/persons/roger-bacon.md",
       "04-knowledge/units/persons/sah-kulu.md",
@@ -148,6 +152,7 @@
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
       "04-knowledge/units/persons/william-caslon.md",
       "04-knowledge/units/persons/william-caxton.md",
+      "04-knowledge/units/persons/william-hogarth.md",
       "04-knowledge/units/persons/william-petty.md",
       "04-knowledge/units/persons/william-playfair.md",
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
@@ -391,6 +396,7 @@
       "04-knowledge/units/persons/ibn-al-bawwab.md",
       "04-knowledge/units/persons/ibn-muqla.md",
       "04-knowledge/units/persons/ibrahim-muteferrika.md",
+      "04-knowledge/units/persons/isambard-kingdom-brunel.md",
       "04-knowledge/units/persons/james-watt.md",
       "04-knowledge/units/persons/jean-baptiste-colbert.md",
       "04-knowledge/units/persons/jean-gimpel.md",
@@ -398,7 +404,9 @@
       "04-knowledge/units/persons/johann-fust.md",
       "04-knowledge/units/persons/johannes-gutenberg.md",
       "04-knowledge/units/persons/john-baskerville.md",
+      "04-knowledge/units/persons/john-flaxman.md",
       "04-knowledge/units/persons/joseph-danhauser.md",
+      "04-knowledge/units/persons/joseph-priestley.md",
       "04-knowledge/units/persons/josiah-wedgwood.md",
       "04-knowledge/units/persons/juan-pablos.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
@@ -417,6 +425,7 @@
       "04-knowledge/units/persons/peter-schoeffer.md",
       "04-knowledge/units/persons/richard-arkwright.md",
       "04-knowledge/units/persons/richard-trevithick.md",
+      "04-knowledge/units/persons/robert-adam.md",
       "04-knowledge/units/persons/robert-fulton.md",
       "04-knowledge/units/persons/roger-bacon.md",
       "04-knowledge/units/persons/sah-kulu.md",
@@ -430,6 +439,7 @@
       "04-knowledge/units/persons/wang-zhen-agronomist.md",
       "04-knowledge/units/persons/william-caslon.md",
       "04-knowledge/units/persons/william-caxton.md",
+      "04-knowledge/units/persons/william-hogarth.md",
       "04-knowledge/units/persons/william-petty.md",
       "04-knowledge/units/persons/william-playfair.md",
       "04-knowledge/units/persons/yaqut-al-mustasimi.md",
@@ -662,8 +672,8 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "sub_type": 82,
-      "tags": 86
+      "sub_type": 87,
+      "tags": 91
     },
     "families": {
       "sub_type": 3,
@@ -787,9 +797,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 310,
+    "sources_with_evidence_ref": 315,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 310,
+    "evidence_ref_resolvable": 315,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -818,7 +828,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 118,
+      "count": 123,
       "files": [
         "04-knowledge/units/persons/abraham-darby.md",
         "04-knowledge/units/persons/antonio-de-espinosa.md",
@@ -832,21 +842,26 @@
         "04-knowledge/units/persons/giambattista-bodoni.md",
         "04-knowledge/units/persons/guaman-poma.md",
         "04-knowledge/units/persons/honami-koetsu.md",
+        "04-knowledge/units/persons/isambard-kingdom-brunel.md",
         "04-knowledge/units/persons/james-watt.md",
         "04-knowledge/units/persons/john-baskerville.md",
+        "04-knowledge/units/persons/john-flaxman.md",
         "04-knowledge/units/persons/joseph-danhauser.md",
+        "04-knowledge/units/persons/joseph-priestley.md",
         "04-knowledge/units/persons/josiah-wedgwood.md",
         "04-knowledge/units/persons/juan-pablos.md",
         "04-knowledge/units/persons/li-yu.md",
         "04-knowledge/units/persons/mathew-boulton.md",
         "04-knowledge/units/persons/richard-arkwright.md",
         "04-knowledge/units/persons/richard-trevithick.md",
+        "04-knowledge/units/persons/robert-adam.md",
         "04-knowledge/units/persons/robert-fulton.md",
         "04-knowledge/units/persons/sejong-the-great.md",
         "04-knowledge/units/persons/sen-no-rikyu.md",
         "04-knowledge/units/persons/suminokura-soan.md",
         "04-knowledge/units/persons/thomas-bewick.md",
         "04-knowledge/units/persons/william-caslon.md",
+        "04-knowledge/units/persons/william-hogarth.md",
         "04-knowledge/units/persons/william-playfair.md",
         "04-knowledge/units/institutions/boulton-fothergill-partnership.md",
         "04-knowledge/units/institutions/etruria-works.md",
@@ -1020,12 +1035,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 86,
+      "total": 91,
       "coverage": {
-        "name_original": "4/86",
-        "language_original": "4/86",
-        "name_zh": "4/86",
-        "translation_status": "0/86"
+        "name_original": "4/91",
+        "language_original": "4/91",
+        "name_zh": "4/91",
+        "translation_status": "0/91"
       }
     },
     "families": {
@@ -1126,9 +1141,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 301,
-    "indexed": 301,
-    "declared_total": 301,
+    "expected": 306,
+    "indexed": 306,
+    "declared_total": 306,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1197,26 +1212,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 310,
+    "total_units": 315,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 309
+      "single_source": 314
     },
     "confidence_distribution": {
-      "low": 287,
+      "low": 292,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 310
+      "tentative": 315
     },
     "evidence_status_distribution": {
-      "missing": 118,
+      "missing": 123,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 289,
+      "count": 294,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1246,19 +1261,19 @@
       ]
     },
     "candidate_debt": {
-      "total": 798,
+      "total": 793,
       "by_origin_type": {
-        "source": 798
+        "source": 793
       },
       "by_candidate_type": {
         "claim": 51,
-        "unit": 747
+        "unit": 742
       },
       "by_state": {
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
-        "ready_for_review": 743
+        "ready_for_review": 738
       }
     },
     "candidate_inventory": {
@@ -1274,33 +1289,33 @@
         "unit": 1030
       },
       "by_state": {
-        "applied": 300,
+        "applied": 305,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
         "no_delta": 16,
-        "ready_for_review": 743
+        "ready_for_review": 738
       },
       "by_lifecycle_class": {
-        "active": 798,
-        "terminal": 316
+        "active": 793,
+        "terminal": 321
       }
     },
     "research_debt": {
-      "single_source_units": 309,
-      "tentative_units": 310,
-      "low_confidence_units": 287,
+      "single_source_units": 314,
+      "tentative_units": 315,
+      "low_confidence_units": 292,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 310
+      "units_missing_hierarchy_assignment": 315
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 586,
+    "empty_frontmatter_values": 596,
     "missing_sections": 0,
-    "bilingual_description_unverified": 300,
+    "bilingual_description_unverified": 305,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1312,7 +1327,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 310,
-    "total_findings": 886
+    "total_files": 315,
+    "total_findings": 901
   }
 }

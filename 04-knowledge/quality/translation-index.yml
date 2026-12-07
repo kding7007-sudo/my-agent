@@ -1,5 +1,5 @@
 generated: '2026-12-08'
-total: 301
+total: 306
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -259,6 +259,12 @@ index:
   title: '"易卜拉欣·穆特菲卡（İbrahim Müteferrika）"'
   name_original: ''
   language_original: ''
+- slug: persons/isambard-kingdom-brunel
+  type: persons
+  name_en: '"Isambard Kingdom Brunel"'
+  title: '"伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/james-watt
   type: persons
   name_en: '"James Watt"'
@@ -301,10 +307,22 @@ index:
   title: '"约翰·巴斯克维尔（John Baskerville）"'
   name_original: ''
   language_original: ''
+- slug: persons/john-flaxman
+  type: persons
+  name_en: '"John Flaxman"'
+  title: '"约翰·弗拉克斯曼（John Flaxman）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/joseph-danhauser
   type: persons
   name_en: '"Joseph Ulrich Danhauser"'
   title: '"约瑟夫·乌尔里希·丹豪瑟（Joseph Ulrich Danhauser）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/joseph-priestley
+  type: persons
+  name_en: '"Joseph Priestley"'
+  title: '"约瑟夫·普利斯特里（Joseph Priestley）"'
   name_original: ''
   language_original: ''
 - slug: persons/josiah-wedgwood
@@ -415,6 +433,12 @@ index:
   title: '"理查德·特里维西克（Richard Trevithick）"'
   name_original: ''
   language_original: ''
+- slug: persons/robert-adam
+  type: persons
+  name_en: '"Robert Adam"'
+  title: '"罗伯特·亚当（Robert Adam）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/robert-fulton
   type: persons
   name_en: '"Robert Fulton"'
@@ -491,6 +515,12 @@ index:
   type: persons
   name_en: '"William Caxton"'
   title: '"威廉·卡克斯顿（William Caxton）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/william-hogarth
+  type: persons
+  name_en: '"William Hogarth"'
+  title: '"威廉·霍加斯（William Hogarth）"'
   name_original: ''
   language_original: ''
 - slug: persons/william-petty
