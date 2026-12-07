@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T22:16:51",
+  "timestamp": "2026-12-07T22:19:51",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 243,
+    "total_units": 247,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,21 +29,21 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 243,
+    "total_units": 247,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 243,
+    "units_missing_any_assignment": 247,
     "field_coverage": {
-      "primary_domain": "0/243",
-      "primary_dimension": "0/243",
-      "primary_theme": "0/243",
-      "topic_memberships": "0/243"
+      "primary_domain": "0/247",
+      "primary_dimension": "0/247",
+      "primary_theme": "0/247",
+      "topic_memberships": "0/247"
     }
   },
   "counts_by_type": {
     "persons": 69,
     "families": 3,
     "institutions": 13,
-    "polities": 10,
+    "polities": 12,
     "civilizations": 3,
     "cultures": 12,
     "places": 4,
@@ -51,7 +51,7 @@
     "works": 16,
     "publications": 22,
     "archives": 7,
-    "terms": 68,
+    "terms": 70,
     "notions": 1,
     "events": 1,
     "procedures": 6
@@ -260,6 +260,7 @@
       "04-knowledge/units/terms/nastaliq.md",
       "04-knowledge/units/terms/nonesuch-chest.md",
       "04-knowledge/units/terms/official-hat-chair.md",
+      "04-knowledge/units/terms/paccha.md",
       "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
@@ -272,6 +273,7 @@
       "04-knowledge/units/terms/suleymaniye-brazier.md",
       "04-knowledge/units/terms/textura.md",
       "04-knowledge/units/terms/tifinagh.md",
+      "04-knowledge/units/terms/tipi.md",
       "04-knowledge/units/terms/tughra.md",
       "04-knowledge/units/terms/ukiyo-e.md",
       "04-knowledge/units/terms/urpu.md",
@@ -369,8 +371,10 @@
       "04-knowledge/units/institutions/ottoman-naval-engineering-school.md",
       "04-knowledge/units/institutions/venetian-arsenal.md",
       "04-knowledge/units/polities/asante-kingdom.md",
+      "04-knowledge/units/polities/aztec-empire.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/ghana-empire.md",
+      "04-knowledge/units/polities/inca-empire.md",
       "04-knowledge/units/polities/kamakura-shogunate.md",
       "04-knowledge/units/polities/kingdom-of-benin.md",
       "04-knowledge/units/polities/kingdom-of-kongo.md",
@@ -495,6 +499,7 @@
       "04-knowledge/units/terms/nastaliq.md",
       "04-knowledge/units/terms/nonesuch-chest.md",
       "04-knowledge/units/terms/official-hat-chair.md",
+      "04-knowledge/units/terms/paccha.md",
       "04-knowledge/units/terms/phoenician-alphabet.md",
       "04-knowledge/units/terms/prehistoric.md",
       "04-knowledge/units/terms/quipu.md",
@@ -512,6 +517,7 @@
       "04-knowledge/units/terms/textura.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/terms/tifinagh.md",
+      "04-knowledge/units/terms/tipi.md",
       "04-knowledge/units/terms/tughra.md",
       "04-knowledge/units/terms/ukiyo-e.md",
       "04-knowledge/units/terms/urpu.md",
@@ -543,7 +549,7 @@
     },
     "polities": {
       "sub_type": 6,
-      "tags": 10
+      "tags": 12
     },
     "civilizations": {
       "sub_type": 0,
@@ -574,8 +580,8 @@
       "tags": 7
     },
     "terms": {
-      "sub_type": 58,
-      "tags": 68
+      "sub_type": 60,
+      "tags": 70
     },
     "notions": {
       "sub_type": 0,
@@ -655,9 +661,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 243,
+    "sources_with_evidence_ref": 247,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 243,
+    "evidence_ref_resolvable": 247,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -686,7 +692,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 51,
+      "count": 55,
       "files": [
         "04-knowledge/units/persons/antonio-de-espinosa.md",
         "04-knowledge/units/persons/antonio-ricardo.md",
@@ -701,6 +707,8 @@
         "04-knowledge/units/persons/william-caslon.md",
         "04-knowledge/units/institutions/goa-printing-press.md",
         "04-knowledge/units/polities/asante-kingdom.md",
+        "04-knowledge/units/polities/aztec-empire.md",
+        "04-knowledge/units/polities/inca-empire.md",
         "04-knowledge/units/polities/kingdom-of-benin.md",
         "04-knowledge/units/polities/kingdom-of-kongo.md",
         "04-knowledge/units/polities/mughal-empire.md",
@@ -733,10 +741,12 @@
         "04-knowledge/units/terms/jamdani.md",
         "04-knowledge/units/terms/nastaliq.md",
         "04-knowledge/units/terms/official-hat-chair.md",
+        "04-knowledge/units/terms/paccha.md",
         "04-knowledge/units/terms/quipu.md",
         "04-knowledge/units/terms/raku-ware.md",
         "04-knowledge/units/terms/red-seal-ships.md",
         "04-knowledge/units/terms/seto-ware.md",
+        "04-knowledge/units/terms/tipi.md",
         "04-knowledge/units/terms/ukiyo-e.md",
         "04-knowledge/units/terms/urpu.md"
       ]
@@ -848,12 +858,12 @@
       }
     },
     "polities": {
-      "total": 10,
+      "total": 12,
       "coverage": {
-        "name_original": "0/10",
-        "language_original": "0/10",
-        "name_zh": "1/10",
-        "translation_status": "0/10"
+        "name_original": "0/12",
+        "language_original": "0/12",
+        "name_zh": "1/12",
+        "translation_status": "0/12"
       }
     },
     "civilizations": {
@@ -908,11 +918,11 @@
       }
     },
     "terms": {
-      "total": 68,
+      "total": 70,
       "coverage": {
-        "term_original": "10/68",
-        "term_zh": "10/68",
-        "academic_translation_status": "0/68"
+        "term_original": "10/70",
+        "term_zh": "10/70",
+        "academic_translation_status": "0/70"
       }
     },
     "notions": {
@@ -927,9 +937,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 236,
-    "indexed": 236,
-    "declared_total": 236,
+    "expected": 240,
+    "indexed": 240,
+    "declared_total": 240,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -998,26 +1008,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 243,
+    "total_units": 247,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 242
+      "single_source": 246
     },
     "confidence_distribution": {
-      "low": 220,
+      "low": 224,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 243
+      "tentative": 247
     },
     "evidence_status_distribution": {
-      "missing": 51,
+      "missing": 55,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 222,
+      "count": 226,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1047,18 +1057,18 @@
       ]
     },
     "candidate_debt": {
-      "total": 863,
+      "total": 859,
       "by_origin_type": {
-        "source": 863
+        "source": 859
       },
       "by_candidate_type": {
         "claim": 52,
-        "unit": 811
+        "unit": 807
       },
       "by_state": {
         "approved": 7,
         "needs_evidence": 48,
-        "ready_for_review": 808
+        "ready_for_review": 804
       }
     },
     "candidate_inventory": {
@@ -1073,32 +1083,32 @@
         "unit": 1025
       },
       "by_state": {
-        "applied": 233,
+        "applied": 237,
         "approved": 7,
         "needs_evidence": 48,
         "no_delta": 13,
-        "ready_for_review": 808
+        "ready_for_review": 804
       },
       "by_lifecycle_class": {
-        "active": 863,
-        "terminal": 246
+        "active": 859,
+        "terminal": 250
       }
     },
     "research_debt": {
-      "single_source_units": 242,
-      "tentative_units": 243,
-      "low_confidence_units": 220,
+      "single_source_units": 246,
+      "tentative_units": 247,
+      "low_confidence_units": 224,
       "candidates_needing_evidence": 48,
-      "units_missing_hierarchy_assignment": 243
+      "units_missing_hierarchy_assignment": 247
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 454,
+    "empty_frontmatter_values": 460,
     "missing_sections": 0,
-    "bilingual_description_unverified": 233,
+    "bilingual_description_unverified": 237,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1110,7 +1120,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 243,
-    "total_findings": 687
+    "total_files": 247,
+    "total_findings": 697
   }
 }

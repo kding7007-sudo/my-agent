@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 236
+total: 240
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -703,6 +703,12 @@ index:
   title: '"官帽椅（Official''s hat chair）"'
   name_original: ''
   language_original: ''
+- slug: terms/paccha
+  type: terms
+  name_en: '"Paccha (Inca ritual vessel)"'
+  title: '"印加 Paccha 祭器（Paccha (Inca ritual vessel)）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/phoenician-alphabet
   type: terms
   name_en: Phoenician alphabet
@@ -803,6 +809,12 @@ index:
   type: terms
   name_en: '"Tifinagh"'
   title: '"提非纳文（Tifinagh）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/tipi
+  type: terms
+  name_en: '"Tipi"'
+  title: '"北美平原圆锥帐篷（Tipi）"'
   name_original: ''
   language_original: ''
 - slug: terms/tughra
@@ -1201,6 +1213,12 @@ index:
   title: '"阿桑特王国（Asante Kingdom）"'
   name_original: ''
   language_original: ''
+- slug: polities/aztec-empire
+  type: polities
+  name_en: '"Aztec Empire"'
+  title: '"阿兹特克帝国（Aztec Empire）"'
+  name_original: ''
+  language_original: ''
 - slug: polities/chola-dynasty
   type: polities
   name_en: '"Chola dynasty"'
@@ -1211,6 +1229,12 @@ index:
   type: polities
   name_en: '"Ghana Empire"'
   title: '"加纳帝国（Ghana Empire）"'
+  name_original: ''
+  language_original: ''
+- slug: polities/inca-empire
+  type: polities
+  name_en: '"Inca Empire"'
+  title: '"印加帝国（Inca Empire）"'
   name_original: ''
   language_original: ''
 - slug: polities/kamakura-shogunate
