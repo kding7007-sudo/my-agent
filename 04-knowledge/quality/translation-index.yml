@@ -1,5 +1,5 @@
-generated: '2026-12-07'
-total: 277
+generated: '2026-12-08'
+total: 282
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -85,6 +85,12 @@ index:
   title: '"毕昇（Bi Sheng）"'
   name_original: ''
   language_original: ''
+- slug: persons/charles-cressent
+  type: persons
+  name_en: '"Charles Cressent"'
+  title: '"夏尔·克里桑（Charles Cressent）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/charles-le-brun
   type: persons
   name_en: '"Charles Le Brun"'
@@ -167,6 +173,12 @@ index:
   type: persons
   name_en: '"Gerrit Jensen"'
   title: '"赫里特·延森（Gerrit Jensen）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/giambattista-bodoni
+  type: persons
+  name_en: '"Giambattista Bodoni"'
+  title: '"贾姆巴蒂斯塔·博多尼（Giambattista Bodoni）"'
   name_original: ''
   language_original: ''
 - slug: persons/giorgio-vasari
@@ -973,6 +985,12 @@ index:
   title: '"《阿拉伯语字母表》1592 年版（Alphabetum arabicum (1592 edition)）"'
   name_original: ''
   language_original: ''
+- slug: publications/bodoni-manuale-tipografico
+  type: publications
+  name_en: '"Manuale tipografico (Bodoni, 1818)"'
+  title: '"博多尼《排版指南》（1818 年版）（Manuale tipografico (Bodoni, 1818)）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/book-in-japan-kornicki
   type: publications
   name_en: '"The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century"'
@@ -1025,6 +1043,12 @@ index:
   type: publications
   name_en: '"Doctrina christiana y catecismo (Lima, 1584)"'
   title: '"《基督教教义与教理问答》（利马，1584 年）（Doctrina christiana y catecismo (Lima, 1584)）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/fournier-manuel-typographique
+  type: publications
+  name_en: '"Manuel typographique (Fournier)"'
+  title: '"富尼尔《排版指南》（Manuel typographique (Fournier)）"'
   name_original: ''
   language_original: ''
 - slug: publications/great-instauration
@@ -1397,6 +1421,12 @@ index:
   type: institutions
   name_en: '"Imperial School of Naval Engineering"'
   title: '"奥斯曼皇家海军工程学校（Imperial School of Naval Engineering）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/sevres-manufactory
+  type: institutions
+  name_en: '"Sèvres porcelain manufactory"'
+  title: '"塞佛尔瓷器制造厂（Sèvres porcelain manufactory）"'
   name_original: ''
   language_original: ''
 - slug: institutions/society-of-arts
