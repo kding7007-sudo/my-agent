@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 249
+total: 250
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -1109,6 +1109,12 @@ index:
   type: works
   name_en: '"Gutenberg Bible"'
   title: '"古腾堡《圣经》（Gutenberg Bible）"'
+  name_original: ''
+  language_original: ''
+- slug: works/hunminjeongeum-haerye-1446
+  type: works
+  name_en: '"Hunminjeongeum Haerye (1446)"'
+  title: '"《训民正音》解例本（Hunminjeongeum Haerye, 1446）"'
   name_original: ''
   language_original: ''
 - slug: works/hypnerotomachia-poliphili
