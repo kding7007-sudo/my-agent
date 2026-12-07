@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 195
+total: 198
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -379,6 +379,12 @@ index:
   title: '"阿尔巴雷洛罐（Albarello）"'
   name_original: ''
   language_original: ''
+- slug: terms/birchbark-canoe
+  type: terms
+  name_en: '"Birchbark canoe"'
+  title: '"桦树皮舟（Birchbark canoe）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/boulle-marquetry
   type: terms
   name_en: '"Boulle marquetry"'
@@ -673,6 +679,12 @@ index:
   title: '"图格拉（Tughra）"'
   name_original: ''
   language_original: ''
+- slug: terms/urpu
+  type: terms
+  name_en: '"Urpu"'
+  title: '"印加 Urpu 陶罐（Urpu）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/uruk-beveled-rim-bowls
   type: terms
   name_en: Uruk beveled-rim bowls
@@ -833,6 +845,12 @@ index:
   type: archives
   name_en: '"Portfolio of Villard de Honnecourt"'
   title: '"维拉尔·德·奥内库尔绘画笔记（Portfolio of Villard de Honnecourt）"'
+  name_original: ''
+  language_original: ''
+- slug: works/aztec-sun-stone
+  type: works
+  name_en: '"Aztec Sun Stone"'
+  title: '"墨西加太阳石（Aztec Sun Stone）"'
   name_original: ''
   language_original: ''
 - slug: works/bay-psalm-book
