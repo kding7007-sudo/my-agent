@@ -4,10 +4,10 @@
 
 | 指标 | 当前值 | 边界 |
 |---|---|---|
-| 知识元总数 | **219**（以 `current-health.json` 当前快照为准） | 实时扫描 |
+| 知识元总数 | **223**（以 `current-health.json` 当前快照为准） | 实时扫描 |
 | claim 数 | **46** | 断言层 |
 | relation 数 | **21** | 关系索引 |
-| structural_health | **117/130** | 结构契约健康 |
+| structural_health | **116/130** | 结构契约健康 |
 | traceability | **14/15** | 可追溯性 |
 
 ## 说明

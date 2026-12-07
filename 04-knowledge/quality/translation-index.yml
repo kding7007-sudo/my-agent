@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 212
+total: 216
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -47,6 +47,12 @@ index:
   type: persons
   name_en: '"Anton Koberger"'
   title: '"安东·科贝格（Anton Koberger）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/antonio-de-espinosa
+  type: persons
+  name_en: '"Antonio de Espinosa"'
+  title: '"安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa）"'
   name_original: ''
   language_original: ''
 - slug: persons/antonio-ricardo
@@ -223,6 +229,12 @@ index:
   title: '"约翰内斯·古腾堡（Johannes Gutenberg）"'
   name_original: ''
   language_original: ''
+- slug: persons/juan-pablos
+  type: persons
+  name_en: '"Juan Pablos"'
+  title: '"胡安·帕布洛（Juan Pablos）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/jurgensen-thomsen
   type: persons
   name_en: Jurgensen Thomsen
@@ -311,6 +323,12 @@ index:
   type: persons
   name_en: '"Shah Quli"'
   title: '"沙阿·库鲁（Shah Quli）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/sejong-the-great
+  type: persons
+  name_en: '"Sejong the Great"'
+  title: '"朝鲜世宗（Sejong the Great）"'
   name_original: ''
   language_original: ''
 - slug: persons/sen-no-rikyu
@@ -1031,6 +1049,12 @@ index:
   type: institutions
   name_en: '"English East India Company"'
   title: '"英国东印度公司（English East India Company）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/goa-printing-press
+  type: institutions
+  name_en: '"Jesuit printing press in Goa"'
+  title: '"早期果阿耶稣会印刷所（Jesuit printing press in Goa）"'
   name_original: ''
   language_original: ''
 - slug: institutions/gobelins-manufactory
