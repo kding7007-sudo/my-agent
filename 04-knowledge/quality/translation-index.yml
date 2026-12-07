@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 250
+total: 252
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -955,6 +955,12 @@ index:
   title: '"《论建筑》1485 年版（De re aedificatoria (1485 edition)）"'
   name_original: ''
   language_original: ''
+- slug: publications/doctrina-christiana-lima-1584
+  type: publications
+  name_en: '"Doctrina christiana y catecismo (Lima, 1584)"'
+  title: '"《基督教教义与教理问答》（利马，1584 年）（Doctrina christiana y catecismo (Lima, 1584)）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/great-instauration
   type: publications
   name_en: '"Instauratio magna"'
@@ -965,6 +971,12 @@ index:
   type: publications
   name_en: '"Treaty of Kanagawa"'
   title: '"《神奈川条约》（Treaty of Kanagawa）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/lima-calendar-pragmatica-1584
+  type: publications
+  name_en: '"Pragmática sobre los diez días del año (Lima, 1584)"'
+  title: '"利马历法改革公告（1584 年）（Pragmática sobre los diez días del año (Lima, 1584)）"'
   name_original: ''
   language_original: ''
 - slug: publications/london-gazette

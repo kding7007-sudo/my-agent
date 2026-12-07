@@ -191,3 +191,10 @@
 | ch07-taj-mahal | 主体与附属建筑分列完工时间。 |
 
 《训民正音》文献与文字系统分属不同对象。原账本未见单独的《训民正音》文献候选，暂留补充候选位，不并入 ch07-hangul。
+
+### 补充候选与待证断言
+
+利马 1584 年印刷品分别按公告与书籍登记；详见本包补充候选账本。波特《Modern Negro Art》已查到大都会艺术博物馆所藏 1943 年版，史密森尼所藏再版目录可定位到讨论南北战争前黑人艺术家和工匠的一章。现有可读记录仍不足以定位马格林所转述措辞的准确页码，暂缓决定保留。
+
+- https://www.metmuseum.org/art/collection/search/857101
+- https://www.si.edu/object/modern-negro-art-james-porter%3Asiris_sil_1470

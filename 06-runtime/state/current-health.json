@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T22:31:11",
+  "timestamp": "2026-12-07T22:33:46",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 257,
+    "total_units": 259,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,14 +29,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 257,
+    "total_units": 259,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 257,
+    "units_missing_any_assignment": 259,
     "field_coverage": {
-      "primary_domain": "0/257",
-      "primary_dimension": "0/257",
-      "primary_theme": "0/257",
-      "topic_memberships": "0/257"
+      "primary_domain": "0/259",
+      "primary_dimension": "0/259",
+      "primary_theme": "0/259",
+      "topic_memberships": "0/259"
     }
   },
   "counts_by_type": {
@@ -49,7 +49,7 @@
     "places": 5,
     "buildings": 8,
     "works": 17,
-    "publications": 22,
+    "publications": 24,
     "archives": 7,
     "terms": 77,
     "notions": 1,
@@ -202,8 +202,10 @@
       "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
+      "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
       "04-knowledge/units/publications/great-instauration.md",
       "04-knowledge/units/publications/kanagawa-treaty.md",
+      "04-knowledge/units/publications/lima-calendar-pragmatica-1584.md",
       "04-knowledge/units/publications/london-gazette.md",
       "04-knowledge/units/publications/lucas-industrial-milling.md",
       "04-knowledge/units/publications/molina-vocabulario.md",
@@ -447,8 +449,10 @@
       "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
+      "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
       "04-knowledge/units/publications/great-instauration.md",
       "04-knowledge/units/publications/kanagawa-treaty.md",
+      "04-knowledge/units/publications/lima-calendar-pragmatica-1584.md",
       "04-knowledge/units/publications/london-gazette.md",
       "04-knowledge/units/publications/lucas-industrial-milling.md",
       "04-knowledge/units/publications/molina-vocabulario.md",
@@ -592,8 +596,8 @@
       "tags": 17
     },
     "publications": {
-      "sub_type": 22,
-      "tags": 22
+      "sub_type": 24,
+      "tags": 24
     },
     "archives": {
       "sub_type": 7,
@@ -681,9 +685,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 257,
+    "sources_with_evidence_ref": 259,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 257,
+    "evidence_ref_resolvable": 259,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -712,7 +716,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 65,
+      "count": 67,
       "files": [
         "04-knowledge/units/persons/antonio-de-espinosa.md",
         "04-knowledge/units/persons/antonio-ricardo.md",
@@ -746,7 +750,9 @@
         "04-knowledge/units/works/join-or-die.md",
         "04-knowledge/units/publications/book-in-japan-kornicki.md",
         "04-knowledge/units/publications/boston-news-letter.md",
+        "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
         "04-knowledge/units/publications/kanagawa-treaty.md",
+        "04-knowledge/units/publications/lima-calendar-pragmatica-1584.md",
         "04-knowledge/units/publications/molina-vocabulario.md",
         "04-knowledge/units/publications/pennsylvania-gazette.md",
         "04-knowledge/units/publications/printing-in-the-americas.md",
@@ -932,11 +938,11 @@
       }
     },
     "publications": {
-      "total": 22,
+      "total": 24,
       "coverage": {
-        "title_original": "0/22",
-        "title_original_language": "0/22",
-        "title_zh": "22/22"
+        "title_original": "0/24",
+        "title_original_language": "0/24",
+        "title_zh": "24/24"
       }
     },
     "archives": {
@@ -967,9 +973,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 250,
-    "indexed": 250,
-    "declared_total": 250,
+    "expected": 252,
+    "indexed": 252,
+    "declared_total": 252,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1038,26 +1044,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 257,
+    "total_units": 259,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 256
+      "single_source": 258
     },
     "confidence_distribution": {
-      "low": 234,
+      "low": 236,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 257
+      "tentative": 259
     },
     "evidence_status_distribution": {
-      "missing": 65,
+      "missing": 67,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 236,
+      "count": 238,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1103,19 +1109,19 @@
       }
     },
     "candidate_inventory": {
-      "total": 1110,
+      "total": 1112,
       "by_origin_type": {
-        "external": 1,
+        "external": 3,
         "knowledge": 1,
         "source": 1108
       },
       "by_candidate_type": {
         "claim": 83,
         "evidence": 1,
-        "unit": 1026
+        "unit": 1028
       },
       "by_state": {
-        "applied": 247,
+        "applied": 249,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
@@ -1124,24 +1130,24 @@
       },
       "by_lifecycle_class": {
         "active": 847,
-        "terminal": 263
+        "terminal": 265
       }
     },
     "research_debt": {
-      "single_source_units": 256,
-      "tentative_units": 257,
-      "low_confidence_units": 234,
+      "single_source_units": 258,
+      "tentative_units": 259,
+      "low_confidence_units": 236,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 257
+      "units_missing_hierarchy_assignment": 259
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 480,
+    "empty_frontmatter_values": 484,
     "missing_sections": 0,
-    "bilingual_description_unverified": 247,
+    "bilingual_description_unverified": 249,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1153,7 +1159,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 257,
-    "total_findings": 727
+    "total_files": 259,
+    "total_findings": 733
   }
 }
