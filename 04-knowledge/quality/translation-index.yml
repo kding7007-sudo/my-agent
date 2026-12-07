@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 222
+total: 226
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -367,6 +367,12 @@ index:
   title: '"王祯（Wang Zhen）"'
   name_original: ''
   language_original: ''
+- slug: persons/william-caslon
+  type: persons
+  name_en: '"William Caslon"'
+  title: '"威廉·卡斯隆（William Caslon）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/william-caxton
   type: persons
   name_en: '"William Caxton"'
@@ -473,6 +479,12 @@ index:
   type: terms
   name_en: '"Carrack"'
   title: '"卡拉克大帆船（Carrack）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/caslon-type
+  type: terms
+  name_en: '"Caslon types"'
+  title: '"卡斯隆字体（Caslon types）"'
   name_original: ''
   language_original: ''
 - slug: terms/cassone
@@ -805,6 +817,12 @@ index:
   title: '"《阿拉伯语字母表》1592 年版（Alphabetum arabicum (1592 edition)）"'
   name_original: ''
   language_original: ''
+- slug: publications/book-in-japan-kornicki
+  type: publications
+  name_en: '"The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century"'
+  title: '"《日本图书：从初始到十九世纪的文化史》（The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Cen'
+  name_original: ''
+  language_original: ''
 - slug: publications/book-of-hebrew-script-yardeni
   type: publications
   name_en: '"The Book of Hebrew Script"'
@@ -875,6 +893,12 @@ index:
   type: publications
   name_en: '"The Pillow Book"'
   title: '"《枕草子》（The Pillow Book）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/printing-in-the-americas
+  type: publications
+  name_en: '"Printing in the Americas"'
+  title: '"《美洲印刷史》（Printing in the Americas）"'
   name_original: ''
   language_original: ''
 - slug: publications/printing-types-updike
