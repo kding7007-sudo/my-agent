@@ -1,5 +1,5 @@
 generated: '2026-12-08'
-total: 286
+total: 290
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -115,6 +115,12 @@ index:
   title: '"克洛德·加拉蒙（Claude Garamond）"'
   name_original: ''
   language_original: ''
+- slug: persons/cyrus-mccormick
+  type: persons
+  name_en: '"Cyrus Hall McCormick"'
+  title: '"赛勒斯·麦克尔米克（Cyrus Hall McCormick）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/daniel-bomberg
   type: persons
   name_en: '"Daniel Bomberg"'
@@ -127,6 +133,12 @@ index:
   title: 丹尼尔·威尔逊（Daniel Wilson）
   name_original: Daniel Wilson
   language_original: en
+- slug: persons/eli-whitney
+  type: persons
+  name_en: '"Eli Whitney"'
+  title: '"伊莱·惠特尼（Eli Whitney）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/erhard-ratdolt
   type: persons
   name_en: '"Erhard Ratdolt"'
@@ -1231,6 +1243,12 @@ index:
   title: '"塞里尼盐罐（Cellini Salt Cellar）"'
   name_original: ''
   language_original: ''
+- slug: works/cotton-gin
+  type: works
+  name_en: '"Whitney cotton gin"'
+  title: '"惠特尼轧棉机（Whitney cotton gin）"'
+  name_original: ''
+  language_original: ''
 - slug: works/cressent-commode-1982-60-56
   type: works
   name_en: '"Charles Cressent’s commode (1982.60.56)"'
@@ -1295,6 +1313,12 @@ index:
   type: works
   name_en: '"Jikji (1377 printing)"'
   title: '"1377 年《直指》印本（Jikji (1377 printing)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/john-bull-locomotive
+  type: works
+  name_en: '"John Bull locomotive"'
+  title: '"约翰公牛号机车（John Bull locomotive）"'
   name_original: ''
   language_original: ''
 - slug: works/join-or-die
