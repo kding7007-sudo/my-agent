@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T23:44:45",
+  "timestamp": "2026-12-07T23:48:38",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 267,
+    "total_units": 271,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,26 +29,26 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 267,
+    "total_units": 271,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 267,
+    "units_missing_any_assignment": 271,
     "field_coverage": {
-      "primary_domain": "0/267",
-      "primary_dimension": "0/267",
-      "primary_theme": "0/267",
-      "topic_memberships": "0/267"
+      "primary_domain": "0/271",
+      "primary_dimension": "0/271",
+      "primary_theme": "0/271",
+      "topic_memberships": "0/271"
     }
   },
   "counts_by_type": {
     "persons": 73,
     "families": 3,
-    "institutions": 13,
+    "institutions": 15,
     "polities": 12,
     "civilizations": 3,
     "cultures": 13,
     "places": 5,
-    "buildings": 8,
-    "works": 19,
+    "buildings": 9,
+    "works": 20,
     "publications": 25,
     "archives": 7,
     "terms": 77,
@@ -151,9 +151,11 @@
       "04-knowledge/units/institutions/goa-printing-press.md",
       "04-knowledge/units/institutions/gobelins-manufactory.md",
       "04-knowledge/units/institutions/house-of-elzevir.md",
+      "04-knowledge/units/institutions/london-mechanics-institute.md",
       "04-knowledge/units/institutions/medici-oriental-press.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/institutions/ottoman-naval-engineering-school.md",
+      "04-knowledge/units/institutions/society-of-arts.md",
       "04-knowledge/units/institutions/venetian-arsenal.md",
       "04-knowledge/units/polities/chola-dynasty.md",
       "04-knowledge/units/polities/ghana-empire.md",
@@ -174,6 +176,7 @@
       "04-knowledge/units/places/surat.md",
       "04-knowledge/units/places/teotihuacan.md",
       "04-knowledge/units/buildings/chartres-cathedral.md",
+      "04-knowledge/units/buildings/clifton-suspension-bridge.md",
       "04-knowledge/units/buildings/great-mosque-of-kairouan.md",
       "04-knowledge/units/buildings/hall-of-mirrors-versailles.md",
       "04-knowledge/units/buildings/khajuraho-temples.md",
@@ -186,6 +189,7 @@
       "04-knowledge/units/works/cellini-salt-cellar.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
       "04-knowledge/units/works/dunlap-broadside.md",
+      "04-knowledge/units/works/great-western-steamship.md",
       "04-knowledge/units/works/gutenberg-bible.md",
       "04-knowledge/units/works/hunminjeongeum-haerye-1446.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
@@ -390,9 +394,11 @@
       "04-knowledge/units/institutions/goa-printing-press.md",
       "04-knowledge/units/institutions/gobelins-manufactory.md",
       "04-knowledge/units/institutions/house-of-elzevir.md",
+      "04-knowledge/units/institutions/london-mechanics-institute.md",
       "04-knowledge/units/institutions/medici-oriental-press.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/institutions/ottoman-naval-engineering-school.md",
+      "04-knowledge/units/institutions/society-of-arts.md",
       "04-knowledge/units/institutions/venetian-arsenal.md",
       "04-knowledge/units/polities/asante-kingdom.md",
       "04-knowledge/units/polities/aztec-empire.md",
@@ -428,6 +434,7 @@
       "04-knowledge/units/places/surat.md",
       "04-knowledge/units/places/teotihuacan.md",
       "04-knowledge/units/buildings/chartres-cathedral.md",
+      "04-knowledge/units/buildings/clifton-suspension-bridge.md",
       "04-knowledge/units/buildings/great-mosque-of-kairouan.md",
       "04-knowledge/units/buildings/hall-of-mirrors-versailles.md",
       "04-knowledge/units/buildings/khajuraho-temples.md",
@@ -440,6 +447,7 @@
       "04-knowledge/units/works/cellini-salt-cellar.md",
       "04-knowledge/units/works/diamond-sutra-868.md",
       "04-knowledge/units/works/dunlap-broadside.md",
+      "04-knowledge/units/works/great-western-steamship.md",
       "04-knowledge/units/works/gutenberg-bible.md",
       "04-knowledge/units/works/hunminjeongeum-haerye-1446.md",
       "04-knowledge/units/works/hypnerotomachia-poliphili.md",
@@ -584,8 +592,8 @@
       "tags": 3
     },
     "institutions": {
-      "sub_type": 13,
-      "tags": 13
+      "sub_type": 15,
+      "tags": 15
     },
     "polities": {
       "sub_type": 6,
@@ -604,12 +612,12 @@
       "tags": 5
     },
     "buildings": {
-      "sub_type": 8,
-      "tags": 8
+      "sub_type": 9,
+      "tags": 9
     },
     "works": {
-      "sub_type": 18,
-      "tags": 19
+      "sub_type": 19,
+      "tags": 20
     },
     "publications": {
       "sub_type": 25,
@@ -701,9 +709,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 267,
+    "sources_with_evidence_ref": 271,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 267,
+    "evidence_ref_resolvable": 271,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -732,7 +740,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 75,
+      "count": 79,
       "files": [
         "04-knowledge/units/persons/abraham-darby.md",
         "04-knowledge/units/persons/antonio-de-espinosa.md",
@@ -750,6 +758,8 @@
         "04-knowledge/units/persons/suminokura-soan.md",
         "04-knowledge/units/persons/william-caslon.md",
         "04-knowledge/units/institutions/goa-printing-press.md",
+        "04-knowledge/units/institutions/london-mechanics-institute.md",
+        "04-knowledge/units/institutions/society-of-arts.md",
         "04-knowledge/units/polities/asante-kingdom.md",
         "04-knowledge/units/polities/aztec-empire.md",
         "04-knowledge/units/polities/inca-empire.md",
@@ -760,10 +770,12 @@
         "04-knowledge/units/places/jamestown.md",
         "04-knowledge/units/places/jingdezhen.md",
         "04-knowledge/units/places/surat.md",
+        "04-knowledge/units/buildings/clifton-suspension-bridge.md",
         "04-knowledge/units/buildings/taj-mahal.md",
         "04-knowledge/units/works/aztec-sun-stone.md",
         "04-knowledge/units/works/bay-psalm-book.md",
         "04-knowledge/units/works/dunlap-broadside.md",
+        "04-knowledge/units/works/great-western-steamship.md",
         "04-knowledge/units/works/hunminjeongeum-haerye-1446.md",
         "04-knowledge/units/works/ise-monogatari-1608.md",
         "04-knowledge/units/works/jikji-1377.md",
@@ -909,12 +921,12 @@
       }
     },
     "institutions": {
-      "total": 13,
+      "total": 15,
       "coverage": {
-        "name_original": "0/13",
-        "language_original": "0/13",
-        "name_zh": "0/13",
-        "translation_status": "0/13"
+        "name_original": "0/15",
+        "language_original": "0/15",
+        "name_zh": "0/15",
+        "translation_status": "0/15"
       }
     },
     "polities": {
@@ -945,20 +957,20 @@
       }
     },
     "buildings": {
-      "total": 8,
+      "total": 9,
       "coverage": {
-        "name_original": "0/8",
-        "language_original": "0/8",
-        "name_zh": "0/8",
-        "translation_status": "0/8"
+        "name_original": "0/9",
+        "language_original": "0/9",
+        "name_zh": "0/9",
+        "translation_status": "0/9"
       }
     },
     "works": {
-      "total": 19,
+      "total": 20,
       "coverage": {
-        "title_original": "0/19",
-        "title_original_language": "0/19",
-        "title_zh": "19/19"
+        "title_original": "0/20",
+        "title_original_language": "0/20",
+        "title_zh": "20/20"
       }
     },
     "publications": {
@@ -997,9 +1009,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 259,
-    "indexed": 259,
-    "declared_total": 259,
+    "expected": 263,
+    "indexed": 263,
+    "declared_total": 263,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1068,26 +1080,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 267,
+    "total_units": 271,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 266
+      "single_source": 270
     },
     "confidence_distribution": {
-      "low": 244,
+      "low": 248,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 267
+      "tentative": 271
     },
     "evidence_status_distribution": {
-      "missing": 75,
+      "missing": 79,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 246,
+      "count": 250,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1097,6 +1109,7 @@
         "archives/tres-riches-heures.md",
         "archives/villard-portfolio.md",
         "buildings/chartres-cathedral.md",
+        "buildings/clifton-suspension-bridge.md",
         "buildings/great-mosque-of-kairouan.md",
         "buildings/hall-of-mirrors-versailles.md",
         "buildings/khajuraho-temples.md",
@@ -1112,24 +1125,23 @@
         "cultures/moche-culture.md",
         "cultures/nok-culture.md",
         "cultures/thule-culture.md",
-        "cultures/tlingit-culture.md",
-        "cultures/zapotec-culture.md"
+        "cultures/tlingit-culture.md"
       ]
     },
     "candidate_debt": {
-      "total": 839,
+      "total": 835,
       "by_origin_type": {
-        "source": 839
+        "source": 835
       },
       "by_candidate_type": {
         "claim": 51,
-        "unit": 788
+        "unit": 784
       },
       "by_state": {
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
-        "ready_for_review": 784
+        "ready_for_review": 780
       }
     },
     "candidate_inventory": {
@@ -1145,33 +1157,33 @@
         "unit": 1028
       },
       "by_state": {
-        "applied": 257,
+        "applied": 261,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
         "no_delta": 16,
-        "ready_for_review": 784
+        "ready_for_review": 780
       },
       "by_lifecycle_class": {
-        "active": 839,
-        "terminal": 273
+        "active": 835,
+        "terminal": 277
       }
     },
     "research_debt": {
-      "single_source_units": 266,
-      "tentative_units": 267,
-      "low_confidence_units": 244,
+      "single_source_units": 270,
+      "tentative_units": 271,
+      "low_confidence_units": 248,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 267
+      "units_missing_hierarchy_assignment": 271
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 500,
+    "empty_frontmatter_values": 508,
     "missing_sections": 0,
-    "bilingual_description_unverified": 257,
+    "bilingual_description_unverified": 261,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1183,7 +1195,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 267,
-    "total_findings": 757
+    "total_files": 271,
+    "total_findings": 769
   }
 }

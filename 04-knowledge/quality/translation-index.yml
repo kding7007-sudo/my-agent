@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 259
+total: 263
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -1147,6 +1147,12 @@ index:
   title: '"《独立宣言》邓拉普单页印本（Dunlap Broadside of the Declaration of Independence）"'
   name_original: ''
   language_original: ''
+- slug: works/great-western-steamship
+  type: works
+  name_en: '"SS Great Western"'
+  title: '"大西方号蒸汽船（SS Great Western）"'
+  name_original: ''
+  language_original: ''
 - slug: works/gutenberg-bible
   type: works
   name_en: '"Gutenberg Bible"'
@@ -1285,6 +1291,12 @@ index:
   title: '"艾尔塞维尔出版社（House of Elzevir）"'
   name_original: ''
   language_original: ''
+- slug: institutions/london-mechanics-institute
+  type: institutions
+  name_en: '"London Mechanics’ Institute"'
+  title: '"伦敦机械学院（London Mechanics’ Institute）"'
+  name_original: ''
+  language_original: ''
 - slug: institutions/medici-oriental-press
   type: institutions
   name_en: '"Medici Oriental Press"'
@@ -1301,6 +1313,12 @@ index:
   type: institutions
   name_en: '"Imperial School of Naval Engineering"'
   title: '"奥斯曼皇家海军工程学校（Imperial School of Naval Engineering）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/society-of-arts
+  type: institutions
+  name_en: '"Society for the Encouragement of Arts, Manufactures and Commerce"'
+  title: '"英国艺术协会（Society for the Encouragement of Arts, Manufactures and Commerce）"'
   name_original: ''
   language_original: ''
 - slug: institutions/venetian-arsenal
@@ -1511,6 +1529,12 @@ index:
   type: buildings
   name_en: '"Chartres Cathedral"'
   title: '"沙特尔大教堂（Chartres Cathedral）"'
+  name_original: ''
+  language_original: ''
+- slug: buildings/clifton-suspension-bridge
+  type: buildings
+  name_en: '"Clifton Suspension Bridge"'
+  title: '"克里夫顿吊桥（Clifton Suspension Bridge）"'
   name_original: ''
   language_original: ''
 - slug: buildings/great-mosque-of-kairouan
