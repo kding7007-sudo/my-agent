@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 226
+total: 229
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -173,6 +173,12 @@ index:
   type: persons
   name_en: '"Henri Pirenne"'
   title: '"亨利·皮雷纳（Henri Pirenne）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/honami-koetsu
+  type: persons
+  name_en: '"Hon’ami Kōetsu"'
+  title: '"本阿弥光悦（Hon’ami Kōetsu）"'
   name_original: ''
   language_original: ''
 - slug: persons/huai-su
@@ -353,6 +359,12 @@ index:
   type: persons
   name_en: '"Süleiman I"'
   title: '"苏莱曼一世（Süleiman I）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/suminokura-soan
+  type: persons
+  name_en: '"Suminokura Sōan"'
+  title: '"角仓素庵（Suminokura Sōan）"'
   name_original: ''
   language_original: ''
 - slug: persons/villard-de-honnecourt
@@ -1007,6 +1019,12 @@ index:
   type: works
   name_en: '"Hypnerotomachia Poliphili (1499 edition)"'
   title: '"《寻爱绮梦》1499 年印本（Hypnerotomachia Poliphili (1499 edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: works/ise-monogatari-1608
+  type: works
+  name_en: '"The Tales of Ise (1608 Saga edition)"'
+  title: '"嵯峨本《伊势物语》（1608 年版）（The Tales of Ise (1608 Saga edition)）"'
   name_original: ''
   language_original: ''
 - slug: works/jikji-1377
