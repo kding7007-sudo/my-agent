@@ -1,5 +1,5 @@
 generated: '2026-12-08'
-total: 290
+total: 294
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -133,6 +133,12 @@ index:
   title: 丹尼尔·威尔逊（Daniel Wilson）
   name_original: Daniel Wilson
   language_original: en
+- slug: persons/darius-wells
+  type: persons
+  name_en: '"Darius Wells"'
+  title: '"达赖厄斯·威尔斯（Darius Wells）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/eli-whitney
   type: persons
   name_en: '"Eli Whitney"'
@@ -409,6 +415,12 @@ index:
   title: '"理查德·特里维西克（Richard Trevithick）"'
   name_original: ''
   language_original: ''
+- slug: persons/robert-fulton
+  type: persons
+  name_en: '"Robert Fulton"'
+  title: '"罗伯特·富尔顿（Robert Fulton）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/roger-bacon
   type: persons
   name_en: '"Roger Bacon"'
@@ -533,6 +545,12 @@ index:
   type: terms
   name_en: '"Albarello"'
   title: '"阿尔巴雷洛罐（Albarello）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/american-wood-type
+  type: terms
+  name_en: '"American wood type"'
+  title: '"美国木活字（American wood type）"'
   name_original: ''
   language_original: ''
 - slug: terms/asante-goldweights
@@ -1241,6 +1259,12 @@ index:
   type: works
   name_en: '"Cellini Salt Cellar"'
   title: '"塞里尼盐罐（Cellini Salt Cellar）"'
+  name_original: ''
+  language_original: ''
+- slug: works/clermont-steamboat
+  type: works
+  name_en: '"Clermont steamboat"'
+  title: '"克莱蒙特号蒸汽船（Clermont steamboat）"'
   name_original: ''
   language_original: ''
 - slug: works/cotton-gin
