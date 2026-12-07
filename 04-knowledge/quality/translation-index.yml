@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 232
+total: 236
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -59,6 +59,12 @@ index:
   type: persons
   name_en: '"Antonio Ricardo"'
   title: '"安东尼奥·里卡多（Antonio Ricardo）"'
+  name_original: ''
+  language_original: ''
+- slug: persons/benjamin-franklin
+  type: persons
+  name_en: '"Benjamin Franklin"'
+  title: '"本杰明·富兰克林（Benjamin Franklin）"'
   name_original: ''
   language_original: ''
 - slug: persons/benvenuto-cellini
@@ -679,6 +685,12 @@ index:
   title: '"穆拉诺玻璃（Murano glass）"'
   name_original: ''
   language_original: ''
+- slug: terms/nastaliq
+  type: terms
+  name_en: '"Nastaʿlīq"'
+  title: '"纳斯塔利克体（Nastaʿlīq）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/nonesuch-chest
   type: terms
   name_en: '"Nonsuch chest"'
@@ -895,6 +907,12 @@ index:
   title: '"《伟大复兴》（Instauratio magna）"'
   name_original: ''
   language_original: ''
+- slug: publications/kanagawa-treaty
+  type: publications
+  name_en: '"Treaty of Kanagawa"'
+  title: '"《神奈川条约》（Treaty of Kanagawa）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/london-gazette
   type: publications
   name_en: '"The London Gazette"'
@@ -917,6 +935,12 @@ index:
   type: publications
   name_en: '"Nuremberg Chronicle (1493 Latin edition)"'
   title: '"《纽伦堡编年史》1493 年拉丁文版（Nuremberg Chronicle (1493 Latin edition)）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/pennsylvania-gazette
+  type: publications
+  name_en: '"The Pennsylvania Gazette"'
+  title: '"《宾夕法尼亚公报》（The Pennsylvania Gazette）"'
   name_original: ''
   language_original: ''
 - slug: publications/pillow-book
