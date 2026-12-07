@@ -1,5 +1,5 @@
 generated: '2026-12-07'
-total: 202
+total: 207
 index:
 - slug: persons/adam-robert-lucas
   type: persons
@@ -301,6 +301,12 @@ index:
   title: '"沙阿·库鲁（Shah Quli）"'
   name_original: ''
   language_original: ''
+- slug: persons/sen-no-rikyu
+  type: persons
+  name_en: '"Sen no Rikyū"'
+  title: '"千利休（Sen no Rikyū）"'
+  name_original: ''
+  language_original: ''
 - slug: persons/shen-kuo
   type: persons
   name_en: '"Shen Kuo"'
@@ -395,6 +401,12 @@ index:
   type: terms
   name_en: '"Birchbark canoe"'
   title: '"桦树皮舟（Birchbark canoe）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/blue-and-white-porcelain
+  type: terms
+  name_en: '"Blue-and-white porcelain"'
+  title: '"青花瓷（Blue-and-white porcelain）"'
   name_original: ''
   language_original: ''
 - slug: terms/boulle-marquetry
@@ -547,6 +559,12 @@ index:
   title: '"伊兹尼克陶瓷（Iznik ceramics）"'
   name_original: ''
   language_original: ''
+- slug: terms/jamdani
+  type: terms
+  name_en: '"Jamdani weaving"'
+  title: '"Jamdani 织造（Jamdani weaving）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/kamares-ware
   type: terms
   name_en: Kamares ware
@@ -629,6 +647,12 @@ index:
   type: terms
   name_en: '"Qulliq"'
   title: '"因纽特油灯（Qulliq）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/raku-ware
+  type: terms
+  name_en: '"Raku tea ware"'
+  title: '"乐烧茶碗（Raku tea ware）"'
   name_original: ''
   language_original: ''
 - slug: terms/rock-art
@@ -1157,6 +1181,12 @@ index:
   type: places
   name_en: '"Igbo-Ukwu"'
   title: '"伊博乌科渥（Igbo-Ukwu）"'
+  name_original: ''
+  language_original: ''
+- slug: places/jingdezhen
+  type: places
+  name_en: '"Jingdezhen"'
+  title: '"景德镇（Jingdezhen）"'
   name_original: ''
   language_original: ''
 - slug: places/teotihuacan
