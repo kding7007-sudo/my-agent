@@ -1,5 +1,5 @@
 generated: '2026-12-08'
-total: 294
+total: 301
 index:
 - slug: persons/abraham-darby
   type: persons
@@ -859,6 +859,12 @@ index:
   title: '"安妮女王式家具（Queen Anne furniture）"'
   name_original: ''
   language_original: ''
+- slug: terms/queens-ware
+  type: terms
+  name_en: '"Queen’s Ware"'
+  title: '"王后御用陶器（Queen’s Ware）"'
+  name_original: ''
+  language_original: ''
 - slug: terms/quipu
   type: terms
   name_en: '"Khipu (quipu)"'
@@ -899,6 +905,12 @@ index:
   type: terms
   name_en: '"Roman printing type"'
   title: '"罗马活字（Roman printing type）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/russian-civil-script
+  type: terms
+  name_en: '"Russian civil script"'
+  title: '"俄国民用西里尔字体（Russian civil script）"'
   name_original: ''
   language_original: ''
 - slug: terms/saz-decoration
@@ -1075,6 +1087,12 @@ index:
   title: '"《Champ fleury》1529 年版（Champ fleury (1529 edition)）"'
   name_original: ''
   language_original: ''
+- slug: publications/commercial-political-atlas
+  type: publications
+  name_en: '"The Commercial and Political Atlas"'
+  title: '"《商业与政治图解》（The Commercial and Political Atlas）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/de-re-aedificatoria
   type: publications
   name_en: '"De re aedificatoria (1485 edition)"'
@@ -1189,10 +1207,22 @@ index:
   title: '"《万物：中国艺术中的模件化和规模化生产》（Ten Thousand Things: Module and Mass Production in Chinese Art）"'
   name_original: ''
   language_original: ''
+- slug: publications/vedomosti
+  type: publications
+  name_en: '"Vedomosti"'
+  title: '"彼得一世时期《新闻》（Vedomosti）"'
+  name_original: ''
+  language_original: ''
 - slug: publications/wealth-of-nations
   type: publications
   name_en: '"An Inquiry into the Nature and Causes of the Wealth of Nations"'
   title: '"《国富论》（An Inquiry into the Nature and Causes of the Wealth of Nations）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/william-caslon-specimen-1734
+  type: publications
+  name_en: '"William Caslon’s 1734 type specimen"'
+  title: '"威廉·卡斯隆字样单（1734 年）（William Caslon’s 1734 type specimen）"'
   name_original: ''
   language_original: ''
 - slug: publications/xianqing-ouji
@@ -1357,6 +1387,12 @@ index:
   title: '"康尼格与鲍尔滚筒印刷机（Koenig and Bauer cylinder printing press）"'
   name_original: ''
   language_original: ''
+- slug: works/mechanical-reaper
+  type: works
+  name_en: '"McCormick mechanical reaper"'
+  title: '"麦克尔米克机械收割机（McCormick mechanical reaper）"'
+  name_original: ''
+  language_original: ''
 - slug: works/plantin-polyglot-bible
   type: works
   name_en: '"Plantin Polyglot Bible"'
@@ -1493,6 +1529,12 @@ index:
   type: institutions
   name_en: '"Imperial School of Naval Engineering"'
   title: '"奥斯曼皇家海军工程学校（Imperial School of Naval Engineering）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/russian-imperial-porcelain-factory
+  type: institutions
+  name_en: '"Imperial Porcelain Factory of Russia"'
+  title: '"俄国帝国瓷器厂（Imperial Porcelain Factory of Russia）"'
   name_original: ''
   language_original: ''
 - slug: institutions/sevres-manufactory

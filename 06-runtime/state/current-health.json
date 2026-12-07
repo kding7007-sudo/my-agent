@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:12:28",
+  "timestamp": "2026-12-08T00:19:03",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -13,7 +13,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 303,
+    "total_units": 310,
     "type_coverage": "15/15",
     "base_type_coverage": "15/15",
     "structure_node_coverage": "0/4",
@@ -29,29 +29,29 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 303,
+    "total_units": 310,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 303,
+    "units_missing_any_assignment": 310,
     "field_coverage": {
-      "primary_domain": "0/303",
-      "primary_dimension": "0/303",
-      "primary_theme": "0/303",
-      "topic_memberships": "0/303"
+      "primary_domain": "0/310",
+      "primary_dimension": "0/310",
+      "primary_theme": "0/310",
+      "topic_memberships": "0/310"
     }
   },
   "counts_by_type": {
     "persons": 86,
     "families": 3,
-    "institutions": 18,
+    "institutions": 19,
     "polities": 12,
     "civilizations": 3,
     "cultures": 13,
     "places": 5,
     "buildings": 9,
-    "works": 27,
-    "publications": 31,
+    "works": 28,
+    "publications": 34,
     "archives": 7,
-    "terms": 79,
+    "terms": 81,
     "notions": 1,
     "events": 1,
     "procedures": 8
@@ -170,6 +170,7 @@
       "04-knowledge/units/institutions/medici-oriental-press.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/institutions/ottoman-naval-engineering-school.md",
+      "04-knowledge/units/institutions/russian-imperial-porcelain-factory.md",
       "04-knowledge/units/institutions/sevres-manufactory.md",
       "04-knowledge/units/institutions/society-of-arts.md",
       "04-knowledge/units/institutions/venetian-arsenal.md",
@@ -219,6 +220,7 @@
       "04-knowledge/units/works/john-bull-locomotive.md",
       "04-knowledge/units/works/join-or-die.md",
       "04-knowledge/units/works/koenig-steam-press.md",
+      "04-knowledge/units/works/mechanical-reaper.md",
       "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/rocket-locomotive.md",
@@ -236,6 +238,7 @@
       "04-knowledge/units/publications/cabinet-makers-director.md",
       "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
+      "04-knowledge/units/publications/commercial-political-atlas.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
       "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
       "04-knowledge/units/publications/fournier-manuel-typographique.md",
@@ -255,7 +258,9 @@
       "04-knowledge/units/publications/sheraton-drawing-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
+      "04-knowledge/units/publications/vedomosti.md",
       "04-knowledge/units/publications/wealth-of-nations.md",
+      "04-knowledge/units/publications/william-caslon-specimen-1734.md",
       "04-knowledge/units/publications/xianqing-ouji.md",
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/archives/florentine-codex.md",
@@ -312,12 +317,14 @@
       "04-knowledge/units/terms/official-hat-chair.md",
       "04-knowledge/units/terms/paccha.md",
       "04-knowledge/units/terms/queen-anne-furniture.md",
+      "04-knowledge/units/terms/queens-ware.md",
       "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
       "04-knowledge/units/terms/red-seal-ships.md",
       "04-knowledge/units/terms/romain-du-roi.md",
       "04-knowledge/units/terms/roman-printing-type.md",
+      "04-knowledge/units/terms/russian-civil-script.md",
       "04-knowledge/units/terms/saz-decoration.md",
       "04-knowledge/units/terms/scriptorium.md",
       "04-knowledge/units/terms/seto-ware.md",
@@ -445,6 +452,7 @@
       "04-knowledge/units/institutions/medici-oriental-press.md",
       "04-knowledge/units/institutions/muteferrika-press.md",
       "04-knowledge/units/institutions/ottoman-naval-engineering-school.md",
+      "04-knowledge/units/institutions/russian-imperial-porcelain-factory.md",
       "04-knowledge/units/institutions/sevres-manufactory.md",
       "04-knowledge/units/institutions/society-of-arts.md",
       "04-knowledge/units/institutions/venetian-arsenal.md",
@@ -509,6 +517,7 @@
       "04-knowledge/units/works/john-bull-locomotive.md",
       "04-knowledge/units/works/join-or-die.md",
       "04-knowledge/units/works/koenig-steam-press.md",
+      "04-knowledge/units/works/mechanical-reaper.md",
       "04-knowledge/units/works/plantin-polyglot-bible.md",
       "04-knowledge/units/works/ratdolt-euclid-1482.md",
       "04-knowledge/units/works/rocket-locomotive.md",
@@ -527,6 +536,7 @@
       "04-knowledge/units/publications/cabinet-makers-director.md",
       "04-knowledge/units/publications/cathedral-builders.md",
       "04-knowledge/units/publications/champ-fleury.md",
+      "04-knowledge/units/publications/commercial-political-atlas.md",
       "04-knowledge/units/publications/de-re-aedificatoria.md",
       "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
       "04-knowledge/units/publications/fournier-manuel-typographique.md",
@@ -546,7 +556,9 @@
       "04-knowledge/units/publications/sheraton-drawing-book.md",
       "04-knowledge/units/publications/tale-of-genji.md",
       "04-knowledge/units/publications/ten-thousand-things.md",
+      "04-knowledge/units/publications/vedomosti.md",
       "04-knowledge/units/publications/wealth-of-nations.md",
+      "04-knowledge/units/publications/william-caslon-specimen-1734.md",
       "04-knowledge/units/publications/xianqing-ouji.md",
       "04-knowledge/units/archives/book-of-kells.md",
       "04-knowledge/units/archives/florentine-codex.md",
@@ -609,6 +621,7 @@
       "04-knowledge/units/terms/phoenician-alphabet.md",
       "04-knowledge/units/terms/prehistoric.md",
       "04-knowledge/units/terms/queen-anne-furniture.md",
+      "04-knowledge/units/terms/queens-ware.md",
       "04-knowledge/units/terms/quipu.md",
       "04-knowledge/units/terms/qulliq.md",
       "04-knowledge/units/terms/raku-ware.md",
@@ -616,6 +629,7 @@
       "04-knowledge/units/terms/rock-art.md",
       "04-knowledge/units/terms/romain-du-roi.md",
       "04-knowledge/units/terms/roman-printing-type.md",
+      "04-knowledge/units/terms/russian-civil-script.md",
       "04-knowledge/units/terms/saz-decoration.md",
       "04-knowledge/units/terms/scriptorium.md",
       "04-knowledge/units/terms/seto-ware.md",
@@ -656,8 +670,8 @@
       "tags": 3
     },
     "institutions": {
-      "sub_type": 18,
-      "tags": 18
+      "sub_type": 19,
+      "tags": 19
     },
     "polities": {
       "sub_type": 6,
@@ -680,20 +694,20 @@
       "tags": 9
     },
     "works": {
-      "sub_type": 26,
-      "tags": 27
+      "sub_type": 27,
+      "tags": 28
     },
     "publications": {
-      "sub_type": 31,
-      "tags": 31
+      "sub_type": 34,
+      "tags": 34
     },
     "archives": {
       "sub_type": 7,
       "tags": 7
     },
     "terms": {
-      "sub_type": 69,
-      "tags": 79
+      "sub_type": 71,
+      "tags": 81
     },
     "notions": {
       "sub_type": 0,
@@ -773,9 +787,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 303,
+    "sources_with_evidence_ref": 310,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 303,
+    "evidence_ref_resolvable": 310,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -804,7 +818,7 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 111,
+      "count": 118,
       "files": [
         "04-knowledge/units/persons/abraham-darby.md",
         "04-knowledge/units/persons/antonio-de-espinosa.md",
@@ -838,6 +852,7 @@
         "04-knowledge/units/institutions/etruria-works.md",
         "04-knowledge/units/institutions/goa-printing-press.md",
         "04-knowledge/units/institutions/london-mechanics-institute.md",
+        "04-knowledge/units/institutions/russian-imperial-porcelain-factory.md",
         "04-knowledge/units/institutions/sevres-manufactory.md",
         "04-knowledge/units/institutions/society-of-arts.md",
         "04-knowledge/units/polities/asante-kingdom.md",
@@ -867,12 +882,14 @@
         "04-knowledge/units/works/john-bull-locomotive.md",
         "04-knowledge/units/works/join-or-die.md",
         "04-knowledge/units/works/koenig-steam-press.md",
+        "04-knowledge/units/works/mechanical-reaper.md",
         "04-knowledge/units/works/rocket-locomotive.md",
         "04-knowledge/units/works/spinning-jenny.md",
         "04-knowledge/units/publications/bodoni-manuale-tipografico.md",
         "04-knowledge/units/publications/book-in-japan-kornicki.md",
         "04-knowledge/units/publications/boston-news-letter.md",
         "04-knowledge/units/publications/cabinet-makers-director.md",
+        "04-knowledge/units/publications/commercial-political-atlas.md",
         "04-knowledge/units/publications/doctrina-christiana-lima-1584.md",
         "04-knowledge/units/publications/fournier-manuel-typographique.md",
         "04-knowledge/units/publications/hepplewhite-guide.md",
@@ -883,7 +900,9 @@
         "04-knowledge/units/publications/pennsylvania-gazette.md",
         "04-knowledge/units/publications/printing-in-the-americas.md",
         "04-knowledge/units/publications/sheraton-drawing-book.md",
+        "04-knowledge/units/publications/vedomosti.md",
         "04-knowledge/units/publications/wealth-of-nations.md",
+        "04-knowledge/units/publications/william-caslon-specimen-1734.md",
         "04-knowledge/units/publications/xianqing-ouji.md",
         "04-knowledge/units/archives/florentine-codex.md",
         "04-knowledge/units/archives/hamzanama.md",
@@ -905,9 +924,11 @@
         "04-knowledge/units/terms/official-hat-chair.md",
         "04-knowledge/units/terms/paccha.md",
         "04-knowledge/units/terms/queen-anne-furniture.md",
+        "04-knowledge/units/terms/queens-ware.md",
         "04-knowledge/units/terms/quipu.md",
         "04-knowledge/units/terms/raku-ware.md",
         "04-knowledge/units/terms/red-seal-ships.md",
+        "04-knowledge/units/terms/russian-civil-script.md",
         "04-knowledge/units/terms/seto-ware.md",
         "04-knowledge/units/terms/tipi.md",
         "04-knowledge/units/terms/ukiyo-e.md",
@@ -1017,12 +1038,12 @@
       }
     },
     "institutions": {
-      "total": 18,
+      "total": 19,
       "coverage": {
-        "name_original": "0/18",
-        "language_original": "0/18",
-        "name_zh": "0/18",
-        "translation_status": "0/18"
+        "name_original": "0/19",
+        "language_original": "0/19",
+        "name_zh": "0/19",
+        "translation_status": "0/19"
       }
     },
     "polities": {
@@ -1062,19 +1083,19 @@
       }
     },
     "works": {
-      "total": 27,
+      "total": 28,
       "coverage": {
-        "title_original": "0/27",
-        "title_original_language": "0/27",
-        "title_zh": "27/27"
+        "title_original": "0/28",
+        "title_original_language": "0/28",
+        "title_zh": "28/28"
       }
     },
     "publications": {
-      "total": 31,
+      "total": 34,
       "coverage": {
-        "title_original": "0/31",
-        "title_original_language": "0/31",
-        "title_zh": "31/31"
+        "title_original": "0/34",
+        "title_original_language": "0/34",
+        "title_zh": "34/34"
       }
     },
     "archives": {
@@ -1086,11 +1107,11 @@
       }
     },
     "terms": {
-      "total": 79,
+      "total": 81,
       "coverage": {
-        "term_original": "10/79",
-        "term_zh": "10/79",
-        "academic_translation_status": "0/79"
+        "term_original": "10/81",
+        "term_zh": "10/81",
+        "academic_translation_status": "0/81"
       }
     },
     "notions": {
@@ -1105,9 +1126,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 294,
-    "indexed": 294,
-    "declared_total": 294,
+    "expected": 301,
+    "indexed": 301,
+    "declared_total": 301,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -1176,26 +1197,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 303,
+    "total_units": 310,
     "source_count_distribution": {
       "multi_source": 1,
-      "single_source": 302
+      "single_source": 309
     },
     "confidence_distribution": {
-      "low": 280,
+      "low": 287,
       "medium": 23
     },
     "consensus_distribution": {
-      "tentative": 303
+      "tentative": 310
     },
     "evidence_status_distribution": {
-      "missing": 111,
+      "missing": 118,
       "partially_verified": 163,
       "source_backed": 22,
       "unverified": 7
     },
     "isolated_units": {
-      "count": 282,
+      "count": 289,
       "sample": [
         "archives/book-of-kells.md",
         "archives/florentine-codex.md",
@@ -1225,19 +1246,19 @@
       ]
     },
     "candidate_debt": {
-      "total": 805,
+      "total": 798,
       "by_origin_type": {
-        "source": 805
+        "source": 798
       },
       "by_candidate_type": {
         "claim": 51,
-        "unit": 754
+        "unit": 747
       },
       "by_state": {
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
-        "ready_for_review": 750
+        "ready_for_review": 743
       }
     },
     "candidate_inventory": {
@@ -1253,33 +1274,33 @@
         "unit": 1030
       },
       "by_state": {
-        "applied": 293,
+        "applied": 300,
         "approved": 7,
         "deferred": 2,
         "needs_evidence": 46,
         "no_delta": 16,
-        "ready_for_review": 750
+        "ready_for_review": 743
       },
       "by_lifecycle_class": {
-        "active": 805,
-        "terminal": 309
+        "active": 798,
+        "terminal": 316
       }
     },
     "research_debt": {
-      "single_source_units": 302,
-      "tentative_units": 303,
-      "low_confidence_units": 280,
+      "single_source_units": 309,
+      "tentative_units": 310,
+      "low_confidence_units": 287,
       "candidates_needing_evidence": 46,
-      "units_missing_hierarchy_assignment": 303
+      "units_missing_hierarchy_assignment": 310
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 572,
+    "empty_frontmatter_values": 586,
     "missing_sections": 0,
-    "bilingual_description_unverified": 293,
+    "bilingual_description_unverified": 300,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -1291,7 +1312,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 303,
-    "total_findings": 865
+    "total_files": 310,
+    "total_findings": 886
   }
 }
